@@ -41,6 +41,7 @@ export async function portalLogin(page: Page, who: "alice" | "bob") {
 }
 
 export async function createLetter(page: Page, title: string, body: string, recipient = "Alice") {
+  await page.getByRole("button", { name: "New letter" }).click();
   const form = page.getByRole("form", { name: "New letter" });
   await form.getByLabel("Title").fill(title);
   await form.getByLabel("Body").fill(body);
