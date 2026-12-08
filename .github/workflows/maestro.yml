@@ -1,14 +1,25 @@
 name: maestro
+run-name: ${{ github.workflow }} ${{ inputs.label }}
 
 on:
   pull_request:
   workflow_dispatch:
+    inputs:
+      flaky:
+        description: "Run the app with FLAKY=1 (about 10% of renders fail)"
+        type: boolean
+        default: false
+      label:
+        description: "Free-text label shown in the run name"
+        type: string
+        default: ""
 
 jobs:
   maestro:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
+      FLAKY: ${{ inputs.flaky && '1' || '' }}
       MAESTRO_CLI_NO_ANALYTICS: "1"
       MAESTRO_CLI_ANALYSIS_NOTIFICATION_DISABLED: "true"
     steps:

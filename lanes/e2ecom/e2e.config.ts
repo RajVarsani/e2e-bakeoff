@@ -11,7 +11,7 @@ const app = {
     executable: 'bun',
     args: ['scripts/start.ts'],
     cwd: '../..',
-    env: { PORT_OFFSET: String(PORT_OFFSET), TEST_MODE: '1' },
+    env: { PORT_OFFSET: String(PORT_OFFSET), TEST_MODE: '1', FLAKY: process.env.FLAKY ?? '' },
     reuseExisting: true,
     log: '.e2e/logs/app.log',
     startupTimeout: 90_000,

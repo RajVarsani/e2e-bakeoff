@@ -7,7 +7,7 @@ export default defineConfig({
   fullyParallel: false,
   workers: 1, // tests share one sqlite-backed stack and reset it per test
   retries: process.env.CI ? 1 : 0,
-  reporter: [["list"], ["html", { open: "never" }]],
+  reporter: [["list"], ["html", { open: "never" }], ["json", { outputFile: "results.json" }]],
   expect: { timeout: 15_000 }, // render takes 2-6s; web-first assertions poll
   use: {
     trace: "retain-on-failure",

@@ -1,12 +1,24 @@
 name: playwright
+run-name: ${{ github.workflow }} ${{ inputs.label }}
 on:
   pull_request:
   workflow_dispatch:
+    inputs:
+      flaky:
+        description: "Run the app with FLAKY=1 (about 10% of renders fail)"
+        type: boolean
+        default: false
+      label:
+        description: "Free-text label shown in the run name"
+        type: string
+        default: ""
 
 jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      FLAKY: ${{ inputs.flaky && '1' || '' }}
     defaults:
       run:
         working-directory: lanes/playwright
@@ -42,6 +54,7 @@ jobs:
           name: playwright-report
           path: |
             lanes/playwright/playwright-report
+            lanes/playwright/results.json
             lanes/playwright/test-results
           retention-days: 14
 

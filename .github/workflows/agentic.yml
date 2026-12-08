@@ -1,7 +1,17 @@
 name: agentic
+run-name: ${{ github.workflow }} ${{ inputs.label }}
 on:
   pull_request:
   workflow_dispatch:
+    inputs:
+      flaky:
+        description: "Run the app with FLAKY=1 (about 10% of renders fail)"
+        type: boolean
+        default: false
+      label:
+        description: "Free-text label shown in the run name"
+        type: string
+        default: ""
 jobs:
   agentic:
     runs-on: ubuntu-latest
@@ -9,6 +19,7 @@ jobs:
     env:
       PORT_OFFSET: "400"
       TEST_MODE: "1"
+      FLAKY: ${{ inputs.flaky && '1' || '' }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
     steps:
       - uses: actions/checkout@v4
