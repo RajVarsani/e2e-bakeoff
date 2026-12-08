@@ -20,6 +20,10 @@ name: S2 create, publish, async render, portal sees ready
     timeout: 5000
 - tapOn: "Publish"
 - extendedWaitUntil:
+    visible: "Confirm publish"
+    timeout: 5000
+- tapOn: "Confirm"
+- extendedWaitUntil:
     visible: "rendering"
     timeout: 5000
 - extendedWaitUntil:

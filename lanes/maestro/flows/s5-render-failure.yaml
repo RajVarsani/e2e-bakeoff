@@ -20,6 +20,10 @@ name: S5 render failure surfaced in admin and portal
     timeout: 5000
 - tapOn: "Publish"
 - extendedWaitUntil:
+    visible: "Confirm publish"
+    timeout: 5000
+- tapOn: "Confirm"
+- extendedWaitUntil:
     visible: "failed"
     timeout: 15000
 - assertVisible: "Retry"
