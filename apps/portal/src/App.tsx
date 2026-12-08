@@ -89,7 +89,7 @@ function CrmPanel() {
           <ul aria-label="CRM clients">{data.clients.map((c) => <li key={c.id}>{c.name} ({c.email})</li>)}</ul>
         </>
       ) : (
-        <button onClick={connect}>Connect CRM</button>
+        <button onClick={connect}>Link CRM</button>
       )}
     </main>
   );
