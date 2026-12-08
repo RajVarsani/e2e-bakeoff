@@ -9,7 +9,7 @@ test('S3 portal connects CRM via cross-origin OAuth (portal -> crm -> portal)', 
   await signIn(screen, ALICE);
   await expect(browser).toHaveURL(/portal\.localhost/);
 
-  await screen.getByRole('button', 'Connect CRM').tap();
+  await screen.getByRole('button', 'Link CRM').tap();
   await browser.waitForURL(/crm\.localhost/);
 
   // Cross-origin leg driven by the agent: CRM login form then consent page.
