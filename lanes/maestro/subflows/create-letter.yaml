@@ -1,5 +1,9 @@
 appId: admin
 ---
+- tapOn: "New letter"
+- extendedWaitUntil:
+    visible: "Title.*"
+    timeout: 5000
 - tapOn: "Title.*"
 - inputText: ${TITLE}
 - tapOn: "Body.*"
