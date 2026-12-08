@@ -15,6 +15,8 @@ const InboxQ = "List every letter in the inbox with its title and status label (
 const Inbox = z.object({ stillLoading: z.boolean(), letters: z.array(z.object({ title: z.string(), status: Status })) });
 
 async function createLetter(a: Session, title: string, body: string, recipient: string) {
+  await a.act("click the New letter button");
+  await a.until("new letter dialog", "Is a dialog titled 'New letter' open, containing Title, Body and Recipient fields?", z.object({ shown: z.boolean() }), (d) => d.shown);
   await a.act(`type "${title}" into the Title field of the New letter form`);
   await a.act(`type "${body}" into the Body field of the New letter form`);
   await a.act(`select ${recipient} in the Recipient dropdown`);
@@ -27,15 +29,15 @@ export const scenarios: Record<string, () => Promise<void>> = {
     await withSessions(["admin"], async ([a]) => {
       await a.goto(urls.admin);
       await signIn(a, { email: creds.admin.email, password: "wrong-password" });
-      const bad = await a.until("error alert", "Is there an error alert/message visible on the page? Give its exact text. Also say whether the sign-in form (email and password fields) is still shown, and whether a 'Letters Admin' header or 'New letter' form is shown.",
+      const bad = await a.until("error alert", "Is there an error alert/message visible on the page? Give its exact text. Also say whether the sign-in form (email and password fields) is still shown, and whether a 'Letters Admin' header or 'New letter' button is shown.",
         z.object({ alertText: z.string().nullable(), signInFormShown: z.boolean(), lettersAdminShown: z.boolean() }), (d) => !!d.alertText);
       check(/invalid email or password/i.test(bad.data.alertText!), `alert text was ${bad.data.alertText}`);
       check(bad.data.signInFormShown && !bad.data.lettersAdminShown, "stays on sign-in form");
       await a.act(`replace the password field text with "${creds.admin.password}"`);
       await a.act("click the Sign in button");
-      const ok = await a.until("admin dashboard", "Is the 'Letters Admin' header shown? Is a 'New letter' form shown? Is the sign-in form still shown?",
-        z.object({ lettersAdminHeader: z.boolean(), newLetterForm: z.boolean(), signInFormShown: z.boolean() }), (d) => d.lettersAdminHeader);
-      check(ok.data.newLetterForm && !ok.data.signInFormShown, "new letter form visible, sign-in gone");
+      const ok = await a.until("admin dashboard", "Is the 'Letters Admin' header shown? Is a 'New letter' button shown? Is the sign-in form still shown?",
+        z.object({ lettersAdminHeader: z.boolean(), newLetterButton: z.boolean(), signInFormShown: z.boolean() }), (d) => d.lettersAdminHeader);
+      check(ok.data.newLetterButton && !ok.data.signInFormShown, "new letter button visible, sign-in gone");
     });
   },
 
@@ -43,7 +45,7 @@ export const scenarios: Record<string, () => Promise<void>> = {
     await reset();
     await withSessions(["admin", "portal"], async ([a, p]) => {
       await adminSignIn(a);
-      await a.until("dashboard", "Is the 'New letter' form shown?", z.object({ shown: z.boolean() }), (d) => d.shown);
+      await a.until("dashboard", "Is a 'New letter' button shown?", z.object({ shown: z.boolean() }), (d) => d.shown);
       await createLetter(a, "Welcome", "Hello Alice, welcome aboard.", "Alice");
       await a.until("row created", rowsQ, Rows, (d) => d.letters.some((l) => l.title === "Welcome"));
       await a.act("click Publish on the Welcome letter row");
@@ -106,7 +108,7 @@ export const scenarios: Record<string, () => Promise<void>> = {
     await withSessions(["admin", "portal"], async ([a, p]) => {
       await a.goto(`${urls.admin}/?forceFail=1`);
       await signIn(a, creds.admin);
-      await a.until("dashboard", "Is the 'New letter' form shown?", z.object({ shown: z.boolean() }), (d) => d.shown);
+      await a.until("dashboard", "Is a 'New letter' button shown?", z.object({ shown: z.boolean() }), (d) => d.shown);
       await createLetter(a, "Doomed", "This will fail to render.", "Alice");
       await a.until("row created", rowsQ, Rows, (d) => d.letters.some((l) => l.title === "Doomed"));
       await a.act("click Publish on the Doomed letter row");
