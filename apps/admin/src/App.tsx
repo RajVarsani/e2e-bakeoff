@@ -25,6 +25,7 @@ function Letters() {
   const [letters, setLetters] = useState<Letter[]>([]);
   const [recipients, setRecipients] = useState<Recipient[]>([]);
   const [editing, setEditing] = useState<Letter | null>(null);
+  const [open, setOpen] = useState(false);
   const [error, setError] = useState("");
 
   const load = useCallback(() => api<Letter[]>("/letters").then(setLetters).catch((e) => setError(e.message)), []);
@@ -41,8 +42,10 @@ function Letters() {
       if (editing) {
         await api(`/letters/${editing.id}${q}`, { method: "PUT", body });
         setEditing(null);
+        setOpen(false);
       } else {
         await api("/letters", { method: "POST", body });
+        setOpen(false);
       }
       e.currentTarget.reset();
       await load();
@@ -55,24 +58,31 @@ function Letters() {
 
   return (
     <main>
-      <h2>{editing ? `Edit letter #${editing.id}` : "New letter"}</h2>
-      <form key={editing?.id ?? "new"} onSubmit={save} aria-label={editing ? "Edit letter" : "New letter"}>
-        <label>Title <input name="title" required defaultValue={editing?.title} /></label>
-        <label>Body <textarea name="body" rows={4} required defaultValue={editing?.body} /></label>
-        <label>Recipient
-          <select name="recipient" required defaultValue={editing?.recipientId ?? ""}>
-            <option value="" disabled>Select a recipient</option>
-            {recipients.map((r) => <option key={r.id} value={r.id}>{r.name} ({r.email})</option>)}
-          </select>
-        </label>
-        {error && <p className="error" role="alert">{error}</p>}
-        <div>
-          <button type="submit">{editing ? "Save changes" : "Create letter"}</button>{" "}
-          {editing && <button type="button" className="secondary" onClick={() => setEditing(null)}>Cancel</button>}
-        </div>
-      </form>
-
       <h2>Letters</h2>
+      <p><button onClick={() => { setError(""); setEditing(null); setOpen(true); }}>New letter</button></p>
+      {(open || editing) && (
+        <div className="modal-backdrop">
+          <div role="dialog" aria-modal="true" aria-label={editing ? "Edit letter" : "New letter"} className="modal">
+            <h2>{editing ? `Edit letter #${editing.id}` : "New letter"}</h2>
+            <form key={editing?.id ?? "new"} onSubmit={save} aria-label={editing ? "Edit letter" : "New letter"}>
+              <label>Title <input name="title" required defaultValue={editing?.title} /></label>
+              <label>Body <textarea name="body" rows={4} required defaultValue={editing?.body} /></label>
+              <label>Recipient
+                <select name="recipient" required defaultValue={editing?.recipientId ?? ""}>
+                  <option value="" disabled>Select a recipient</option>
+                  {recipients.map((r) => <option key={r.id} value={r.id}>{r.name} ({r.email})</option>)}
+                </select>
+              </label>
+              {error && <p className="error" role="alert">{error}</p>}
+              <div>
+                <button type="submit">{editing ? "Save changes" : "Create letter"}</button>{" "}
+                <button type="button" className="secondary" onClick={() => { setEditing(null); setOpen(false); }}>Cancel</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      )}
+
       <table>
         <thead><tr><th>Title</th><th>Recipient</th><th>Status</th><th>Actions</th></tr></thead>
         <tbody>
@@ -82,7 +92,7 @@ function Letters() {
               <td>{recipients.find((r) => r.id === l.recipientId)?.name ?? l.recipientId}</td>
               <td><span className={`status status-${l.status}`}>{l.status}</span></td>
               <td>
-                <button className="secondary" onClick={() => setEditing(l)}>Edit</button>{" "}
+                <button className="secondary" onClick={() => { setError(""); setEditing(l); }}>Edit</button>{" "}
                 {(!l.published || l.status === "failed") && <button onClick={() => publish(l)}>{l.status === "failed" ? "Retry" : "Publish"}</button>}
               </td>
             </tr>

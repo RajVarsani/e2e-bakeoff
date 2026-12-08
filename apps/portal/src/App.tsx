@@ -86,7 +86,10 @@ function CrmPanel() {
         <>
           <p className="ok" role="status">CRM connected</p>
           <h3>Clients</h3>
-          <ul aria-label="CRM clients">{data.clients.map((c) => <li key={c.id}>{c.name} ({c.email})</li>)}</ul>
+          <table aria-label="CRM clients">
+            <thead><tr><th>Name</th><th>Email</th></tr></thead>
+            <tbody>{data.clients.map((c) => <tr key={c.id}><td>{c.name}</td><td>{c.email}</td></tr>)}</tbody>
+          </table>
         </>
       ) : (
         <button onClick={connect}>Connect CRM</button>
