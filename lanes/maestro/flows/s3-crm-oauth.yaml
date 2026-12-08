@@ -9,7 +9,7 @@ name: S3 portal connects CRM via cross-origin OAuth
     env:
       PORTAL_EMAIL: alice@example.test
       PORTAL_PASSWORD: alice-pass-1
-- tapOn: "Connect CRM"
+- tapOn: "Link CRM"
 - extendedWaitUntil:
     visible: "CRM sign in"
     timeout: 10000
