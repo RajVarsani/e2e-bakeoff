@@ -21,6 +21,12 @@ async function createLetter(a: Session, title: string, body: string, recipient: 
   await a.act("click the button that submits the New letter form");
 }
 
+async function publishLetter(a: Session, title: string) {
+  await a.act(`click Publish on the ${title} letter row`);
+  await a.until("confirm dialog", "Is a dialog titled 'Confirm publish' open, with Confirm and Cancel buttons?", z.object({ shown: z.boolean() }), (d) => d.shown);
+  await a.act("click Confirm in the Confirm publish dialog");
+}
+
 export const scenarios: Record<string, () => Promise<void>> = {
   async S1() {
     await reset();
@@ -46,7 +52,7 @@ export const scenarios: Record<string, () => Promise<void>> = {
       await a.until("dashboard", "Is the 'New letter' form shown?", z.object({ shown: z.boolean() }), (d) => d.shown);
       await createLetter(a, "Welcome", "Hello Alice, welcome aboard.", "Alice");
       await a.until("row created", rowsQ, Rows, (d) => d.letters.some((l) => l.title === "Welcome"));
-      await a.act("click Publish on the Welcome letter row");
+      await publishLetter(a, "Welcome");
       const w = await a.until("render ready", rowsQ, Rows, (d) => d.letters.find((l) => l.title === "Welcome")?.status === "ready", 25000);
       const seen = w.seen.join("|");
       check(/rendering/.test(seen) || /"draft"/.test(seen), "row should pass through a non-ready state before ready");
@@ -109,7 +115,7 @@ export const scenarios: Record<string, () => Promise<void>> = {
       await a.until("dashboard", "Is the 'New letter' form shown?", z.object({ shown: z.boolean() }), (d) => d.shown);
       await createLetter(a, "Doomed", "This will fail to render.", "Alice");
       await a.until("row created", rowsQ, Rows, (d) => d.letters.some((l) => l.title === "Doomed"));
-      await a.act("click Publish on the Doomed letter row");
+      await publishLetter(a, "Doomed");
       const w = await a.until("terminal status", rowsQ, Rows, (d) => ["ready", "failed"].includes(d.letters.find((l) => l.title === "Doomed")?.status ?? ""), 25000);
       const row = w.data.letters.find((l) => l.title === "Doomed")!;
       check(row.status === "failed", `status was ${row.status}`);
