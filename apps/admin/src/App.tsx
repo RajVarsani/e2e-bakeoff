@@ -25,6 +25,7 @@ function Letters() {
   const [letters, setLetters] = useState<Letter[]>([]);
   const [recipients, setRecipients] = useState<Recipient[]>([]);
   const [editing, setEditing] = useState<Letter | null>(null);
+  const [confirming, setConfirming] = useState<Letter | null>(null);
   const [error, setError] = useState("");
 
   const load = useCallback(() => api<Letter[]>("/letters").then(setLetters).catch((e) => setError(e.message)), []);
@@ -83,13 +84,25 @@ function Letters() {
               <td><span className={`status status-${l.status}`}>{l.status}</span></td>
               <td>
                 <button className="secondary" onClick={() => setEditing(l)}>Edit</button>{" "}
-                {(!l.published || l.status === "failed") && <button onClick={() => publish(l)}>{l.status === "failed" ? "Retry" : "Publish"}</button>}
+                {(!l.published || l.status === "failed") && <button onClick={() => (l.status === "failed" ? publish(l) : setConfirming(l))}>{l.status === "failed" ? "Retry" : "Publish"}</button>}
               </td>
             </tr>
           ))}
           {letters.length === 0 && <tr><td colSpan={4}>No letters yet.</td></tr>}
         </tbody>
       </table>
+      {confirming && (
+        <div className="modal-backdrop">
+          <div role="dialog" aria-modal="true" aria-label="Confirm publish" className="modal">
+            <h2>Confirm publish</h2>
+            <p>Publish &quot;{confirming.title}&quot; to {recipients.find((r) => r.id === confirming.recipientId)?.name ?? confirming.recipientId}? This starts the render.</p>
+            <div>
+              <button onClick={async () => { const l = confirming; setConfirming(null); await publish(l); }}>Confirm</button>{" "}
+              <button className="secondary" onClick={() => setConfirming(null)}>Cancel</button>
+            </div>
+          </div>
+        </div>
+      )}
     </main>
   );
 }

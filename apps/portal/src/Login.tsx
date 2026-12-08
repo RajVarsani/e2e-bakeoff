@@ -9,6 +9,7 @@ export default function Login({ role, onLogin }: { role: User["role"]; onLogin: 
     try {
       const r = await api<{ token: string; user: User }>("/auth/login", { method: "POST", body: { email: f.get("email"), password: f.get("password") } });
       if (r.user.role !== role) { setError("This account cannot sign in here"); return; }
+      localStorage.setItem("remember", f.get("remember") ? "1" : "");
       setToken(r.token);
       onLogin(r.user);
     } catch (err) {
@@ -21,6 +22,7 @@ export default function Login({ role, onLogin }: { role: User["role"]; onLogin: 
       <form onSubmit={submit} aria-label="Sign in">
         <label>Email <input name="email" type="email" autoComplete="username" required /></label>
         <label>Password <input name="password" type="password" autoComplete="current-password" required /></label>
+        <label className="check"><input name="remember" type="checkbox" /> Remember me</label>
         {error && <p className="error" role="alert">{error}</p>}
         <button type="submit">Sign in</button>
       </form>
