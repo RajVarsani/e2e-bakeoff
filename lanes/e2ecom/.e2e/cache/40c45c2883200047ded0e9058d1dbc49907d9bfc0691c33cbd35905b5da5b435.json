@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-08T17:25:59.104Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"crm.user@example.test\" into textbox \"Email\"",
+        "target": {
+          "role": "textbox",
+          "name": "Email",
+          "inputPurpose": "username"
+        },
+        "value": "crm.user@example.test"
+      },
+      {
+        "name": "type",
+        "summary": "type \"crm-pass-1\" into textbox \"Password\"",
+        "target": {
+          "role": "textbox",
+          "name": "Password",
+          "inputPurpose": "password"
+        },
+        "value": "crm-pass-1"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Sign in\"",
+        "target": {
+          "role": "button",
+          "name": "Sign in"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Allow\"",
+        "target": {
+          "role": "button",
+          "name": "Allow"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/s3-crm-oauth.e2e.ts::S3%20portal%20connects%20CRM%20via%20cross-origin%20OAuth%20%28portal%20-%3E%20crm%20-%3E%20portal%29",
+      "targetId": "web",
+      "instructionDigest": "390874b07e73ed2dfc2f52fa12cf12d7fcc28466b89c6a29e3525a2078e513db",
+      "paramsDigest": "d8bd1a7e64ee532e54ad8145f4003a6036339a798bb389652e98bf34c5906322",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Signed in to CRM and clicked Allow. Redirected back to the portal, which shows \"CRM connected\" and the clients list (Jordan Lee, Sam Patel, Riley Chen).",
+    "startPath": "http://crm.localhost:5303/login?next=%2Fauthorize%3Fclient_id%3Dportal-app%26response_type%3Dcode%26redirect_uri%3Dhttp%253A%252F%252Fportal.localhost%253A5302%252Fcrm%252Fcallback%26state%3Ddced2aae-513b-4dd7-8810-f9811f651cf5",
+    "endPath": "http://portal.localhost:5302/",
+    "endAnchors": [
+      {
+        "role": "status",
+        "name": "CRM connected"
+      },
+      {
+        "role": "link",
+        "name": "Portal"
+      },
+      {
+        "role": "button",
+        "name": "Sign out"
+      },
+      {
+        "role": "heading",
+        "name": "Inbox"
+      },
+      {
+        "role": "columnheader",
+        "name": "Letter"
+      },
+      {
+        "role": "columnheader",
+        "name": "Status"
+      },
+      {
+        "role": "cell",
+        "name": "No letters yet."
+      },
+      {
+        "role": "heading",
+        "name": "CRM"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "CRM sign in"
+      },
+      {
+        "role": "textbox",
+        "name": "Email",
+        "inputPurpose": "username"
+      },
+      {
+        "role": "textbox",
+        "name": "Password",
+        "inputPurpose": "password"
+      },
+      {
+        "role": "button",
+        "name": "Sign in"
+      },
+      {
+        "role": "document",
+        "name": "CRM sign in"
+      },
+      {
+        "text": "Email"
+      },
+      {
+        "text": "Password"
+      }
+    ],
+    "endWaitMs": 12237,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "fd7abe229cf46054db5a2e9fc5963297157142c4cabf72abf982e662808ebaf0",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9451c02e30523d3c2126ffc28840321c4690dc62f609db71abfd14307235821a",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

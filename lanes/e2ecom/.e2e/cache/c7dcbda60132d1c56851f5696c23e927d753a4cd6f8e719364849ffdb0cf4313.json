@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-08T17:24:31.987Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Welcome\" into textbox \"Title\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title"
+        },
+        "value": "Welcome"
+      },
+      {
+        "name": "type",
+        "summary": "type \"Hello Alice, welcome aboard.\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body"
+        },
+        "value": "Hello Alice, welcome aboard."
+      },
+      {
+        "name": "select",
+        "summary": "select \"Alice Portal (alice@example.test)\" in combobox \"Recipient\"",
+        "target": {
+          "role": "combobox",
+          "name": "Recipient"
+        },
+        "value": "Alice Portal (alice@example.test)"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Create letter\"",
+        "target": {
+          "role": "button",
+          "name": "Create letter"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/s2-publish-render-portal.e2e.ts::S2%20admin%20creates%20and%20publishes%20a%20letter%2C%20async%20render%2C%20Alice%20sees%20it%20ready%20in%20portal",
+      "targetId": "web",
+      "instructionDigest": "9fcd16e4e81f6e70c0cb2cae0b357f0ba03635d543c788ea1938fe4bb2607c67",
+      "paramsDigest": "52160b7c597687cc9d1fa4a6682935c45ed5f1c4523c842663114c2a3426f506",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Filled Title \"Welcome\", Body \"Hello Alice, welcome aboard.\", Recipient Alice Portal, and submitted the form once. The Letters table now shows a \"Welcome / Alice Portal / draft\" row with Edit and Publish buttons. A console-style alert \"Cannot read properties of null (reading 'reset')\" also appeared …",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "alert",
+        "name": "Cannot read properties of null (reading 'reset')"
+      },
+      {
+        "role": "textbox",
+        "name": "Title",
+        "value": "Welcome"
+      },
+      {
+        "role": "textbox",
+        "name": "Body",
+        "value": "Hello Alice, welcome aboard."
+      },
+      {
+        "role": "option",
+        "name": "Select a recipient"
+      },
+      {
+        "role": "option",
+        "name": "Alice Portal (alice@example.test)",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "cell",
+        "name": "Welcome"
+      },
+      {
+        "role": "cell",
+        "name": "Alice Portal"
+      },
+      {
+        "text": "draft"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "textbox",
+        "name": "Title"
+      },
+      {
+        "role": "textbox",
+        "name": "Body"
+      },
+      {
+        "role": "option",
+        "name": "Select a recipient",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "option",
+        "name": "Alice Portal (alice@example.test)"
+      },
+      {
+        "role": "cell",
+        "name": "No letters yet."
+      },
+      {
+        "role": "combobox",
+        "name": "Recipient"
+      },
+      {
+        "role": "row",
+        "name": "No letters yet."
+      }
+    ],
+    "endWaitMs": 14852,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "fd7abe229cf46054db5a2e9fc5963297157142c4cabf72abf982e662808ebaf0",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9451c02e30523d3c2126ffc28840321c4690dc62f609db71abfd14307235821a",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
