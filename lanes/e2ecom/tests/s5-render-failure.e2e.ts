@@ -13,6 +13,9 @@ test('S5 render failure surfaces in admin (Retry) and portal (failed, not openab
   });
   const row = screen.getByRole('row').filter({ hasText: 'Doomed' });
   await row.getByRole('button', 'Publish').tap();
+  const confirm = screen.getByRole('dialog', 'Confirm publish');
+  await expect(confirm).toBeVisible();
+  await confirm.getByRole('button', 'Confirm').tap();
   await expect(row.getByText('failed')).toBeVisible({ timeout: 15_000 });
   await expect(row.getByRole('button', 'Retry')).toBeVisible();
   await expect(row.getByText('ready')).toBeHidden();

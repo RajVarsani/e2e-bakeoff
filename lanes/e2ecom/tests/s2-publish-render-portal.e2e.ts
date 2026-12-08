@@ -17,6 +17,9 @@ test('S2 admin creates and publishes a letter, async render, Alice sees it ready
   await expect(row).toBeVisible();
 
   await row.getByRole('button', 'Publish').tap();
+  const confirm = screen.getByRole('dialog', 'Confirm publish');
+  await expect(confirm).toBeVisible();
+  await confirm.getByRole('button', 'Confirm').tap();
   await expect(row.getByText('rendering')).toBeVisible();
   await expect(row.getByText('ready')).toBeVisible({ timeout: 15_000 });
 

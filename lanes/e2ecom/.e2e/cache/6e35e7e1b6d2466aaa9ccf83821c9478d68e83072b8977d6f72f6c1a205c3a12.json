@@ -1,6 +1,6 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-08T17:25:00.289Z",
+  "createdAt": "2026-12-08T17:48:18.344Z",
   "payload": {
     "actions": [
       {
@@ -55,7 +55,7 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "I filled the form with title \"Doomed\", body \"This render will fail.\" and recipient Alice Portal, then submitted it. The letters table now shows a row \"Doomed / Alice Portal / draft\" with Edit and Publish buttons. Right after submit, an alert appeared: \"Cannot read properties of null (reading 'reset…",
+    "summary": "Filled the New letter form (Title \"Doomed\", Body \"This render will fail.\", Recipient Alice Portal) and submitted it. The letter \"Doomed\" now appears in the list as draft, with Edit and Publish buttons. After the submit an alert showed \"Cannot read properties of null (reading 'reset')\". It looks lik…",
     "startPath": "/?forceFail=1",
     "endPath": "/?forceFail=1",
     "endAnchors": [
@@ -129,7 +129,7 @@
         "name": "No letters yet."
       }
     ],
-    "endWaitMs": 14893,
+    "endWaitMs": 14914,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

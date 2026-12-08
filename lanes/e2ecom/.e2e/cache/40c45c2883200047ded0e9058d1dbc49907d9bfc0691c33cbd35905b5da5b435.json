@@ -1,6 +1,6 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-08T17:25:59.104Z",
+  "createdAt": "2026-12-08T17:49:14.896Z",
   "payload": {
     "actions": [
       {
@@ -56,8 +56,8 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Signed in to CRM and clicked Allow. Redirected back to the portal, which shows \"CRM connected\" and the clients list (Jordan Lee, Sam Patel, Riley Chen).",
-    "startPath": "http://crm.localhost:5303/login?next=%2Fauthorize%3Fclient_id%3Dportal-app%26response_type%3Dcode%26redirect_uri%3Dhttp%253A%252F%252Fportal.localhost%253A5302%252Fcrm%252Fcallback%26state%3Ddced2aae-513b-4dd7-8810-f9811f651cf5",
+    "summary": "Signed in on the CRM login page and clicked Allow. The app redirected back to the portal, which shows \"CRM connected\" and the clients Jordan Lee, Sam Patel and Riley Chen.",
+    "startPath": "http://crm.localhost:5303/login?next=%2Fauthorize%3Fclient_id%3Dportal-app%26response_type%3Dcode%26redirect_uri%3Dhttp%253A%252F%252Fportal.localhost%253A5302%252Fcrm%252Fcallback%26state%3D2caaf0c4-7ba7-44ab-870f-863d97cfd897",
     "endPath": "http://portal.localhost:5302/",
     "endAnchors": [
       {
@@ -123,7 +123,7 @@
         "text": "Password"
       }
     ],
-    "endWaitMs": 12237,
+    "endWaitMs": 12311,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",
