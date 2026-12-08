@@ -16,7 +16,7 @@ test('S4 admin edits a published letter, re-renders, portal shows new body', asy
   await screen.getByLabel('Body').fill('Brand new body text.');
   await screen.getByRole('button', 'Save changes').tap();
   await expect(row.getByText('rendering')).toBeVisible();
-  await agent.waitFor('the Welcome letter row shows status ready and the form heading is New letter', { timeout: 30_000 });
+  await agent.waitFor('the Welcome letter row shows status ready and the edit letter dialog is closed', { timeout: 30_000 });
 
   await browser.newTab();
   await browser.goto(urls.portal);

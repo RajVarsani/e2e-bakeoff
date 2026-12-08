@@ -1,41 +1,53 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-08T17:24:31.987Z",
+  "createdAt": "2026-12-08T17:42:21.819Z",
   "payload": {
     "actions": [
       {
+        "name": "tap",
+        "summary": "tap button \"New letter\"",
+        "target": {
+          "role": "button",
+          "name": "New letter"
+        }
+      },
+      {
         "name": "type",
-        "summary": "type \"Welcome\" into textbox \"Title\"",
+        "summary": "type \"Welcome\" into textbox \"Title\" in \"New letter\"",
         "target": {
           "role": "textbox",
-          "name": "Title"
+          "name": "Title",
+          "within": "New letter"
         },
         "value": "Welcome"
       },
       {
         "name": "type",
-        "summary": "type \"Hello Alice, welcome aboard.\" into textbox \"Body\"",
+        "summary": "type \"Hello Alice, welcome aboard.\" into textbox \"Body\" in \"New letter\"",
         "target": {
           "role": "textbox",
-          "name": "Body"
+          "name": "Body",
+          "within": "New letter"
         },
         "value": "Hello Alice, welcome aboard."
       },
       {
         "name": "select",
-        "summary": "select \"Alice Portal (alice@example.test)\" in combobox \"Recipient\"",
+        "summary": "select \"Alice Portal (alice@example.test)\" in combobox \"Recipient\" in \"New letter\"",
         "target": {
           "role": "combobox",
-          "name": "Recipient"
+          "name": "Recipient",
+          "within": "New letter"
         },
         "value": "Alice Portal (alice@example.test)"
       },
       {
         "name": "tap",
-        "summary": "tap button \"Create letter\"",
+        "summary": "tap button \"Create letter\" in \"New letter\"",
         "target": {
           "role": "button",
-          "name": "Create letter"
+          "name": "Create letter",
+          "within": "New letter"
         }
       }
     ],
@@ -55,35 +67,10 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Filled Title \"Welcome\", Body \"Hello Alice, welcome aboard.\", Recipient Alice Portal, and submitted the form once. The Letters table now shows a \"Welcome / Alice Portal / draft\" row with Edit and Publish buttons. A console-style alert \"Cannot read properties of null (reading 'reset')\" also appeared …",
+    "summary": "Filled New letter form (Welcome / Hello Alice, welcome aboard. / Alice Portal) and submitted; the list now shows row \"Welcome, Alice Portal, draft\" with Edit and Publish buttons.",
     "startPath": "/",
     "endPath": "/",
     "endAnchors": [
-      {
-        "role": "alert",
-        "name": "Cannot read properties of null (reading 'reset')"
-      },
-      {
-        "role": "textbox",
-        "name": "Title",
-        "value": "Welcome"
-      },
-      {
-        "role": "textbox",
-        "name": "Body",
-        "value": "Hello Alice, welcome aboard."
-      },
-      {
-        "role": "option",
-        "name": "Select a recipient"
-      },
-      {
-        "role": "option",
-        "name": "Alice Portal (alice@example.test)",
-        "states": [
-          "selected"
-        ]
-      },
       {
         "role": "cell",
         "name": "Welcome"
@@ -94,42 +81,39 @@
       },
       {
         "text": "draft"
+      },
+      {
+        "role": "button",
+        "name": "Edit"
+      },
+      {
+        "role": "button",
+        "name": "Publish"
+      },
+      {
+        "role": "row",
+        "name": "Welcome Alice Portal draft Edit Publish"
+      },
+      {
+        "role": "cell",
+        "name": "draft"
+      },
+      {
+        "role": "cell",
+        "name": "Edit Publish"
       }
     ],
     "goneAnchors": [
       {
-        "role": "textbox",
-        "name": "Title"
-      },
-      {
-        "role": "textbox",
-        "name": "Body"
-      },
-      {
-        "role": "option",
-        "name": "Select a recipient",
-        "states": [
-          "selected"
-        ]
-      },
-      {
-        "role": "option",
-        "name": "Alice Portal (alice@example.test)"
-      },
-      {
         "role": "cell",
         "name": "No letters yet."
-      },
-      {
-        "role": "combobox",
-        "name": "Recipient"
       },
       {
         "role": "row",
         "name": "No letters yet."
       }
     ],
-    "endWaitMs": 14852,
+    "endWaitMs": 12634,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

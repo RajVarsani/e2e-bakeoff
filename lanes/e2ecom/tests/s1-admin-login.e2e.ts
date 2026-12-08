@@ -16,5 +16,6 @@ test('S1 admin login: wrong password rejected, correct password lands on Letters
   await screen.getByLabel('Password').fill(ADMIN.password);
   await screen.getByRole('button', 'Sign in').tap();
   await expect(screen.getByRole('heading', 'Letters Admin')).toBeVisible();
+  await screen.getByRole('button', 'New letter').tap();
   await expect(screen.getByRole('form', 'New letter')).toBeVisible();
 });

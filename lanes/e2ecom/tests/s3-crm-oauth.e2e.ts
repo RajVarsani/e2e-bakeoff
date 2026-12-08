@@ -19,7 +19,7 @@ test('S3 portal connects CRM via cross-origin OAuth (portal -> crm -> portal)', 
 
   await browser.waitForURL(/portal\.localhost/);
   await expect(screen.getByRole('status')).toHaveText('CRM connected');
-  const clients = screen.getByRole('list', 'CRM clients');
+  const clients = screen.getByRole('table', 'CRM clients');
   await expect(clients.getByText('Jordan Lee', { exact: false })).toBeVisible();
   await expect(clients.getByText('Sam Patel', { exact: false })).toBeVisible();
   await expect(clients.getByText('Riley Chen', { exact: false })).toBeVisible();
