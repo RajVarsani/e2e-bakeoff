@@ -2,7 +2,7 @@
 // seed: seed.spec.ts
 
 import { test, expect } from "@playwright/test";
-import { reset, adminLogin, portalLogin, createLetter, newSession } from "./helpers";
+import { reset, adminLogin, portalLogin, createLetter, newSession, confirmPublish } from "./helpers";
 
 test.describe("Letters", () => {
   test.beforeEach(async () => {
@@ -20,6 +20,7 @@ test.describe("Letters", () => {
     const row = page.getByRole("row").filter({ hasText: title });
     await expect(row).toBeVisible();
     await row.getByRole("button", { name: "Publish" }).click();
+    await confirmPublish(page);
     await expect(row.getByRole("cell", { name: "ready" })).toBeVisible({ timeout: 15_000 });
 
     // 2. Edit the letter body to 'Updated body text' and save.

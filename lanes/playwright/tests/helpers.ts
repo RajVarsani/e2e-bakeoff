@@ -28,6 +28,14 @@ export async function newSession(browser: Browser) {
   return { context, page: await context.newPage() };
 }
 
+/** Confirm the required "Confirm publish" dialog shown after clicking Publish. */
+export async function confirmPublish(page: Page) {
+  const dialog = page.getByRole("dialog", { name: "Confirm publish" });
+  await expect(dialog).toBeVisible();
+  await dialog.getByRole("button", { name: "Confirm" }).click();
+  await expect(dialog).toBeHidden();
+}
+
 export async function adminLogin(page: Page, query = "") {
   await page.goto(urls.admin + query);
   await signIn(page, "admin@example.test", "admin-pass-1");

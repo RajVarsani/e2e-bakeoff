@@ -2,7 +2,7 @@
 // seed: seed.spec.ts
 
 import { test, expect } from "@playwright/test";
-import { reset, adminLogin, portalLogin, createLetter, newSession } from "./helpers";
+import { reset, adminLogin, portalLogin, createLetter, newSession, confirmPublish } from "./helpers";
 
 test.describe("Letters", () => {
   test.beforeEach(async () => {
@@ -24,6 +24,7 @@ test.describe("Letters", () => {
 
     // 3. Click Publish (the publish action).
     await row.getByRole("button", { name: "Publish" }).click();
+    await confirmPublish(page);
     await expect(row).toContainText(/rendering/i);
 
     // 4. Wait up to ~10s for the render.

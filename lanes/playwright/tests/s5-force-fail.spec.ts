@@ -2,7 +2,7 @@
 // seed: seed.spec.ts
 
 import { test, expect } from "@playwright/test";
-import { reset, adminLogin, portalLogin, createLetter, newSession } from "./helpers";
+import { reset, adminLogin, portalLogin, createLetter, newSession, confirmPublish } from "./helpers";
 
 test.describe("Letters", () => {
   test.beforeEach(async () => {
@@ -20,6 +20,7 @@ test.describe("Letters", () => {
 
     // 2. Click Publish (the publish action).
     await row.getByRole("button", { name: "Publish" }).click();
+    await confirmPublish(page);
     await expect(row.getByRole("cell", { name: "rendering" })).toBeVisible();
 
     // 3. Wait up to ~10s.

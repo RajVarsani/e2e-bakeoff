@@ -2,7 +2,7 @@
 // seed: seed.spec.ts
 
 import { test, expect } from "@playwright/test";
-import { reset, adminLogin, portalLogin, createLetter, newSession, urls } from "./helpers";
+import { reset, adminLogin, portalLogin, createLetter, newSession, urls, confirmPublish } from "./helpers";
 
 test.describe("Letters", () => {
   test.beforeEach(async () => {
@@ -19,6 +19,7 @@ test.describe("Letters", () => {
     const row = page.getByRole("row").filter({ hasText: title });
     await expect(row).toBeVisible();
     await row.getByRole("button", { name: "Publish" }).click();
+    await confirmPublish(page);
     await expect(row.getByRole("cell", { name: "ready" })).toBeVisible({ timeout: 15_000 });
 
     const alice = await newSession(browser);
