@@ -14,7 +14,7 @@ test.describe("Letters", () => {
     await portalLogin(page, "alice");
 
     // 2. Click Connect CRM.
-    await page.getByRole("button", { name: "Connect CRM" }).click();
+    await page.getByRole("button", { name: "Link CRM" }).click();
     await expect(page).toHaveURL(new RegExp(`^${urls.crm}/`));
     await expect(page.getByRole("heading", { name: "CRM sign in" })).toBeVisible();
 
