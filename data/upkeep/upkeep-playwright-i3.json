@@ -1,0 +1,26 @@
+{
+ "lane": "playwright",
+ "iter": "i3",
+ "broken": [
+  "S2",
+  "S4",
+  "S5",
+  "S6"
+ ],
+ "broken_count": 4,
+ "break_messages": "S2: toContainText(/rendering/i) received 'draft' row (publish needs confirm); S4/S6: cell 'ready' not found; S5: cell 'rendering' not found. S1, S3, seed pass (Remember me checkbox has no effect on tests)",
+ "repair_tool": "playwright-test-healer agent (claude -p sonnet, test-runner MCP)",
+ "repair_invocations": 1,
+ "time_to_green_s": 199,
+ "repair_cost_usd": 0.3033572,
+ "verify_run_cost_usd": 0,
+ "lines_added": 16,
+ "lines_deleted": 4,
+ "files_changed": 5,
+ "weakened_asserts": [],
+ "weakened_count": 0,
+ "manual_fixes": [],
+ "notes": "New confirmPublish helper in helpers.ts (dialog by role+name visible, click Confirm in dialog, assert hidden) called after Publish click in S2/S4/S5/S6; 4 other deleted lines are only import line edits. Confirm step genuinely exercised and strengthened. Not covered: Cancel path, Retry-without-dialog (S5 asserts Retry visible only), Remember me. Healer had no shell, worked from failure output.",
+ "green_stable": "3/3",
+ "commit": "7fa5780"
+}

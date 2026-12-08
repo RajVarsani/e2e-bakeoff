@@ -1,0 +1,10 @@
+{"lane":"e2ecom","iter":"i3","broken":["S2","S5"],"self_healed":[],"broken_count":2,
+"break_messages":["S2: ASSERTION_FAILED row>>getByText(rendering) not visible (Publish opened Confirm publish dialog, never confirmed)","S5: ASSERTION_FAILED row>>getByText(failed) not visible within 15s (same cause)"],
+"break_run_cost_usd":0.0332,"break_run_model_calls":5,
+"repair_tool":"manual edit (no heal for locator steps; agent.act steps do not contain the Publish click so nothing for self-heal to do)","repair_invocations":0,
+"time_to_green_s":51,"repair_cost_usd":0.0654,
+"lines_added":6,"lines_deleted":0,"cache_files_changed":2,"cache_lines_changed":"7+/7- (timestamps, summaries, OAuth state; actions unchanged)",
+"weakened_asserts":[],"weakened_count":0,
+"manual_fixes":["s2 after Publish tap and s5 after Publish tap: added expect(dialog 'Confirm publish').toBeVisible() and a scoped tap of the dialog's Confirm button (3 lines each)"],
+"notes":"No hunk weakens anything: only additions, one new assertion plus the new Confirm click per test; later assertions unchanged. Repair cost is high only because the break run's failure evicted the S5 agent.act recording (git showed it deleted), so the repair run re-recorded S5 and S3 (9 model calls). Healing not involved. Remember-me checkbox had no effect on tests (S1 untouched, passes). S5 Retry path (no dialog) is not exercised by the tests, unchanged. Warm runs: 6 model calls ~$0.038 each; S3 act misses replay every run (random OAuth state in startPath).",
+"green_stable":"3/3","commit":"3baca23fe95c8ace54b9659bfc3e6966d09f6d76"}

@@ -1,0 +1,7 @@
+{"lane":"maestro","iter":"i2","broken":["S2","S5"],"broken_count":2,
+"break_messages":{"S2":"Element not found: Text matching regex: Body.*","S5":"Element not found: Text matching regex: Body.*"},
+"repair_tool":"manual YAML edit","repair_iterations":1,"time_to_green_s":305,"repair_cost_usd":0,
+"lines_added":4,"lines_deleted":0,"files_changed":1,"weakened_asserts":[],"weakened_count":0,
+"manual_fixes":["subflows/create-letter.yaml: tapOn New letter, then extendedWaitUntil Title.* (5s), before filling the form; one subflow edit fixes S2 and S5"],
+"notes":"Time is an agent proxy for a human edit loop. Not weakened: the added wait is an extra assertion; the form fields would fail the flow if the modal did not open. Suspicious but unedited: s1-admin-login.yaml:28 assertVisible 'New letter' used to prove the create form rendered after login, now matches the opener button (and would also match the dialog h2), so it no longer proves the form; it still passes legitimately. S3 CRM table: assertions Jordan Lee.* etc. still match the name cell, email no longer shown in same element (was never asserted). S4 passed unchanged (Edit letter.* matches the dialog heading, Body.* resolves inside the modal). Stale comment about Publish being off-screen remains in s2/s5 (scrollUntilVisible harmless).",
+"green_stable":"3/3","commit":"be20194"}

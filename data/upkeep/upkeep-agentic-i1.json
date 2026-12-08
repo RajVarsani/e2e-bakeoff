@@ -1,0 +1,7 @@
+{"lane":"agentic","iter":"i1","broken":["S2","S3","S5"],"false_passes":[],"broken_count":3,
+"break_messages":["S2/S5: act failed: click Publish on the ... letter row: No action found","S3: timeout waiting for portal home; last={shown:false} (Connect CRM predicate)"],
+"break_run_cost_usd":0.3728,"repair_tool":"manual NL step edit","repair_runs":4,"time_to_green_s":546,"repair_cost_usd":1.2678,
+"lines_added":4,"lines_deleted":4,"files_changed":1,"weakened_asserts":[],"weakened_count":0,
+"manual_fixes":["scenarios.ts: 'click Publish on' -> 'click Send letter on' (S2,S5); 'Is a Connect CRM button visible?' -> Link CRM; 'click Connect CRM' -> 'click Link CRM' (S3)"],
+"notes":"First repair attempt was a no-op: a macOS sed failed on quoting and the try run re-ran the unchanged file (wasted $0.20). Dev stack died mid full run (nohup child reaped), 1 full run wasted as infra failure ($0.20, counted in repair cost); restarted via background task. S1,S4,S6 pass legitimately (no changed labels; S4 uses Edit, unchanged).",
+"green_stable":"2/2","commit":"a789f3d8ab28472d4af7c915778a498d02fdacc1"}

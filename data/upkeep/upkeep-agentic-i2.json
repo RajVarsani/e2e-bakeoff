@@ -1,0 +1,8 @@
+{"lane":"agentic","iter":"i2","broken":["S1","S2","S5"],"false_passes":[],"broken_count":3,
+"break_messages":["S1: assertion failed: new letter form visible, sign-in gone","S2/S5: timeout waiting for dashboard; last={shown:false} (predicate asked for New letter form, now a button)"],
+"break_run_cost_usd":0.3399,"repair_tool":"manual NL step edit","repair_runs":2,"time_to_green_s":428,"repair_cost_usd":0.8878,
+"lines_added":8,"lines_deleted":6,"files_changed":1,
+"weakened_asserts":[],"weakened_count":0,
+"manual_fixes":["createLetter: added 'click the New letter button' act plus until-check that a dialog titled 'New letter' with Title/Body/Recipient is open (S2,S5)","dashboard predicates: 'New letter form' -> 'New letter button' (S1,S2,S5); S1 schema field newLetterForm renamed newLetterButton, check still strict"],
+"notes":"S3 (CRM list now table) and S4 (Edit opens modal) passed unchanged and legitimately: extraction of client names is layout agnostic, Edit still works through the dialog. Several stack deaths (processes killed externally, probably other lanes' pkill or env) produced zero-token or partial infra-failed runs: one break run discarded (0 tokens), a full run and a stable run partly killed; none counted as real fails. Stack is now launched detached via perl setsid. i2-stable (killed mid-run, S1-S4 passed, S5/S6 CDP/fetch failure) discarded, i2-stable2 6/6 used.",
+"green_stable":"2/2","commit":"b097f94db9a56ffcaa4768a8a8e8a9ed86efd492"}

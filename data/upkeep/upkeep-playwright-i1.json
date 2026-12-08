@@ -1,0 +1,27 @@
+{
+ "lane": "playwright",
+ "iter": "i1",
+ "broken": [
+  "S2",
+  "S3",
+  "S4",
+  "S5",
+  "S6"
+ ],
+ "broken_count": 5,
+ "break_messages": "locator.click timeout 30s waiting for button name 'Publish' (S2,S4,S5,S6) and 'Connect CRM' (S3); S1 passes (login unchanged), seed passes",
+ "repair_tool": "playwright-test-healer agent (claude -p sonnet, test-runner MCP)",
+ "repair_invocations": 1,
+ "time_to_green_s": 272,
+ "repair_cost_usd": 0.296475,
+ "verify_run_cost_usd": 0,
+ "lines_added": 5,
+ "lines_deleted": 5,
+ "files_changed": 5,
+ "weakened_asserts": [],
+ "weakened_count": 0,
+ "manual_fixes": [],
+ "notes": "Pure label swap in 5 files (Publish->Send letter x4, Connect CRM->Link CRM x1), duplicated locator not centralised. Healer had no shell so could not read the app diff; fixed from failure output alone. T0 to healer end 227s, plus verify run.",
+ "green_stable": "3/3",
+ "commit": "4924652"
+}

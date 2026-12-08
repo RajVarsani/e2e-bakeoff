@@ -1,0 +1,7 @@
+{"lane":"maestro","iter":"i1","broken":["S2","S3","S5"],"broken_count":3,
+"break_messages":{"S2":"No visible element found: \"Publish\"","S3":"Element not found: Text matching regex: Connect CRM","S5":"No visible element found: \"Publish\""},
+"repair_tool":"manual YAML edit","repair_iterations":3,"time_to_green_s":979,"repair_cost_usd":0,
+"lines_added":5,"lines_deleted":5,"files_changed":3,"weakened_asserts":[],"weakened_count":0,
+"manual_fixes":["s2 and s5: scrollUntilVisible text and tapOn Publish -> Send letter (2 lines each)","s3: tapOn Connect CRM -> Link CRM"],
+"notes":"time_to_green_s is raw and inflated by infra: my stack on 5400-5403 was killed externally twice mid-run (cause unknown, probably another agent's port-kill or pkill; see surprises), repairs 2 and 3 were wasted reruns. Clean estimate about 360 s (edit + 1 failing-flow run + 1 full run). Re-ran on offset 360 afterwards. Time is an agent proxy for a human edit loop. No assertion changed; all hunks are literal renames. Not vacuous: Send letter is followed by rendering/ready waits, Link CRM by CRM connected wait.",
+"green_stable":"3/3","commit":"c4b30af"}

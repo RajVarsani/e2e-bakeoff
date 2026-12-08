@@ -1,0 +1,7 @@
+{"lane":"agentic","iter":"i3","broken":["S2","S5"],"false_passes":[],"broken_count":2,
+"break_messages":["S2: timeout waiting for render ready; last status draft","S5: timeout waiting for terminal status; last status draft (Publish clicked, Confirm dialog never confirmed)"],
+"break_run_cost_usd":0.5126,"repair_tool":"manual NL step edit","repair_runs":2,"time_to_green_s":363,"repair_cost_usd":0.8447,
+"lines_added":8,"lines_deleted":2,"files_changed":1,"weakened_asserts":[],"weakened_count":0,
+"manual_fixes":["new helper publishLetter: act click Publish, until-check dialog 'Confirm publish' with Confirm/Cancel is open, act click Confirm; used in S2 and S5"],
+"notes":"No false greens: the single-act Publish step did not confirm on its own, so S2/S5 timed out at draft. S1/S3/S4/S6 unaffected by Remember me checkbox and passed. Retry path (failed letter) is not exercised by any scenario so no dialog-skip path needed. Stack launched detached via perl setsid after earlier external kills.",
+"green_stable":"2/2","commit":"adf02aebaa6d4ced433ed5a95cb5f633dde57bb9"}

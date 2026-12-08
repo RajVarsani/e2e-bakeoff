@@ -1,0 +1,10 @@
+{"lane":"e2ecom","iter":"i1","broken":["S2","S3","S5"],"self_healed":[],"broken_count":3,
+"break_messages":["S2: LOCATOR_NOT_FOUND row>>getByRole(button, name: Publish)","S3: LOCATOR_NOT_FOUND getByRole(button, name: Connect CRM) (screen shows button Link CRM)","S5: LOCATOR_NOT_FOUND row>>getByRole(button, name: Publish)"],
+"break_run_cost_usd":0.0104,"break_run_model_calls":2,
+"repair_tool":"manual edit (no native heal for locator steps; agent steps were not affected by I1)","repair_invocations":0,
+"time_to_green_s":72,"repair_cost_usd":0.0658,
+"lines_added":3,"lines_deleted":3,"cache_files_changed":2,"cache_lines_changed":"7+/7- (timestamps, summaries, OAuth state in startPath; actions unchanged)",
+"weakened_asserts":[],"weakened_count":0,
+"manual_fixes":["s2:19 and s5:15 getByRole('button','Publish') -> 'Send letter'","s3:12 'Connect CRM' -> 'Link CRM'"],
+"notes":"Break run failed tests evicted/invalidated S5 (file deleted) and S3 recordings, so the repair run re-recorded them (S3, S5 agent.act, 9 model calls $0.0658 incl. always-live waitFor/assert); native step (a) rerun was skipped because I1 does not touch agent.act steps and locator failures are deterministic. No false greens: all locator assertions intact; S5 agent.assert still live. S3 agent.act misses replay on every run (3 model calls, ~$0.02 each; cache re-written each run because OAuth state/startPath changes), so cache churn recurs on every local run. Warm runs: 6 model calls, ~$0.039 each. Warm cost the cache is not a clean replay for S3.",
+"green_stable":"3/3","commit":"db6576f318e2a69a4d0001cc1a070e9a789c2ca0"}

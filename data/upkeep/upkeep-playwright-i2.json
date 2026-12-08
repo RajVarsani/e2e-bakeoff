@@ -1,0 +1,27 @@
+{
+ "lane": "playwright",
+ "iter": "i2",
+ "broken": [
+  "S2",
+  "S3",
+  "S4",
+  "S5",
+  "S6"
+ ],
+ "broken_count": 5,
+ "break_messages": "S2/S4/S5/S6: locator.fill timeout waiting for getByRole('form',{name:'New letter'}).getByLabel('Title') (form now hidden in modal until New letter clicked); S3: toHaveCount(3) on getByRole('list',{name:'CRM clients'}).getByRole('listitem') failed (now a table)",
+ "repair_tool": "playwright-test-healer agent (claude -p sonnet, test-runner MCP)",
+ "repair_invocations": 1,
+ "time_to_green_s": 253,
+ "repair_cost_usd": 0.2668595,
+ "verify_run_cost_usd": 0,
+ "lines_added": 3,
+ "lines_deleted": 2,
+ "files_changed": 2,
+ "weakened_asserts": [],
+ "weakened_count": 0,
+ "manual_fixes": [],
+ "notes": "One-line fix in shared createLetter helper (click 'New letter' button) fixed S2/S4/S5/S6; S3 locator list->table, row count still 3 scoped to tbody (header row excluded, same strength). Modal open is exercised implicitly (form lookup fails otherwise), but no test asserts dialog role, Cancel, or that the modal closes after save; the Edit-modal path is exercised by S4 via the unchanged Edit form locator. Healer had no shell, worked from failure snapshots. Verify run 3 had one S6 failure (row stuck in 'rendering' past 15s timeout, render worker slowness under machine load 3.5-4.4, not related to the change); a fourth run was 7/7.",
+ "green_stable": "2/3 (4th extra run 7/7; one S6 render-timeout flake)",
+ "commit": "6b178bb"
+}
