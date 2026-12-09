@@ -1,0 +1,9 @@
+Use the playwright-test-generator subagent to generate the tests for section "crm" of specs/prodlike.plan.md: one subagent call per scenario, sequentially, each with that scenario's full steps and expectations, seed file seed.spec.ts, and the file path the plan gives (tests/crm/...). Do not touch other groups' files.
+
+Pass these rules to every generator call (they are binding for the written file):
+- Import from the lane fixtures, never from @playwright/test directly: `import { test, expect, signIn, urls } from "../../fixtures";`. Read fixtures.ts first. Use fixtures `crew` (crew.admin = w-admin owner, crew.pa / crew.pb portal users, each {id,name,email,password}), `data` (API preconditions as w-admin: data.uid(suffix?) unique tagged label, data.letter, data.publish, data.waitReady, data.readyLetter, data.template, data.user(role, who?), data.crmConnect(account)), `session` (await session.admin(account?) / session.portal(account?) return a page in an isolated context already signed in; with no account, the sign-in form).
+- Test title must start with the scenario id, e.g. `test("L1 create draft", ...)`, inside `test.describe("crm", ...)`.
+- Every title/name you create comes from data.uid(); every user is crew.* or data.user(...). Find your rows by typing your unique title into "Search letters" (admin letters) or by filtering rows with hasText: your unique name/email. Never assert on counts, list position, empty states of shared lists, or other data.
+- No waitForTimeout or fixed sleeps. Use web-first assertions with explicit timeouts for async state: letter render 2-6 s (use 15 s), annual report 25-35 s (use 60 s, and set test.setTimeout(120_000) for that test).
+- Use role/label locators. The admin letters table and team/templates tables are shared with background traffic, so always scope to your own row: page.getByRole("row").filter({ hasText: T }).
+- Keep every assertion the plan lists; do not add scenarios.

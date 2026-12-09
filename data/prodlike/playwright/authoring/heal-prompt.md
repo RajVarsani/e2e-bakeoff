@@ -1,0 +1,2 @@
+Use the playwright-test-healer subagent to fix the failing test tests/auth/a2-viewer-read-only.spec.ts (project "auth", run it with the test_run tool). The other 17 tests pass; touch only this file.
+Rules: keep every assertion from the A2 row of ../../prodlike/SUITE.md (viewer row listed with role viewer; after sign out and sign in as the viewer: "You have read-only access." shown, no "Create letter" button, no Publish button, no Team nav). Do not weaken or delete assertions, do not add sleeps, do not use test.fixme. Fix the test, not the app.

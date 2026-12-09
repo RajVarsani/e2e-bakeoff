@@ -1,0 +1,59 @@
+name: playwright-prodlike
+on:
+  push:
+    branches: [prodlike-playwright]
+    paths:
+      - lanes/playwright-prodlike/**
+      - .github/workflows/playwright-prodlike.yml
+      - prodlike/**
+      - apps/**
+
+jobs:
+  suite:
+    name: shards ${{ matrix.shards }} / ${{ matrix.index }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { shards: 1, index: 1 }
+          - { shards: 2, index: 1 }
+          - { shards: 2, index: 2 }
+          - { shards: 4, index: 1 }
+          - { shards: 4, index: 2 }
+          - { shards: 4, index: 3 }
+          - { shards: 4, index: 4 }
+    env:
+      WORKERS: 4
+      PRODLIKE_LOCK: ${{ runner.temp }}/prodlike-bench.lock
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Boot prod-like stack (populate + noise)
+        run: bash prodlike/ci-boot.sh
+      - name: Install lane deps and browser
+        working-directory: lanes/playwright-prodlike
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Run suite through the harness
+        run: >-
+          bun prodlike/harness/run.ts --tool playwright --workers $WORKERS --mode ci --purpose ci
+          --shards ${{ matrix.shards }} --shard-index ${{ matrix.index }}
+          -- bash -c "cd lanes/playwright-prodlike && npx playwright test --workers $WORKERS --shard ${{ matrix.index }}/${{ matrix.shards }}"
+      - name: Stack and noise logs
+        if: failure()
+        run: tail -n 80 prodlike-stack.log prodlike-noise.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: run-s${{ matrix.shards }}-i${{ matrix.index }}
+          path: |
+            data/prodlike/runs/playwright/*.json
+            lanes/playwright-prodlike/playwright-report
+            lanes/playwright-prodlike/test-results
+          retention-days: 14
