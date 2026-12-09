@@ -1,11 +1,11 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:40:20.953Z",
+  "createdAt": "2026-12-09T15:44:36.898Z",
   "payload": {
     "actions": [
       {
         "name": "tap",
-        "summary": "tap button \"Edit\" in \"e2e-e2ecom-1209t153853-12ig-s2-letter-p…\"",
+        "summary": "tap button \"Edit\" in \"e2e-e2ecom-1209t154112-fjqm-s2-letter-r…\"",
         "target": {
           "role": "button",
           "name": "Edit",
@@ -29,7 +29,7 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "The \"Edit letter\" form is open for the letter e2e-e2ecom-1209t153853-12ig-s2-letter-pbiw. Its Title matches, and its Recipient is W4 Portal A e2ecom-1209T153853-12ig. I did not save or change anything.",
+    "summary": "The \"Edit letter\" dialog is open for the letter e2e-e2ecom-1209t154112-fjqm-s2-letter-rfco. Recipient W4 Portal A e2ecom-1209T154112-fjqm is selected, and the body holds the template text. I made no changes and did not save.",
     "startPath": "/",
     "endPath": "/",
     "endAnchors": [
@@ -39,60 +39,74 @@
       },
       {
         "role": "option",
-        "name": "Select a recipient"
-      },
-      {
-        "role": "button",
-        "name": "Save changes"
-      },
-      {
-        "role": "button",
-        "name": "Cancel"
-      },
-      {
-        "role": "form",
-        "name": "Edit letter"
-      },
-      {
-        "role": "combobox",
-        "name": "Recipient",
-        "value": "67"
-      }
-    ],
-    "goneAnchors": [
-      {
-        "role": "heading",
-        "name": "New letter"
-      },
-      {
-        "role": "textbox",
-        "name": "Title"
-      },
-      {
-        "role": "textbox",
-        "name": "Body"
-      },
-      {
-        "role": "option",
-        "name": "Select a recipient",
+        "name": "Letter",
         "states": [
           "selected"
         ]
       },
       {
-        "role": "button",
-        "name": "Save draft"
+        "role": "option",
+        "name": "Annual report"
       },
       {
-        "role": "form",
-        "name": "New letter"
+        "role": "option",
+        "name": "None",
+        "states": [
+          "selected"
+        ]
       },
       {
-        "role": "combobox",
-        "name": "Recipient"
+        "role": "option",
+        "name": "Quarterly performance summary"
+      },
+      {
+        "role": "option",
+        "name": "Market volatility update"
+      },
+      {
+        "role": "option",
+        "name": "Estate planning check-in"
+      },
+      {
+        "role": "option",
+        "name": "Select a recipient"
       }
     ],
-    "endWaitMs": 10105,
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Letters Admin"
+      },
+      {
+        "role": "button",
+        "name": "Sign out"
+      },
+      {
+        "role": "link",
+        "name": "Letters"
+      },
+      {
+        "role": "link",
+        "name": "Snippets"
+      },
+      {
+        "role": "link",
+        "name": "Team"
+      },
+      {
+        "role": "link",
+        "name": "Settings"
+      },
+      {
+        "role": "heading",
+        "name": "Letters"
+      },
+      {
+        "role": "button",
+        "name": "New letter"
+      }
+    ],
+    "endWaitMs": 10089,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

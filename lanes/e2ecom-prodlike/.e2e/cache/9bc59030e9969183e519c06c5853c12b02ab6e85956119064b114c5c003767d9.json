@@ -1,6 +1,6 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:38:28.855Z",
+  "createdAt": "2026-12-09T15:47:38.058Z",
   "payload": {
     "actions": [
       {
@@ -28,7 +28,7 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "The Templates page is open at /templates. The app calls it \"Snippets\". It shows the New template form and the templates table.",
+    "summary": "The Templates page (nav link \"Snippets\", path /templates) is open. It shows the \"Snippets\" heading, the New template form, and the templates table.",
     "startPath": "/",
     "endPath": "/templates",
     "endAnchors": [
@@ -45,6 +45,10 @@
         "name": "Name"
       },
       {
+        "role": "textbox",
+        "name": "Body"
+      },
+      {
         "role": "button",
         "name": "Save template"
       },
@@ -57,55 +61,44 @@
         "name": "Body"
       },
       {
-        "role": "cell",
-        "name": "Noise Investment update template 7a656e"
-      },
-      {
-        "role": "cell",
-        "name": "Dear {{recipient.name}},"
+        "role": "button",
+        "name": "Edit"
       }
     ],
     "goneAnchors": [
       {
         "role": "heading",
+        "name": "Letters"
+      },
+      {
+        "role": "button",
         "name": "New letter"
       },
       {
-        "role": "option",
-        "name": "Letter",
-        "states": [
-          "selected"
-        ]
+        "role": "searchbox",
+        "name": "Search letters"
       },
       {
-        "role": "option",
-        "name": "Annual report"
+        "role": "columnheader",
+        "name": "Title"
       },
       {
-        "role": "option",
-        "name": "None",
-        "states": [
-          "selected"
-        ]
+        "role": "columnheader",
+        "name": "Type"
       },
       {
-        "role": "option",
-        "name": "Noise Investment update template 7a656e"
+        "role": "columnheader",
+        "name": "Recipient"
       },
       {
-        "role": "option",
-        "name": "Noise Investment update template 06aa5c"
+        "role": "columnheader",
+        "name": "Status"
       },
       {
-        "role": "option",
-        "name": "Noise Risk profile template fca700"
-      },
-      {
-        "role": "option",
-        "name": "Noise ISA allowance template e0abb6"
+        "text": "Search letters"
       }
     ],
-    "endWaitMs": 10100,
+    "endWaitMs": 10091,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

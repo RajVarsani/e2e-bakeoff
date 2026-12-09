@@ -1,41 +1,53 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:26:08.955Z",
+  "createdAt": "2026-12-09T15:44:08.718Z",
   "payload": {
     "actions": [
       {
+        "name": "tap",
+        "summary": "tap button \"New letter\"",
+        "target": {
+          "role": "button",
+          "name": "New letter"
+        }
+      },
+      {
         "name": "type",
-        "summary": "type \"e2e-e2ecom-1209t151600-jjkk-l2-publish-…\" into textbox \"Title\"",
+        "summary": "type \"e2e-e2ecom-1209t154112-fjqm-l2-publish-…\" into textbox \"Title\" in \"New letter\"",
         "target": {
           "role": "textbox",
-          "name": "Title"
+          "name": "Title",
+          "within": "New letter"
         },
         "value": "{{param:/title}}"
       },
       {
         "name": "type",
-        "summary": "type \"Body e2e-e2ecom-1209t151600-jjkk-l2-b-a…\" into textbox \"Body\"",
+        "summary": "type \"Body e2e-e2ecom-1209t154112-fjqm-l2-b-z…\" into textbox \"Body\" in \"New letter\"",
         "target": {
           "role": "textbox",
-          "name": "Body"
+          "name": "Body",
+          "within": "New letter"
         },
         "value": "{{param:/body}}"
       },
       {
         "name": "select",
-        "summary": "select \"W2 Portal A e2ecom-1209T151600-jjkk (e2…\" in combobox \"Recipient\"",
+        "summary": "select \"W3 Portal A e2ecom-1209T154112-fjqm (e2…\" in combobox \"Recipient\" in \"New letter\"",
         "target": {
           "role": "combobox",
-          "name": "Recipient"
+          "name": "Recipient",
+          "within": "New letter"
         },
         "value": "{{param:/recipient}}"
       },
       {
         "name": "tap",
-        "summary": "tap button \"Save draft\"",
+        "summary": "tap button \"Save draft\" in \"New letter\"",
         "target": {
           "role": "button",
-          "name": "Save draft"
+          "name": "Save draft",
+          "within": "New letter"
         }
       }
     ],
@@ -55,7 +67,7 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Pressed Save draft. The new letter now shows in the list as a draft, type Letter, recipient W2 Portal A e2ecom-1209T151600-jjkk, with Send to client, Edit and Delete buttons.",
+    "summary": "Created the letter with the given title, body and recipient (W3 Portal A) via Save draft. It now appears in the Letters table with type Letter and status draft.",
     "startPath": "/",
     "endPath": "/",
     "endAnchors": [
@@ -97,7 +109,7 @@
         "name": "No letters match."
       }
     ],
-    "endWaitMs": 11647,
+    "endWaitMs": 11396,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

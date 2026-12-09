@@ -1,14 +1,23 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:40:20.951Z",
+  "createdAt": "2026-12-09T15:44:36.896Z",
   "payload": {
     "actions": [
       {
+        "name": "tap",
+        "summary": "tap button \"New letter\"",
+        "target": {
+          "role": "button",
+          "name": "New letter"
+        }
+      },
+      {
         "name": "select",
-        "summary": "select \"{{param:/template}}\" in combobox \"Start from template\"",
+        "summary": "select \"{{param:/template}}\" in combobox \"Start from template\" in \"New letter\"",
         "target": {
           "role": "combobox",
-          "name": "Start from template"
+          "name": "Start from template",
+          "within": "New letter"
         },
         "value": "{{param:/template}}"
       }
@@ -29,38 +38,81 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "The \"Start from template\" combobox now shows e2e-e2ecom-1209t153853-12ig-s2-tpl-pbiw selected (value 107). The Body textbox was filled with \"Template body e2e-e2ecom-1209t153853-12ig-s2-b-pbiw\". The Title is still empty.",
+    "summary": "Opened New letter form and selected the template under \"Start from template\"; Body auto-filled with \"Template body e2e-e2ecom-1209t154112-fjqm-s2-b-rfco\". Dialog still open.",
     "startPath": "/",
     "endPath": "/",
     "endAnchors": [
       {
-        "role": "option",
-        "name": "None"
+        "role": "heading",
+        "name": "New letter"
       },
       {
-        "role": "combobox",
-        "name": "Start from template",
-        "value": "107"
-      }
-    ],
-    "goneAnchors": [
-      {
         "role": "option",
-        "name": "None",
+        "name": "Letter",
         "states": [
           "selected"
         ]
       },
       {
-        "role": "textbox",
-        "name": "Body"
+        "role": "option",
+        "name": "Annual report"
       },
       {
-        "role": "combobox",
-        "name": "Start from template"
+        "role": "option",
+        "name": "None"
+      },
+      {
+        "role": "option",
+        "name": "Quarterly performance summary"
+      },
+      {
+        "role": "option",
+        "name": "Market volatility update"
+      },
+      {
+        "role": "option",
+        "name": "Estate planning check-in"
+      },
+      {
+        "role": "textbox",
+        "name": "Title"
       }
     ],
-    "endWaitMs": 10093,
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Letters Admin"
+      },
+      {
+        "role": "button",
+        "name": "Sign out"
+      },
+      {
+        "role": "link",
+        "name": "Letters"
+      },
+      {
+        "role": "link",
+        "name": "Snippets"
+      },
+      {
+        "role": "link",
+        "name": "Team"
+      },
+      {
+        "role": "link",
+        "name": "Settings"
+      },
+      {
+        "role": "heading",
+        "name": "Letters"
+      },
+      {
+        "role": "button",
+        "name": "New letter"
+      }
+    ],
+    "endWaitMs": 11375,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

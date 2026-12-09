@@ -1,50 +1,63 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:26:27.963Z",
+  "createdAt": "2026-12-09T15:44:38.312Z",
   "payload": {
     "actions": [
       {
+        "name": "tap",
+        "summary": "tap button \"New letter\"",
+        "target": {
+          "role": "button",
+          "name": "New letter"
+        }
+      },
+      {
         "name": "select",
-        "summary": "select \"Annual report\" in combobox \"Type\"",
+        "summary": "select \"Annual report\" in combobox \"Type\" in \"New letter\"",
         "target": {
           "role": "combobox",
-          "name": "Type"
+          "name": "Type",
+          "within": "New letter"
         },
         "value": "Annual report"
       },
       {
         "name": "type",
-        "summary": "type \"e2e-e2ecom-1209t151600-jjkk-l6-report-c…\" into textbox \"Title\"",
+        "summary": "type \"e2e-e2ecom-1209t154112-fjqm-l6-report-t…\" into textbox \"Title\" in \"New letter\"",
         "target": {
           "role": "textbox",
-          "name": "Title"
+          "name": "Title",
+          "within": "New letter"
         },
         "value": "{{param:/title}}"
       },
       {
         "name": "type",
-        "summary": "type \"Report body e2e-e2ecom-1209t151600-jjkk…\" into textbox \"Body\"",
+        "summary": "type \"Report body e2e-e2ecom-1209t154112-fjqm…\" into textbox \"Body\" in \"New letter\"",
         "target": {
           "role": "textbox",
-          "name": "Body"
+          "name": "Body",
+          "within": "New letter"
         },
         "value": "{{param:/body}}"
       },
       {
         "name": "select",
-        "summary": "select \"W1 Portal A e2ecom-1209T151600-jjkk (e2…\" in combobox \"Recipient\"",
+        "summary": "select \"W1 Portal A e2ecom-1209T154112-fjqm (e2…\" in combobox \"Recipient\" in \"New letter\"",
         "target": {
           "role": "combobox",
-          "name": "Recipient"
+          "name": "Recipient",
+          "within": "New letter"
         },
         "value": "{{param:/recipient}}"
       },
       {
         "name": "tap",
-        "summary": "tap button \"Save draft\"",
+        "summary": "tap button \"Save draft\" in \"New letter\"",
         "target": {
           "role": "button",
-          "name": "Save draft"
+          "name": "Save draft",
+          "within": "New letter"
         }
       }
     ],
@@ -64,7 +77,7 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Pressed Save draft with the form already filled (Annual report, title, body, W1 Portal A). The letters table now shows a draft row \"e2e-e2ecom-1209t151600-jjkk-l6-report-ci4u\", type Annual report, for W1 Portal A.",
+    "summary": "Created an Annual report letter with the given title, body and recipient via Save draft. The list now shows it as a draft row: type Annual report, recipient W1 Portal A.",
     "startPath": "/",
     "endPath": "/",
     "endAnchors": [
@@ -106,7 +119,7 @@
         "name": "No letters match."
       }
     ],
-    "endWaitMs": 12302,
+    "endWaitMs": 11400,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

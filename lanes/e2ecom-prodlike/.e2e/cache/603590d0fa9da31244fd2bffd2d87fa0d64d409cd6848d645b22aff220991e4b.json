@@ -1,11 +1,11 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:25:36.182Z",
+  "createdAt": "2026-12-09T15:44:34.787Z",
   "payload": {
     "actions": [
       {
         "name": "type",
-        "summary": "type \"e2e-e2ecom-1209t151600-jjkk-w4-admin@e2…\" into textbox \"Email\"",
+        "summary": "type \"e2e-e2ecom-1209t154112-fjqm-w3-admin@e2…\" into textbox \"Email\"",
         "target": {
           "role": "textbox",
           "name": "Email",
@@ -48,7 +48,7 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "The app is signed in. The header shows \"W4 Admin e2ecom-1209T151600-jjkk\" with a Sign out button, which matches the step's admin email. The Letters dashboard is showing (New letter form and letters table), so the sign-in took effect.",
+    "summary": "The app is now signed in. The header shows \"W3 Admin e2ecom-1209T154112-fjqm\" with a Sign out button, and the Letters list is displayed. I did not redo any actions. The replay's first recorded action typed a different (w4, 151600-jjkk) email, so the signed-in user is the only evidence that the corr…",
     "startPath": "/",
     "endPath": "/",
     "endAnchors": [
@@ -78,14 +78,11 @@
       },
       {
         "role": "heading",
-        "name": "New letter"
+        "name": "Letters"
       },
       {
-        "role": "option",
-        "name": "Letter",
-        "states": [
-          "selected"
-        ]
+        "role": "button",
+        "name": "New letter"
       }
     ],
     "goneAnchors": [
@@ -117,7 +114,7 @@
         "text": "Password"
       }
     ],
-    "endWaitMs": 10119,
+    "endWaitMs": 10205,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

@@ -1,41 +1,53 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:25:35.273Z",
+  "createdAt": "2026-12-09T15:44:56.118Z",
   "payload": {
     "actions": [
       {
+        "name": "tap",
+        "summary": "tap button \"New letter\"",
+        "target": {
+          "role": "button",
+          "name": "New letter"
+        }
+      },
+      {
         "name": "type",
-        "summary": "type \"e2e-e2ecom-1209t151600-jjkk-l1-draft-e3…\" into textbox \"Title\"",
+        "summary": "type \"e2e-e2ecom-1209t154112-fjqm-l1-draft-nr…\" into textbox \"Title\" in \"New letter\"",
         "target": {
           "role": "textbox",
-          "name": "Title"
+          "name": "Title",
+          "within": "New letter"
         },
         "value": "{{param:/title}}"
       },
       {
         "name": "type",
-        "summary": "type \"Draft body for L1\" into textbox \"Body\"",
+        "summary": "type \"Draft body for L1\" into textbox \"Body\" in \"New letter\"",
         "target": {
           "role": "textbox",
-          "name": "Body"
+          "name": "Body",
+          "within": "New letter"
         },
         "value": "Draft body for L1"
       },
       {
         "name": "select",
-        "summary": "select \"W1 Portal A e2ecom-1209T151600-jjkk (e2…\" in combobox \"Recipient\"",
+        "summary": "select \"W4 Portal A e2ecom-1209T154112-fjqm (e2…\" in combobox \"Recipient\" in \"New letter\"",
         "target": {
           "role": "combobox",
-          "name": "Recipient"
+          "name": "Recipient",
+          "within": "New letter"
         },
         "value": "{{param:/recipient}}"
       },
       {
         "name": "tap",
-        "summary": "tap button \"Save draft\"",
+        "summary": "tap button \"Save draft\" in \"New letter\"",
         "target": {
           "role": "button",
-          "name": "Save draft"
+          "name": "Save draft",
+          "within": "New letter"
         }
       }
     ],
@@ -55,7 +67,7 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Saved draft letter \"e2e-e2ecom-1209t151600-jjkk-l1-draft-e3mg\" for W1 Portal A; it now appears in the list with status draft.",
+    "summary": "Created the letter with the given title, body and recipient (W4 Portal A). It now appears in the Letters list with status \"draft\" and type Letter.",
     "startPath": "/",
     "endPath": "/",
     "endAnchors": [
@@ -97,7 +109,7 @@
         "name": "No letters match."
       }
     ],
-    "endWaitMs": 11370,
+    "endWaitMs": 11381,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

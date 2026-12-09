@@ -1,32 +1,35 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:26:47.366Z",
+  "createdAt": "2026-12-09T15:44:36.897Z",
   "payload": {
     "actions": [
       {
         "name": "type",
-        "summary": "type \"e2e-e2ecom-1209t151600-jjkk-s2-letter-z…\" into textbox \"Title\"",
+        "summary": "type \"e2e-e2ecom-1209t154112-fjqm-s2-letter-r…\" into textbox \"Title\" in \"New letter\"",
         "target": {
           "role": "textbox",
-          "name": "Title"
+          "name": "Title",
+          "within": "New letter"
         },
         "value": "{{param:/title}}"
       },
       {
         "name": "select",
-        "summary": "select \"W4 Portal A e2ecom-1209T151600-jjkk (e2…\" in combobox \"Recipient\"",
+        "summary": "select \"W4 Portal A e2ecom-1209T154112-fjqm (e2…\" in combobox \"Recipient\" in \"New letter\"",
         "target": {
           "role": "combobox",
-          "name": "Recipient"
+          "name": "Recipient",
+          "within": "New letter"
         },
         "value": "{{param:/recipient}}"
       },
       {
         "name": "tap",
-        "summary": "tap button \"Save draft\"",
+        "summary": "tap button \"Save draft\" in \"New letter\"",
         "target": {
           "role": "button",
-          "name": "Save draft"
+          "name": "Save draft",
+          "within": "New letter"
         }
       }
     ],
@@ -46,65 +49,81 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Title and recipient W4 Portal A were set; tapped Save draft. The letters table now shows a draft row \"e2e-e2ecom-1209t151600-jjkk-s2-letter-z4cl\", Letter, W4 Portal A, and the form reset.",
+    "summary": "The dialog closed and the Letters list now shows one row. Its title is e2e-e2ecom-1209t154112-fjqm-s2-letter-rfco, its type is Letter, its recipient is W4 Portal A e2ecom-1209T154112-fjqm, and its status is draft. The letter was created, so I did not repeat any actions.",
     "startPath": "/",
     "endPath": "/",
     "endAnchors": [
       {
+        "role": "heading",
+        "name": "Letters Admin"
+      },
+      {
+        "role": "button",
+        "name": "Sign out"
+      },
+      {
+        "role": "link",
+        "name": "Letters"
+      },
+      {
+        "role": "link",
+        "name": "Snippets"
+      },
+      {
+        "role": "link",
+        "name": "Team"
+      },
+      {
+        "role": "link",
+        "name": "Settings"
+      },
+      {
+        "role": "heading",
+        "name": "Letters"
+      },
+      {
+        "role": "button",
+        "name": "New letter"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "New letter"
+      },
+      {
         "role": "option",
-        "name": "None",
+        "name": "Letter",
         "states": [
           "selected"
         ]
       },
       {
-        "role": "textbox",
-        "name": "Body"
+        "role": "option",
+        "name": "Annual report"
       },
-      {
-        "role": "cell",
-        "name": "Letter"
-      },
-      {
-        "text": "draft"
-      },
-      {
-        "role": "button",
-        "name": "Send to client"
-      },
-      {
-        "role": "button",
-        "name": "Edit"
-      },
-      {
-        "role": "button",
-        "name": "Delete"
-      },
-      {
-        "role": "combobox",
-        "name": "Start from template"
-      }
-    ],
-    "goneAnchors": [
       {
         "role": "option",
         "name": "None"
       },
       {
-        "role": "cell",
-        "name": "No letters match."
+        "role": "option",
+        "name": "Quarterly performance summary"
       },
       {
-        "role": "combobox",
-        "name": "Start from template",
-        "value": "59"
+        "role": "option",
+        "name": "Market volatility update"
       },
       {
-        "role": "row",
-        "name": "No letters match."
+        "role": "option",
+        "name": "Estate planning check-in"
+      },
+      {
+        "role": "textbox",
+        "name": "Title"
       }
     ],
-    "endWaitMs": 12199,
+    "endWaitMs": 10098,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",
