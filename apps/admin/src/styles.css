@@ -14,3 +14,11 @@ th, td { text-align: left; padding: 8px; border-bottom: 1px solid #eee; font-siz
 .status-rendering { background: #fde9a8; } .status-ready { background: #bfe8c2; } .status-failed { background: #f5b5b5; }
 .error { color: #b00020; } .ok { color: #1b6e2a; }
 article { background: #fff; padding: 16px; border: 1px solid #ddd; border-radius: 6px; white-space: pre-wrap; }
+nav { display: flex; gap: 16px; padding: 8px 24px; background: #fff; border-bottom: 1px solid #ddd; }
+nav a { color: #333; text-decoration: none; font-size: 14px; padding: 4px 0; }
+nav a[aria-current="page"] { font-weight: 600; border-bottom: 2px solid #333; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+.search { margin-bottom: 12px; }
+dialog { border: 1px solid #bbb; border-radius: 6px; padding: 16px 20px; }
+dialog::backdrop { background: rgba(0,0,0,.4); }
+dialog h2 { margin-top: 0; font-size: 18px; }

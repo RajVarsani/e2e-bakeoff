@@ -16,4 +16,4 @@ export async function api<T>(path: string, init: { method?: string; body?: unkno
   return data as T;
 }
 
-export type User = { id: number; email: string; name: string; role: "admin" | "portal" };
+export type User = { id: number; email: string; name: string; role: "owner" | "editor" | "viewer" | "portal"; firmId?: number; firmName?: string };

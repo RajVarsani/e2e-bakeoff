@@ -12,7 +12,7 @@ const REDIRECT_URI = `${location.origin}/crm/callback`;
 export default function App() {
   const { user, setUser, loading, logout } = useSession();
   if (loading) return <main><p>Loading...</p></main>;
-  if (!user) return <Login role="portal" onLogin={setUser} />;
+  if (!user) return <Login app="portal" onLogin={setUser} />;
   const path = location.pathname;
   const letterId = path.match(/^\/letters\/(\d+)$/)?.[1];
   return (
@@ -31,7 +31,7 @@ function usePoll<T>(fn: () => Promise<T>, ms: number) {
   const [error, setError] = useState<{ status?: number; message: string } | null>(null);
   const run = useCallback(() => fn().then(setData).catch((e) => setError(e)), [fn]);
   useEffect(() => { run(); const t = setInterval(run, ms); return () => clearInterval(t); }, [run, ms]);
-  return { data, error };
+  return { data, error, run };
 }
 
 function Inbox() {
@@ -73,7 +73,8 @@ function LetterView({ id }: { id: number }) {
 
 function CrmPanel() {
   const fetchCrm = useCallback(() => api<Crm>("/crm/connection"), []);
-  const { data } = usePoll(fetchCrm, 5000);
+  const { data, run } = usePoll(fetchCrm, 5000);
+  const disconnect = async () => { await api("/crm/connection", { method: "DELETE" }); await run(); };
   const connect = () => {
     const q = new URLSearchParams({ client_id: "portal-app", response_type: "code", redirect_uri: REDIRECT_URI, state: crypto.randomUUID() });
     sessionStorage.setItem("crm_state", q.get("state")!);
@@ -85,6 +86,7 @@ function CrmPanel() {
       {data?.connected ? (
         <>
           <p className="ok" role="status">CRM connected</p>
+          <button className="secondary" onClick={disconnect}>Disconnect CRM</button>
           <h3>Clients</h3>
           <ul aria-label="CRM clients">{data.clients.map((c) => <li key={c.id}>{c.name} ({c.email})</li>)}</ul>
         </>

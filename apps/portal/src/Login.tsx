@@ -1,14 +1,13 @@
 import { useState, type FormEvent } from "react";
 import { api, setToken, type User } from "./api";
 
-export default function Login({ role, onLogin }: { role: User["role"]; onLogin: (u: User) => void }) {
+export default function Login({ app, onLogin }: { app: "admin" | "portal"; onLogin: (u: User) => void }) {
   const [error, setError] = useState("");
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const f = new FormData(e.currentTarget);
     try {
-      const r = await api<{ token: string; user: User }>("/auth/login", { method: "POST", body: { email: f.get("email"), password: f.get("password") } });
-      if (r.user.role !== role) { setError("This account cannot sign in here"); return; }
+      const r = await api<{ token: string; user: User }>("/auth/login", { method: "POST", body: { email: f.get("email"), password: f.get("password"), app } });
       setToken(r.token);
       onLogin(r.user);
     } catch (err) {

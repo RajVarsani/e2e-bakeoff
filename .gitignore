@@ -3,3 +3,6 @@ dist
 *.db
 *.db-*
 .env
+data/prodlike/dist-*/
+data/prodlike/noise-log.jsonl
+data/prodlike/populate.json
