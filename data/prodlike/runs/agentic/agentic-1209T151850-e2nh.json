@@ -1,0 +1,394 @@
+{
+  "tool": "agentic",
+  "runId": "agentic-1209T151850-e2nh",
+  "mode": "local",
+  "purpose": "authoring",
+  "workers": 8,
+  "shards": 1,
+  "shardIndex": null,
+  "group": null,
+  "noise": true,
+  "startedAt": 1796829596839,
+  "endedAt": 1796829677719,
+  "wallMs": 80880,
+  "criticalPathMs": 77105,
+  "tests": [
+    {
+      "id": "C1",
+      "start": 1796829600608,
+      "end": 1796829626410,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "llm": {
+        "calls": 9,
+        "in": 15007,
+        "out": 823,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.0574
+      },
+      "group": "crm",
+      "shard": null,
+      "durationMs": 25802
+    },
+    {
+      "id": "S2",
+      "start": 1796829601089,
+      "end": 1796829629150,
+      "status": "passed",
+      "worker": 8,
+      "attempts": 1,
+      "llm": {
+        "calls": 9,
+        "in": 43491,
+        "out": 933,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.1445
+      },
+      "group": "settings",
+      "shard": null,
+      "durationMs": 28061
+    },
+    {
+      "id": "A2",
+      "start": 1796829600619,
+      "end": 1796829634493,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "llm": {
+        "calls": 12,
+        "in": 63584,
+        "out": 845,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.2034
+      },
+      "group": "auth",
+      "shard": null,
+      "durationMs": 33874
+    },
+    {
+      "id": "L4",
+      "start": 1796829600799,
+      "end": 1796829638372,
+      "status": "passed",
+      "worker": 5,
+      "attempts": 1,
+      "llm": {
+        "calls": 10,
+        "in": 46489,
+        "out": 1174,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.1571
+      },
+      "group": "letters",
+      "shard": null,
+      "durationMs": 37573
+    },
+    {
+      "id": "L3",
+      "start": 1796829600607,
+      "end": 1796829638812,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "llm": {
+        "calls": 10,
+        "in": 46383,
+        "out": 1043,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.1548
+      },
+      "group": "letters",
+      "shard": null,
+      "durationMs": 38205
+    },
+    {
+      "id": "L2",
+      "start": 1796829600606,
+      "end": 1796829644683,
+      "status": "passed",
+      "worker": 4,
+      "attempts": 1,
+      "llm": {
+        "calls": 12,
+        "in": 49700,
+        "out": 1335,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.1691
+      },
+      "group": "letters",
+      "shard": null,
+      "durationMs": 44077
+    },
+    {
+      "id": "C3",
+      "start": 1796829638812,
+      "end": 1796829649400,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "llm": {
+        "calls": 3,
+        "in": 5355,
+        "out": 218,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.0193
+      },
+      "group": "crm",
+      "shard": null,
+      "durationMs": 10588
+    },
+    {
+      "id": "C2",
+      "start": 1796829626410,
+      "end": 1796829649636,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "llm": {
+        "calls": 10,
+        "in": 16588,
+        "out": 587,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.0586
+      },
+      "group": "crm",
+      "shard": null,
+      "durationMs": 23226
+    },
+    {
+      "id": "S4",
+      "start": 1796829600598,
+      "end": 1796829652058,
+      "status": "passed",
+      "worker": 6,
+      "attempts": 1,
+      "llm": {
+        "calls": 17,
+        "in": 58842,
+        "out": 1795,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.2035
+      },
+      "group": "settings",
+      "shard": null,
+      "durationMs": 51460
+    },
+    {
+      "id": "A3",
+      "start": 1796829638373,
+      "end": 1796829653465,
+      "status": "passed",
+      "worker": 5,
+      "attempts": 1,
+      "llm": {
+        "calls": 6,
+        "in": 23259,
+        "out": 425,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.0762
+      },
+      "group": "auth",
+      "shard": null,
+      "durationMs": 15092
+    },
+    {
+      "id": "S3",
+      "start": 1796829629150,
+      "end": 1796829654487,
+      "status": "passed",
+      "worker": 8,
+      "attempts": 1,
+      "llm": {
+        "calls": 9,
+        "in": 22169,
+        "out": 794,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.0784
+      },
+      "group": "settings",
+      "shard": null,
+      "durationMs": 25337
+    },
+    {
+      "id": "L5",
+      "start": 1796829634493,
+      "end": 1796829658112,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "llm": {
+        "calls": 6,
+        "in": 33996,
+        "out": 556,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.1103
+      },
+      "group": "letters",
+      "shard": null,
+      "durationMs": 23619
+    },
+    {
+      "id": "S1",
+      "start": 1796829649400,
+      "end": 1796829660481,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "llm": {
+        "calls": 4,
+        "in": 10996,
+        "out": 317,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.0377
+      },
+      "group": "settings",
+      "shard": null,
+      "durationMs": 11081
+    },
+    {
+      "id": "L1",
+      "start": 1796829644683,
+      "end": 1796829661988,
+      "status": "passed",
+      "worker": 4,
+      "attempts": 1,
+      "llm": {
+        "calls": 6,
+        "in": 32934,
+        "out": 526,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.1067
+      },
+      "group": "letters",
+      "shard": null,
+      "durationMs": 17305
+    },
+    {
+      "id": "A5",
+      "start": 1796829653465,
+      "end": 1796829663368,
+      "status": "passed",
+      "worker": 5,
+      "attempts": 1,
+      "llm": {
+        "calls": 4,
+        "in": 7518,
+        "out": 259,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.0264
+      },
+      "group": "auth",
+      "shard": null,
+      "durationMs": 9903
+    },
+    {
+      "id": "A4",
+      "start": 1796829649636,
+      "end": 1796829665148,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "llm": {
+        "calls": 3,
+        "in": 4282,
+        "out": 516,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.0206
+      },
+      "group": "auth",
+      "shard": null,
+      "durationMs": 15512
+    },
+    {
+      "id": "A1",
+      "start": 1796829652058,
+      "end": 1796829671402,
+      "status": "passed",
+      "worker": 6,
+      "attempts": 1,
+      "llm": {
+        "calls": 7,
+        "in": 15460,
+        "out": 547,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.0546
+      },
+      "group": "auth",
+      "shard": null,
+      "durationMs": 19344
+    },
+    {
+      "id": "L6",
+      "start": 1796829600597,
+      "end": 1796829677702,
+      "status": "passed",
+      "worker": 7,
+      "attempts": 1,
+      "llm": {
+        "calls": 18,
+        "in": 71455,
+        "out": 2199,
+        "cached": 0,
+        "rateLimited": 0,
+        "usd": 0.2474
+      },
+      "group": "letters",
+      "shard": null,
+      "durationMs": 77105
+    }
+  ],
+  "llm": {
+    "calls": 155,
+    "inputTokens": 567508,
+    "outputTokens": 14892,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "usd": 1.9259,
+    "rateLimited": 0,
+    "model": "claude-sonnet-5-5"
+  },
+  "cleanup": {
+    "ranSafetyNet": false
+  },
+  "leftovers": {
+    "runId": "agentic-1209T151850-e2nh",
+    "tag": "e2e-agentic-1209t151850-e2nh",
+    "counts": {
+      "letters": 0,
+      "templates": 0,
+      "users": 0,
+      "crm_connections": 0,
+      "sessions": 0
+    },
+    "total": 0
+  },
+  "foreignMutations": {
+    "runId": "agentic-1209T151850-e2nh",
+    "count": 0,
+    "entries": [],
+    "otherRunTagged": {
+      "count": 0,
+      "entries": []
+    }
+  },
+  "exitCode": 0
+}

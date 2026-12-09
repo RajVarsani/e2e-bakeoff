@@ -1,0 +1,49 @@
+name: agentic-prodlike
+# Runs only for commits whose message contains [ci-agentic] (each run spends LLM tokens); repeat with `gh run rerun`.
+on:
+  push:
+    branches: [prodlike-agentic]
+jobs:
+  suite:
+    if: contains(github.event.head_commit.message, '[ci-agentic]')
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: letters, group: letters, workers: 4 }
+          - { name: crm, group: crm, workers: 3 }
+          - { name: auth, group: auth, workers: 4 }
+          - { name: settings, group: settings, workers: 4 }
+          - { name: all-8w, group: "", workers: 8 }
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      PRODLIKE_LOCK: ${{ github.workspace }}/../prodlike.lock
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Lane deps and Chromium
+        working-directory: lanes/agentic-prodlike
+        run: |
+          npm ci --no-audit --no-fund
+          npx --yes playwright@latest install --with-deps chromium
+      - name: Boot prod-like stack with noise
+        run: bash prodlike/ci-boot.sh
+      - name: Suite
+        run: |
+          G="${{ matrix.group }}"
+          bun prodlike/harness/run.ts --tool agentic --mode ci --purpose ci --workers ${{ matrix.workers }} ${G:+--group $G} \
+            -- lanes/agentic-prodlike/go.sh --workers ${{ matrix.workers }} ${G:+--group $G}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: agentic-prodlike-${{ matrix.name }}
+          path: |
+            data/prodlike/runs/agentic/
+            data/prodlike/agentic/failures/
+            prodlike-stack.log
+            prodlike-noise.log
