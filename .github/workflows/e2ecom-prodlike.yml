@@ -44,6 +44,12 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           NOISE: "1"
         run: bun prodlike/harness/run.ts --tool e2ecom --workers 4 --mode ci --purpose ci -- bash lanes/e2ecom-prodlike/run.sh
+      - name: Print run JSON summary
+        if: ${{ !cancelled() }}
+        run: |
+          for f in $(grep -l '"mode": *"ci"' data/prodlike/runs/e2ecom/*.json); do
+            jq -c --arg run "${{ github.run_id }}-a${{ github.run_attempt }}" '{run:$run,runId,shards,shardIndex,wallMs,exitCode,llm,tests:[.tests[]|{id,status,attempts,worker,durationMs,failureCause}]}' "$f"
+          done
       - name: Upload artifacts
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4
@@ -91,6 +97,12 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           NOISE: "1"
         run: bun prodlike/harness/run.ts --tool e2ecom --workers 4 --mode ci --purpose ci --shards 3 --shard-index ${{ matrix.shard }} -- bash lanes/e2ecom-prodlike/run.sh --shard ${{ matrix.shard }}/3 --pass-with-no-tests
+      - name: Print run JSON summary
+        if: ${{ !cancelled() }}
+        run: |
+          for f in $(grep -l '"mode": *"ci"' data/prodlike/runs/e2ecom/*.json); do
+            jq -c --arg run "${{ github.run_id }}-a${{ github.run_attempt }}" '{run:$run,runId,shards,shardIndex,wallMs,exitCode,llm,tests:[.tests[]|{id,status,attempts,worker,durationMs,failureCause}]}' "$f"
+          done
       - name: Upload artifacts
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4
