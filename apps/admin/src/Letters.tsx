@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
+import { useCallback, useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { api, type User } from "./api";
 import ConfirmDialog from "./ConfirmDialog";
 
@@ -26,6 +26,9 @@ export default function Letters({ user }: { user: User }) {
   const [title, setTitle] = useState("");
   const [body, setBody] = useState("");
   const [recipient, setRecipient] = useState("");
+  const [open, setOpen] = useState(false);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const headingId = useId();
 
   const load = useCallback(() => {
     const asked = qRef.current;
@@ -43,11 +46,20 @@ export default function Letters({ user }: { user: User }) {
   }, [q, load]);
   useEffect(() => { const t = setInterval(load, 1000); return () => clearInterval(t); }, [load]);
 
+  useEffect(() => {
+    const d = dialogRef.current;
+    if (!d) return;
+    if (open && !d.open) d.showModal();
+    if (!open && d.open) d.close();
+  }, [open]);
   function resetForm() {
-    setEditing(null); setKind("letter"); setTemplate(""); setTitle(""); setBody(""); setRecipient("");
+    setEditing(null); setKind("letter"); setTemplate(""); setTitle(""); setBody(""); setRecipient(""); setOpen(false);
+  }
+  function startNew() {
+    resetForm(); setError(""); setOpen(true);
   }
   function startEdit(l: Letter) {
-    setEditing(l); setKind(l.kind); setTemplate(""); setTitle(l.title); setBody(l.body); setRecipient(String(l.recipientId));
+    setEditing(l); setKind(l.kind); setTemplate(""); setTitle(l.title); setBody(l.body); setRecipient(String(l.recipientId)); setError(""); setOpen(true);
   }
   function pickTemplate(id: string) {
     setTemplate(id);
@@ -82,9 +94,16 @@ export default function Letters({ user }: { user: User }) {
   const heading = editing ? "Edit letter" : "New letter";
   return (
     <main>
-      {readOnly ? <p>You have read-only access.</p> : (
-        <>
-          <h2>{heading}</h2>
+      <div className="page-head">
+        <h2>Letters</h2>
+        {!readOnly && <button type="button" onClick={startNew}>New letter</button>}
+      </div>
+      {readOnly && <p>You have read-only access.</p>}
+      {!open && error && <p className="error" role="alert">{error}</p>}
+      {!readOnly && (
+        <dialog ref={dialogRef} role="dialog" aria-modal="true" aria-labelledby={headingId} className="form-dialog"
+          onCancel={(e) => { e.preventDefault(); resetForm(); }}>
+          <h2 id={headingId}>{heading}</h2>
           <form onSubmit={save} aria-label={heading}>
             <label>Type
               <select value={kind} onChange={(e) => setKind(e.target.value)}>
@@ -106,16 +125,15 @@ export default function Letters({ user }: { user: User }) {
                 {recipients.map((r) => <option key={r.id} value={r.id}>{r.name} ({r.email})</option>)}
               </select>
             </label>
+            {error && <p className="error" role="alert">{error}</p>}
             <div className="row">
               <button type="submit">{editing ? "Save changes" : "Save draft"}</button>
-              {editing && <button type="button" className="secondary" onClick={resetForm}>Cancel</button>}
+              <button type="button" className="secondary" onClick={resetForm}>Cancel</button>
             </div>
           </form>
-        </>
+        </dialog>
       )}
-      {error && <p className="error" role="alert">{error}</p>}
 
-      <h2>Letters</h2>
       <label className="search">Search letters <input type="search" value={q} onChange={(e) => setQ(e.target.value)} /></label>
       <table>
         <thead><tr><th>Title</th><th>Type</th><th>Recipient</th><th>Status</th><th>Actions</th></tr></thead>
