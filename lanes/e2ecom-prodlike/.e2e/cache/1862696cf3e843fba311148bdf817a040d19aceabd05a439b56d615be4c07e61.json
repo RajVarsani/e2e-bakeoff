@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:10:58.940Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Disable\" in \"{{param:/name}}\"",
+        "target": {
+          "role": "button",
+          "name": "Disable",
+          "within": "{{param:/name}}"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/auth/a3-disabled-user.e2e.ts::auth::A3%20disabled%20user%20cannot%20sign%20in",
+      "targetId": "web",
+      "instructionDigest": "4ba9d07f2afb5a2950110e468ecc5bf9064d8042030a2c2f957973a8b83369f1",
+      "paramsDigest": "fe0ec8977efb238a3e5162352b4795a58c1c48aba3db662213434916bb6b17cc",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "The Team table row for e2e-e2ecom-1209t151031-8qpr-a3-e-6cpu now shows status \"disabled\" with an \"Enable\" button, so the Disable tap took effect.",
+    "startPath": "/team",
+    "endPath": "/team",
+    "endAnchors": [
+      {
+        "role": "row",
+        "name": "{{param:/name}} {{param:/name}}@e2e.example.test editor disabled Enable Delete"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "row",
+        "name": "{{param:/name}} {{param:/name}}@e2e.example.test editor active Disable Delete"
+      }
+    ],
+    "endWaitMs": 10102,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

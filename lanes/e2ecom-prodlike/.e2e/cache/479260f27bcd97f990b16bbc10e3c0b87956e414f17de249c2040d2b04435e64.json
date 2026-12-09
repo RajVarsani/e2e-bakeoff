@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:06:22.361Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Sign out\"",
+        "target": {
+          "role": "button",
+          "name": "Sign out"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"e2e-e2ecom-1209t150607-xpbk-a3-e-1fqy@e…\" into textbox \"Email\"",
+        "target": {
+          "role": "textbox",
+          "name": "Email",
+          "inputPurpose": "username"
+        },
+        "value": "{{param:/email}}"
+      },
+      {
+        "name": "type",
+        "summary": "type \"{{param:/password}}\" into textbox \"Password\"",
+        "target": {
+          "role": "textbox",
+          "name": "Password",
+          "inputPurpose": "password"
+        },
+        "value": "{{param:/password}}"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Sign in\"",
+        "target": {
+          "role": "button",
+          "name": "Sign in"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/auth/a3-disabled-user.e2e.ts::auth::A3%20disabled%20user%20cannot%20sign%20in",
+      "targetId": "web",
+      "instructionDigest": "d9f3ddfa3fe88f596f688ecf1ba75d206666e479bc6e5f1076fbab18d406a4a3",
+      "paramsDigest": "70965eae733365b5046f42ee95c9609d5063505e8bec474171837db72d21cb89",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Signed out, then tried to sign in as the disabled user. Sign-in was refused: an alert \"Account disabled\" appeared and the Sign in form stayed on screen.",
+    "startPath": "/team",
+    "endPath": "/team",
+    "endAnchors": [
+      {
+        "role": "alert",
+        "name": "Account disabled"
+      },
+      {
+        "role": "heading",
+        "name": "Sign in"
+      },
+      {
+        "role": "button",
+        "name": "Sign in"
+      },
+      {
+        "role": "form",
+        "name": "Sign in"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Letters Admin"
+      },
+      {
+        "role": "button",
+        "name": "Sign out"
+      },
+      {
+        "role": "link",
+        "name": "Letters"
+      },
+      {
+        "role": "link",
+        "name": "Templates"
+      },
+      {
+        "role": "link",
+        "name": "Team"
+      },
+      {
+        "role": "link",
+        "name": "Settings"
+      },
+      {
+        "role": "heading",
+        "name": "Team"
+      },
+      {
+        "role": "textbox",
+        "name": "Name"
+      }
+    ],
+    "endWaitMs": 11479,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:09:44.665Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Delete\" in \"e2e-e2ecom-1209t150919-s6f4-s3-after-dg…\"",
+        "target": {
+          "role": "button",
+          "name": "Delete",
+          "within": "{{param:/name}}"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Delete\" in \"Delete template?\"",
+        "target": {
+          "role": "button",
+          "name": "Delete",
+          "within": "Delete template?"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/settings/s3-edit-delete-template.e2e.ts::settings::S3%20edit%20and%20delete%20template",
+      "targetId": "web",
+      "instructionDigest": "d2274a42e25bfdc89fac7cb080f51927a8827b27475b14c3a170d0d8f014435a",
+      "paramsDigest": "fe0ec8977efb238a3e5162352b4795a58c1c48aba3db662213434916bb6b17cc",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "The Templates table no longer has a row named e2e-e2ecom-1209t150919-s6f4-s3-after-dg9r, so the delete went through. I did not watch the confirmation dialog myself, only the replayed taps and the end state. The remaining rows are s2-tpl-c383, Quarterly performance summary, Market volatility update …",
+    "startPath": "/templates",
+    "endPath": "/templates",
+    "goneAnchors": [
+      {
+        "role": "cell",
+        "name": "{{param:/name}}"
+      },
+      {
+        "role": "cell",
+        "name": "Body e2e-e2ecom-1209t150919-s6f4-s3-b-dg9r"
+      },
+      {
+        "role": "row",
+        "name": "{{param:/name}} Body e2e-e2ecom-1209t150919-s6f4-s3-b-dg9r Edit Delete"
+      }
+    ],
+    "endWaitMs": 10092,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:06:22.359Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Team\"",
+        "target": {
+          "role": "link",
+          "name": "Team"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/auth/a3-disabled-user.e2e.ts::auth::A3%20disabled%20user%20cannot%20sign%20in",
+      "targetId": "web",
+      "instructionDigest": "7c541a97c5c7da00ed138d047c339c08616495095a002ada58a5afa1a974f582",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Tapped the Team link. The Team page opened at /team and shows the Add user form and the users table.",
+    "startPath": "/",
+    "endPath": "/team",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Team"
+      },
+      {
+        "role": "textbox",
+        "name": "Name"
+      },
+      {
+        "role": "textbox",
+        "name": "Email"
+      },
+      {
+        "role": "option",
+        "name": "Owner"
+      },
+      {
+        "role": "option",
+        "name": "Editor",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "option",
+        "name": "Viewer"
+      },
+      {
+        "role": "option",
+        "name": "Portal"
+      },
+      {
+        "role": "textbox",
+        "name": "Password",
+        "inputPurpose": "password"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "New letter"
+      },
+      {
+        "role": "option",
+        "name": "Letter",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "option",
+        "name": "Annual report"
+      },
+      {
+        "role": "option",
+        "name": "None",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "option",
+        "name": "Noise Risk profile template 3d6f6b"
+      },
+      {
+        "role": "option",
+        "name": "Quarterly performance summary"
+      },
+      {
+        "role": "option",
+        "name": "Market volatility update"
+      },
+      {
+        "role": "option",
+        "name": "Estate planning check-in"
+      }
+    ],
+    "endWaitMs": 11320,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

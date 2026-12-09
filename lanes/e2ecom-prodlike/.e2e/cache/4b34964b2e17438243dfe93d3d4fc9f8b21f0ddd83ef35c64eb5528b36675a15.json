@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:07:05.112Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Delete\" in \"e2e-e2ecom-1209t150607-xpbk-l5-delete-9…\"",
+        "target": {
+          "role": "button",
+          "name": "Delete",
+          "within": "{{param:/title}}"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Delete\" in \"Delete letter?\"",
+        "target": {
+          "role": "button",
+          "name": "Delete",
+          "within": "Delete letter?"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/letters/l5-delete-draft.e2e.ts::letters::L5%20delete%20draft",
+      "targetId": "web",
+      "instructionDigest": "795039dd01516adc2865444ca40780ddb4e5bb6f66bbfb1d722c7c6e3e53cac8",
+      "paramsDigest": "3938217532ae508e28bf428c56c1e018b551cf46b9c1081517c16d2acf32844d",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Deleted the letter via Delete and confirmed the \"Delete letter?\" dialog. The search for its title now shows \"No letters match.\"",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "cell",
+        "name": "No letters match."
+      },
+      {
+        "role": "row",
+        "name": "No letters match."
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "cell",
+        "name": "Letter"
+      },
+      {
+        "text": "draft"
+      },
+      {
+        "role": "button",
+        "name": "Publish"
+      },
+      {
+        "role": "button",
+        "name": "Edit"
+      },
+      {
+        "role": "button",
+        "name": "Delete"
+      },
+      {
+        "role": "cell",
+        "name": "draft"
+      },
+      {
+        "role": "cell",
+        "name": "Publish Edit Delete"
+      }
+    ],
+    "endWaitMs": 11356,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

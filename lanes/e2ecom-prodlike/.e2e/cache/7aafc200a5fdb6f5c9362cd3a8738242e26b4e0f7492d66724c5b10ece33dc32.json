@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:07:51.431Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"e2e-e2ecom-1209t150711-jxum-a2-viewer-w…\" into textbox \"Name\"",
+        "target": {
+          "role": "textbox",
+          "name": "Name"
+        },
+        "value": "{{param:/name}}"
+      },
+      {
+        "name": "type",
+        "summary": "type \"e2e-e2ecom-1209t150711-jxum-a2-viewer-w…\" into textbox \"Email\"",
+        "target": {
+          "role": "textbox",
+          "name": "Email"
+        },
+        "value": "{{param:/email}}"
+      },
+      {
+        "name": "select",
+        "summary": "select \"Viewer\" in combobox \"Role\"",
+        "target": {
+          "role": "combobox",
+          "name": "Role"
+        },
+        "value": "Viewer"
+      },
+      {
+        "name": "type",
+        "summary": "type \"{{param:/password}}\" into textbox \"Password\"",
+        "target": {
+          "role": "textbox",
+          "name": "Password",
+          "inputPurpose": "password"
+        },
+        "value": "{{param:/password}}"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Add user\"",
+        "target": {
+          "role": "button",
+          "name": "Add user"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/auth/a2-viewer-read-only.e2e.ts::auth::A2%20viewer%20is%20read-only",
+      "targetId": "web",
+      "instructionDigest": "3124ba1b456475c0fd13d231519cd4adfbce8f31d475a9fccbb567ba080db994",
+      "paramsDigest": "fcf9fdef99d68cc441078764496abfcd38a355de2bbd27bb2bca1157a44a7e3c",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "The Team table now has a row for e2e-e2ecom-1209t150711-jxum-a2-viewer-wg4l with email e2e-e2ecom-1209t150711-jxum-a2-viewer-wg4l@e2e.example.test, role viewer, status active. The add-user form has reset. I didn't re-run the add after the replay, so the user was created once.",
+    "startPath": "/team",
+    "endPath": "/team",
+    "endAnchors": [
+      {
+        "role": "cell",
+        "name": "{{param:/name}}"
+      },
+      {
+        "role": "cell",
+        "name": "{{param:/email}}"
+      },
+      {
+        "role": "row",
+        "name": "{{param:/name}} {{param:/email}} viewer active Disable Delete"
+      }
+    ],
+    "endWaitMs": 10112,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:12:12.254Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Edit\" in \"e2e-e2ecom-1209t151151-xqnu-s3-before-0…\"",
+        "target": {
+          "role": "button",
+          "name": "Edit",
+          "within": "{{param:/from}}"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"e2e-e2ecom-1209t151151-xqnu-s3-after-0c…\" into textbox \"Name\"",
+        "target": {
+          "role": "textbox",
+          "name": "Name"
+        },
+        "value": "{{param:/to}}"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save changes\"",
+        "target": {
+          "role": "button",
+          "name": "Save changes"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/settings/s3-edit-delete-template.e2e.ts::settings::S3%20edit%20and%20delete%20template",
+      "targetId": "web",
+      "instructionDigest": "8b742fe884eed537c2ab66928cbb4ec2452811cbe97c2e2905049769fdfc8ca7",
+      "paramsDigest": "c7b5fed0fed572b75e95c94fb937b2fb7b4d06e111e4c60983b09a60ed5f7671",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "The templates table now lists e2e-e2ecom-1209t151151-xqnu-s3-after-0cso (body \"e2ecom S3 template body\"). No \"s3-before\" row remains, so the rename was saved.",
+    "startPath": "/templates",
+    "endPath": "/templates",
+    "endAnchors": [
+      {
+        "role": "cell",
+        "name": "e2e-e2ecom-1209t151151-xqnu-s1-tpl-bi2u"
+      },
+      {
+        "role": "cell",
+        "name": "Dear client e2e-e2ecom-1209t151151-xqnu-s1-l1-bi2u"
+      },
+      {
+        "role": "cell",
+        "name": "{{param:/to}}"
+      },
+      {
+        "role": "row",
+        "name": "e2e-e2ecom-1209t151151-xqnu-s1-tpl-bi2u Dear client e2e-e2ecom-1209t151151-xqnu-s1-l1-bi2u Edit Delete"
+      },
+      {
+        "role": "row",
+        "name": "{{param:/to}} e2ecom S3 template body Edit Delete"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "cell",
+        "name": "{{param:/from}}"
+      },
+      {
+        "role": "row",
+        "name": "{{param:/from}} e2ecom S3 template body Edit Delete"
+      }
+    ],
+    "endWaitMs": 10095,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

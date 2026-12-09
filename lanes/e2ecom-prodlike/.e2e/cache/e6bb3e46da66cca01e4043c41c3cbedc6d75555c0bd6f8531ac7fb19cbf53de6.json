@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:12:30.124Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Edit\" in \"e2e-e2ecom-1209t151151-xqnu-s2-letter-4…\"",
+        "target": {
+          "role": "button",
+          "name": "Edit",
+          "within": "{{param:/title}}"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/settings/s2-letter-from-template.e2e.ts::settings::S2%20letter%20from%20template",
+      "targetId": "web",
+      "instructionDigest": "b65b5875562afb92dc82a06c7ca5ea08e32179b87f74e2ca8ff596c808d201aa",
+      "paramsDigest": "c790a92b424014605673986c6b306cfa70d10293fa7d795c3d79ba24105296b5",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "The Edit form is open for letter e2e-e2ecom-1209t151151-xqnu-s2-letter-48cz. Recipient is W3 Portal A e2ecom-1209T151151-xqnu, and the body is the template body. \"Save changes\" and \"Cancel\" are shown. I made no further changes.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Edit letter"
+      },
+      {
+        "role": "option",
+        "name": "Select a recipient"
+      },
+      {
+        "role": "button",
+        "name": "Save changes"
+      },
+      {
+        "role": "button",
+        "name": "Cancel"
+      },
+      {
+        "role": "form",
+        "name": "Edit letter"
+      },
+      {
+        "role": "combobox",
+        "name": "Recipient",
+        "value": "109"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "New letter"
+      },
+      {
+        "role": "textbox",
+        "name": "Title"
+      },
+      {
+        "role": "textbox",
+        "name": "Body"
+      },
+      {
+        "role": "option",
+        "name": "Select a recipient",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "button",
+        "name": "Create letter"
+      },
+      {
+        "role": "form",
+        "name": "New letter"
+      },
+      {
+        "role": "combobox",
+        "name": "Recipient"
+      }
+    ],
+    "endWaitMs": 10097,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

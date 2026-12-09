@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:06:47.668Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Edit\" in \"{{param:/title}}\"",
+        "target": {
+          "role": "button",
+          "name": "Edit",
+          "within": "{{param:/title}}"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"Second e2e-e2ecom-1209t150607-xpbk-l3-b…\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body",
+          "text": "First e2e-e2ecom-1209t150607-xpbk-l3-b1-3qut"
+        },
+        "value": "{{param:/body}}"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save changes\"",
+        "target": {
+          "role": "button",
+          "name": "Save changes"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/letters/l3-edit-published.e2e.ts::letters::L3%20edit%20published",
+      "targetId": "web",
+      "instructionDigest": "a5174bcce04055463f94cc0cfa1a93f891e8417fc6239447177a1e8f6ba0281f",
+      "paramsDigest": "6fe9abc023c74c65b929eb55e38a6c8ef9bd3c23f7877b594b1b7346d5b2dbd4",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Edited the letter, replaced the body with \"Second e2e-e2ecom-1209t150607-xpbk-l3-b2-3qut\", and saved. The form reset to \"New letter\" and the letter row status changed from ready to rendering.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "rendering"
+      },
+      {
+        "role": "cell",
+        "name": "rendering"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "ready"
+      },
+      {
+        "role": "cell",
+        "name": "ready"
+      }
+    ],
+    "endWaitMs": 11765,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

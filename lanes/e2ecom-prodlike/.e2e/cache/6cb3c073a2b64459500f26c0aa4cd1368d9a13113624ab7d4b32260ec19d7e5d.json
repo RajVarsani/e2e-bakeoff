@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:06:51.393Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"e2e-e2ecom-1209t150607-xpbk-w2-admin@e2…\" into textbox \"Email\"",
+        "target": {
+          "role": "textbox",
+          "name": "Email",
+          "inputPurpose": "username"
+        },
+        "value": "{{param:/email}}"
+      },
+      {
+        "name": "type",
+        "summary": "type \"not-the-password\" into textbox \"Password\"",
+        "target": {
+          "role": "textbox",
+          "name": "Password",
+          "inputPurpose": "password"
+        },
+        "value": "not-the-password"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Sign in\"",
+        "target": {
+          "role": "button",
+          "name": "Sign in"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/auth/a1-admin-login.e2e.ts::auth::A1%20admin%20login%20negative%20then%20positive",
+      "targetId": "web",
+      "instructionDigest": "b41e01f0da3e20ee5ca3a720b000c5cfe257e9752a96d6642382ce3a7b443e0e",
+      "paramsDigest": "cd2aa80a972775c8e5c4ed877a8edea0c0dc43ac9cb7709adec2184808017f0b",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Submitted the admin email with password \"not-the-password\". The app stayed on the sign-in page and showed the alert \"Invalid email or password\". The step did not include the positive login.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "alert",
+        "name": "Invalid email or password"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "textbox",
+        "name": "Email",
+        "inputPurpose": "username"
+      }
+    ],
+    "endWaitMs": 11681,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

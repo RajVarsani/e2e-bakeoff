@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:06:51.399Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"e2e-e2ecom-1209t150607-xpbk-w2-admin@e2…\" into textbox \"Email\"",
+        "target": {
+          "role": "textbox",
+          "name": "Email",
+          "inputPurpose": "username"
+        },
+        "value": "{{param:/email}}"
+      },
+      {
+        "name": "type",
+        "summary": "type \"{{param:/password}}\" into textbox \"Password\"",
+        "target": {
+          "role": "textbox",
+          "name": "Password",
+          "inputPurpose": "password"
+        },
+        "value": "{{param:/password}}"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Sign in\"",
+        "target": {
+          "role": "button",
+          "name": "Sign in"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/auth/a1-admin-login.e2e.ts::auth::A1%20admin%20login%20negative%20then%20positive",
+      "targetId": "web",
+      "instructionDigest": "aeace50e544ab2553de83739b4e682c0d94f81b6e30a4b452090e78410a87732",
+      "paramsDigest": "70965eae733365b5046f42ee95c9609d5063505e8bec474171837db72d21cb89",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Signed in with the admin email and the correct password. The app now shows the Letters Admin dashboard with a \"New letter\" form, and the header shows \"W2 Admin e2ecom-1209T150607-xpbk\" with a Sign out button.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Letters Admin"
+      },
+      {
+        "role": "button",
+        "name": "Sign out"
+      },
+      {
+        "role": "link",
+        "name": "Letters"
+      },
+      {
+        "role": "link",
+        "name": "Templates"
+      },
+      {
+        "role": "link",
+        "name": "Team"
+      },
+      {
+        "role": "link",
+        "name": "Settings"
+      },
+      {
+        "role": "heading",
+        "name": "New letter"
+      },
+      {
+        "role": "option",
+        "name": "Letter",
+        "states": [
+          "selected"
+        ]
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "alert",
+        "name": "Invalid email or password"
+      },
+      {
+        "role": "heading",
+        "name": "Sign in"
+      },
+      {
+        "role": "textbox",
+        "name": "Password",
+        "inputPurpose": "password"
+      },
+      {
+        "role": "button",
+        "name": "Sign in"
+      },
+      {
+        "role": "form",
+        "name": "Sign in"
+      },
+      {
+        "text": "Email"
+      },
+      {
+        "text": "Password"
+      }
+    ],
+    "endWaitMs": 11664,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

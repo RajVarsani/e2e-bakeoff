@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:06:41.774Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Connect CRM\"",
+        "target": {
+          "role": "button",
+          "name": "Connect CRM"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"crm.user@example.test\" into textbox \"Email\"",
+        "target": {
+          "role": "textbox",
+          "name": "Email",
+          "inputPurpose": "username"
+        },
+        "value": "crm.user@example.test"
+      },
+      {
+        "name": "typeSecret",
+        "summary": "fill secret \"crm.password\" into textbox \"Password\"",
+        "target": {
+          "role": "textbox",
+          "name": "Password",
+          "inputPurpose": "password"
+        },
+        "secret": "crm.password"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Sign in\"",
+        "target": {
+          "role": "button",
+          "name": "Sign in"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Deny\"",
+        "target": {
+          "role": "button",
+          "name": "Deny"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/crm/c2-deny-consent.e2e.ts::crm::C2%20deny%20consent",
+      "targetId": "web",
+      "instructionDigest": "457c316ebfd375504cb0ff3a142d2d8ded310c7dbfd3d9b2a491da9cb352ae40",
+      "paramsDigest": "29a0b7b82c82f854db69d4a0525f6d9d91abdad0b943fbfd6402052ffe555023",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Signed in to the CRM and tapped Deny. The app redirected to /crm/callback with error=access_denied and shows the status \"CRM connection failed\".",
+    "startPath": "http://portal.localhost:5802/",
+    "endPath": "http://portal.localhost:5802/crm/callback?state=7b379155-0d7c-4454-a740-c1526a1624a4&error=access_denied",
+    "endAnchors": [
+      {
+        "role": "status",
+        "name": "CRM connection failed"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Inbox"
+      },
+      {
+        "role": "columnheader",
+        "name": "Letter"
+      },
+      {
+        "role": "columnheader",
+        "name": "Status"
+      },
+      {
+        "role": "cell",
+        "name": "No letters yet."
+      },
+      {
+        "role": "heading",
+        "name": "CRM"
+      },
+      {
+        "role": "button",
+        "name": "Connect CRM"
+      },
+      {
+        "role": "row",
+        "name": "Letter Status"
+      },
+      {
+        "role": "row",
+        "name": "No letters yet."
+      }
+    ],
+    "endWaitMs": 11210,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

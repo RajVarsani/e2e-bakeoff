@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:09:33.192Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"e2e-e2ecom-1209t150919-s6f4-s4-signed-z…\" into textbox \"Title\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title"
+        },
+        "value": "{{param:/title}}"
+      },
+      {
+        "name": "type",
+        "summary": "type \"Signed body e2e-e2ecom-1209t150919-s6f4…\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body"
+        },
+        "value": "{{param:/body}}"
+      },
+      {
+        "name": "select",
+        "summary": "select \"W4 Portal A e2ecom-1209T150919-s6f4 (e2…\" in combobox \"Recipient\"",
+        "target": {
+          "role": "combobox",
+          "name": "Recipient"
+        },
+        "value": "{{param:/recipient}}"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Create letter\"",
+        "target": {
+          "role": "button",
+          "name": "Create letter"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/settings/s4-signature.e2e.ts::settings::S4%20signature%20on%20rendered%20letter",
+      "targetId": "web",
+      "instructionDigest": "ac8a8ea6a6efe39596e8c0b4f8578f93dcc2c314bfce6c456a144913b7e90d55",
+      "paramsDigest": "dd3d9d2ed4a3b12069333d45a7b42435f690c58b62c979db28e66374e6e3bf2f",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "The letter was created. The list, filtered by the title, shows one row: \"e2e-e2ecom-1209t150919-s6f4-s4-signed-z7xk\", type Letter, recipient W4 Portal A e2ecom-1209T150919-s6f4, status draft. The earlier search for this title had shown \"No letters match.\", and the New letter form is now empty. I di…",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "cell",
+        "name": "Letter"
+      },
+      {
+        "text": "draft"
+      },
+      {
+        "role": "button",
+        "name": "Publish"
+      },
+      {
+        "role": "button",
+        "name": "Edit"
+      },
+      {
+        "role": "button",
+        "name": "Delete"
+      },
+      {
+        "role": "cell",
+        "name": "draft"
+      },
+      {
+        "role": "cell",
+        "name": "Publish Edit Delete"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "cell",
+        "name": "No letters match."
+      },
+      {
+        "role": "row",
+        "name": "No letters match."
+      }
+    ],
+    "endWaitMs": 10101,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

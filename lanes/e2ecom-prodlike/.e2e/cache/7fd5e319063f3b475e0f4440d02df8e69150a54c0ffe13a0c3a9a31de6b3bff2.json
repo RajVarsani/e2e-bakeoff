@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:10:31.308Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"e2e-e2ecom-1209t150919-s6f4-l1-draft-vb…\" into textbox \"Title\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title"
+        },
+        "value": "{{param:/title}}"
+      },
+      {
+        "name": "type",
+        "summary": "type \"Draft body for L1\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body"
+        },
+        "value": "Draft body for L1"
+      },
+      {
+        "name": "select",
+        "summary": "select \"W4 Portal A e2ecom-1209T150919-s6f4 (e2…\" in combobox \"Recipient\"",
+        "target": {
+          "role": "combobox",
+          "name": "Recipient"
+        },
+        "value": "{{param:/recipient}}"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Create letter\"",
+        "target": {
+          "role": "button",
+          "name": "Create letter"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/letters/l1-create-draft.e2e.ts::letters::L1%20create%20draft",
+      "targetId": "web",
+      "instructionDigest": "ac8a8ea6a6efe39596e8c0b4f8578f93dcc2c314bfce6c456a144913b7e90d55",
+      "paramsDigest": "375889628bcc31a55759d0b6d2cefec14b14405a7b3a7416c3c2c01d08916d92",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Letter creation took effect. The Letters table, filtered by the title, now shows one row: \"e2e-e2ecom-1209t150919-s6f4-l1-draft-vbbk\", type Letter, recipient W4 Portal A e2ecom-1209T150919-s6f4, status draft. Earlier the same search showed \"No letters match.\" The form fields were reset after the cr…",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "cell",
+        "name": "Letter"
+      },
+      {
+        "text": "draft"
+      },
+      {
+        "role": "button",
+        "name": "Publish"
+      },
+      {
+        "role": "button",
+        "name": "Edit"
+      },
+      {
+        "role": "button",
+        "name": "Delete"
+      },
+      {
+        "role": "cell",
+        "name": "draft"
+      },
+      {
+        "role": "cell",
+        "name": "Publish Edit Delete"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "cell",
+        "name": "No letters match."
+      },
+      {
+        "role": "row",
+        "name": "No letters match."
+      }
+    ],
+    "endWaitMs": 10093,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

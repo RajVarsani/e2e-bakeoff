@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:07:04.249Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Sign out\"",
+        "target": {
+          "role": "button",
+          "name": "Sign out"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/auth/a2-viewer-read-only.e2e.ts::auth::A2%20viewer%20is%20read-only",
+      "targetId": "web",
+      "instructionDigest": "601f295109afa4d049a0aa061764f0010e9dd0270c4de6e5a310e821c24eafed",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Tapped Sign out; the app now shows the Sign in form (email, password, Sign in button).",
+    "startPath": "/team",
+    "endPath": "/team",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Sign in"
+      },
+      {
+        "role": "textbox",
+        "name": "Email",
+        "inputPurpose": "username"
+      },
+      {
+        "role": "button",
+        "name": "Sign in"
+      },
+      {
+        "role": "form",
+        "name": "Sign in"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Letters Admin"
+      },
+      {
+        "role": "button",
+        "name": "Sign out"
+      },
+      {
+        "role": "link",
+        "name": "Letters"
+      },
+      {
+        "role": "link",
+        "name": "Templates"
+      },
+      {
+        "role": "link",
+        "name": "Team"
+      },
+      {
+        "role": "link",
+        "name": "Settings"
+      },
+      {
+        "role": "heading",
+        "name": "Team"
+      },
+      {
+        "role": "textbox",
+        "name": "Name"
+      }
+    ],
+    "endWaitMs": 11443,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

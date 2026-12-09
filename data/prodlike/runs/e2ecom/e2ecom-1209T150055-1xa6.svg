@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="system-ui,sans-serif" font-size="11">
+<rect width="1200" height="300" fill="#fff"/>
+<text x="90" y="22" font-size="14" font-weight="600">e2ecom e2ecom-1209T150055-1xa6  wall 66.1s  workers 4  critical path 34.1s</text>
+<rect x="90" y="32" width="10" height="10" fill="#3b82f6"/><text x="104" y="41">letters</text>
+<rect x="180" y="32" width="10" height="10" fill="#f59e0b"/><text x="194" y="41">crm</text>
+<rect x="270" y="32" width="10" height="10" fill="#10b981"/><text x="284" y="41">auth</text>
+<rect x="360" y="32" width="10" height="10" fill="#a855f7"/><text x="374" y="41">settings</text>
+<line x1="90" y1="56" x2="90" y2="260" stroke="#e5e7eb"/><text x="90" y="276" text-anchor="middle" fill="#555">0s</text>
+<line x1="172.47578692493948" y1="56" x2="172.47578692493948" y2="260" stroke="#e5e7eb"/><text x="172.47578692493948" y="276" text-anchor="middle" fill="#555">5s</text>
+<line x1="254.95157384987894" y1="56" x2="254.95157384987894" y2="260" stroke="#e5e7eb"/><text x="254.95157384987894" y="276" text-anchor="middle" fill="#555">10s</text>
+<line x1="337.42736077481845" y1="56" x2="337.42736077481845" y2="260" stroke="#e5e7eb"/><text x="337.42736077481845" y="276" text-anchor="middle" fill="#555">15s</text>
+<line x1="419.9031476997579" y1="56" x2="419.9031476997579" y2="260" stroke="#e5e7eb"/><text x="419.9031476997579" y="276" text-anchor="middle" fill="#555">20s</text>
+<line x1="502.37893462469737" y1="56" x2="502.37893462469737" y2="260" stroke="#e5e7eb"/><text x="502.37893462469737" y="276" text-anchor="middle" fill="#555">25s</text>
+<line x1="584.8547215496369" y1="56" x2="584.8547215496369" y2="260" stroke="#e5e7eb"/><text x="584.8547215496369" y="276" text-anchor="middle" fill="#555">30s</text>
+<line x1="667.3305084745763" y1="56" x2="667.3305084745763" y2="260" stroke="#e5e7eb"/><text x="667.3305084745763" y="276" text-anchor="middle" fill="#555">35s</text>
+<line x1="749.8062953995158" y1="56" x2="749.8062953995158" y2="260" stroke="#e5e7eb"/><text x="749.8062953995158" y="276" text-anchor="middle" fill="#555">40s</text>
+<line x1="832.2820823244551" y1="56" x2="832.2820823244551" y2="260" stroke="#e5e7eb"/><text x="832.2820823244551" y="276" text-anchor="middle" fill="#555">45s</text>
+<line x1="914.7578692493947" y1="56" x2="914.7578692493947" y2="260" stroke="#e5e7eb"/><text x="914.7578692493947" y="276" text-anchor="middle" fill="#555">50s</text>
+<line x1="997.2336561743341" y1="56" x2="997.2336561743341" y2="260" stroke="#e5e7eb"/><text x="997.2336561743341" y="276" text-anchor="middle" fill="#555">55s</text>
+<line x1="1079.7094430992738" y1="56" x2="1079.7094430992738" y2="260" stroke="#e5e7eb"/><text x="1079.7094430992738" y="276" text-anchor="middle" fill="#555">60s</text>
+<line x1="1162.185230024213" y1="56" x2="1162.185230024213" y2="260" stroke="#e5e7eb"/><text x="1162.185230024213" y="276" text-anchor="middle" fill="#555">65s</text>
+<text x="82" y="77" text-anchor="end" fill="#333">worker 1</text>
+<text x="82" y="111" text-anchor="end" fill="#333">worker 2</text>
+<text x="82" y="145" text-anchor="end" fill="#333">worker 3</text>
+<text x="82" y="179" text-anchor="end" fill="#333">worker 4</text>
+<text x="82" y="213" text-anchor="end" fill="#333">worker 5</text>
+<text x="82" y="247" text-anchor="end" fill="#333">worker 6</text>
+<g><title>A1 passed 17.9s attempts 1</title><rect x="116.8376210653753" y="162" width="295.56023002421307" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="120.8376210653753" y="179" fill="#fff">A1</text></g>
+<g><title>A2 failed 18.6s attempts 1 ASSERTION_FAILED: expect.toBeVisible failed</title><rect x="116.82112590799031" y="60" width="306.92539346246974" height="26" rx="3" fill="#10b981" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="120.82112590799031" y="77" fill="#fff">A2</text></g>
+<g><title>A3 passed 14.9s attempts 1</title><rect x="116.80463075060533" y="94" width="245.87681598062954" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="120.80463075060533" y="111" fill="#fff">A3</text></g>
+<g><title>A4 passed 6.7s attempts 1</title><rect x="116.80463075060533" y="128" width="111.0453995157385" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="120.80463075060533" y="145" fill="#fff">A4</text></g>
+<g><title>A5 passed 2.5s attempts 1</title><rect x="787.5802058111381" y="94" width="40.72654358353509" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="791.5802058111381" y="111" fill="#fff">A5</text></g>
+<g><title>C1 failed 5.0s attempts 1 AUTH_CREDENTIAL_UNAVAILABLE: agent.act blocked: Tapped &#34;Connect CRM&#34;. The app redirected to a separate &#34;CRM sign in&#34; page (/login?next=/authorize...) that asks for Email and Password. This step declares no credentials for the CRM. A type_secret attempt for &#34;password&#34; was denied as undeclared. I could not sign in to the CRM, so the OAuth connection is not completed.</title><rect x="227.91601089588377" y="128" width="82.7232142857143" height="26" rx="3" fill="#f59e0b" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="231.91601089588377" y="145" fill="#fff">C1</text></g>
+<g><title>C2 passed 13.2s attempts 1</title><rect x="323.68689467312345" y="196" width="218.52784503631972" height="26" rx="3" fill="#f59e0b" fill-opacity="0.85" />
+<text x="327.68689467312345" y="213" fill="#fff">C2</text></g>
+<g><title>C3 passed 2.8s attempts 1</title><rect x="363.19279661016947" y="94" width="45.52663438256661" height="26" rx="3" fill="#f59e0b" fill-opacity="0.85" />
+<text x="367.19279661016947" y="111" fill="#fff">C3</text></g>
+<g><title>L1 passed 19.7s attempts 1</title><rect x="820.422064164649" y="162" width="324.8061440677965" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="824.422064164649" y="179" fill="#fff">L1</text></g>
+<g><title>L2 passed 12.8s attempts 1</title><rect x="408.78541162227606" y="94" width="210.4122276029055" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="412.78541162227606" y="111" fill="#fff">L2</text></g>
+<g><title>L3 passed 15.6s attempts 1</title><rect x="412.59579297820824" y="162" width="256.6151634382567" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="416.59579297820824" y="179" fill="#fff">L3</text></g>
+<g><title>L4 passed 10.8s attempts 1</title><rect x="429.7012711864407" y="230" width="177.68583535108957" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="433.7012711864407" y="247" fill="#fff">L4</text></g>
+<g><title>L5 passed 4.1s attempts 1</title><rect x="542.396186440678" y="196" width="67.2507566585956" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="546.396186440678" y="213" fill="#fff">L5</text></g>
+<g><title>L6 passed 34.1s attempts 1</title><rect x="607.4695823244552" y="230" width="562.3694007263922" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="611.4695823244552" y="247" fill="#fff">L6</text></g>
+<g><title>S1 passed 4.5s attempts 1</title><rect x="609.6964285714286" y="196" width="74.01377118644075" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" />
+<text x="613.6964285714286" y="213" fill="#fff">S1</text></g>
+<g><title>S2 passed 10.2s attempts 1</title><rect x="619.2636198547216" y="94" width="168.21761501210653" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" />
+<text x="623.2636198547216" y="111" fill="#fff">S2</text></g>
+<g><title>S3 passed 9.2s attempts 1</title><rect x="669.3099273607749" y="162" width="150.94718523002416" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" />
+<text x="673.3099273607749" y="179" fill="#fff">S3</text></g>
+<g><title>S4 passed 17.8s attempts 1</title><rect x="683.8256658595642" y="196" width="294.24061743341395" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" />
+<text x="687.8256658595642" y="213" fill="#fff">S4</text></g>
+</svg>

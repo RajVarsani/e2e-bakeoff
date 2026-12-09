@@ -1,0 +1,95 @@
+{
+  "tool": "e2ecom",
+  "runId": "e2ecom-1209T150229-1uac",
+  "mode": "local",
+  "purpose": "authoring",
+  "workers": 3,
+  "shards": 1,
+  "shardIndex": null,
+  "group": null,
+  "noise": true,
+  "startedAt": 1796828549392,
+  "endedAt": 1796828560455,
+  "wallMs": 11063,
+  "criticalPathMs": 9449,
+  "tests": [
+    {
+      "id": "A2",
+      "start": 1796828550499,
+      "end": 1796828558889,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 2,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 8390
+    },
+    {
+      "id": "C1",
+      "start": 1796828550499,
+      "end": 1796828559948,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 9449
+    },
+    {
+      "id": "C2",
+      "start": 1796828550500,
+      "end": 1796828559341,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 3,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 8841
+    },
+    {
+      "id": "C3",
+      "start": 1796828558901,
+      "end": 1796828559427,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 2,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 526
+    }
+  ],
+  "llm": {
+    "calls": 11,
+    "inputTokens": 129827,
+    "outputTokens": 1437,
+    "cacheRead": 114887,
+    "cacheWrite": 14908,
+    "usd": 0.112022,
+    "toolEstimatedUsd": 0
+  },
+  "cleanup": {
+    "ranSafetyNet": false
+  },
+  "leftovers": {
+    "runId": "e2ecom-1209T150229-1uac",
+    "tag": "e2e-e2ecom-1209t150229-1uac",
+    "counts": {
+      "letters": 0,
+      "templates": 0,
+      "users": 0,
+      "crm_connections": 0,
+      "sessions": 0
+    },
+    "total": 0
+  },
+  "foreignMutations": {
+    "runId": "e2ecom-1209T150229-1uac",
+    "count": 0,
+    "entries": [],
+    "otherRunTagged": {
+      "count": 0,
+      "entries": []
+    }
+  },
+  "exitCode": 0
+}

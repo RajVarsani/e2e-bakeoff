@@ -1,0 +1,108 @@
+{
+  "tool": "e2ecom",
+  "runId": "e2ecom-1209T151129-8hbz",
+  "mode": "local",
+  "purpose": "authoring",
+  "workers": 4,
+  "shards": 1,
+  "shardIndex": null,
+  "group": null,
+  "noise": true,
+  "startedAt": 1796829089145,
+  "endedAt": 1796829111568,
+  "wallMs": 22423,
+  "criticalPathMs": 20188,
+  "tests": [
+    {
+      "id": "S1",
+      "start": 1796829090859,
+      "end": 1796829091946,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 3,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 1087
+    },
+    {
+      "id": "S2",
+      "start": 1796829090859,
+      "end": 1796829111047,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 2,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 20188
+    },
+    {
+      "id": "S3",
+      "start": 1796829090896,
+      "end": 1796829109231,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 4,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 18335
+    },
+    {
+      "id": "S4",
+      "start": 1796829090857,
+      "end": 1796829098398,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 1,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 7541
+    }
+  ],
+  "llm": {
+    "calls": 4,
+    "inputTokens": 53731,
+    "outputTokens": 730,
+    "cacheRead": 43607,
+    "cacheWrite": 10110,
+    "usd": 0.061987,
+    "toolEstimatedUsd": 0
+  },
+  "cleanup": {
+    "ranSafetyNet": false
+  },
+  "leftovers": {
+    "runId": "e2ecom-1209T151129-8hbz",
+    "tag": "e2e-e2ecom-1209t151129-8hbz",
+    "counts": {
+      "letters": 0,
+      "templates": 0,
+      "users": 0,
+      "crm_connections": 0,
+      "sessions": 0
+    },
+    "total": 0
+  },
+  "foreignMutations": {
+    "runId": "e2ecom-1209T151129-8hbz",
+    "count": 0,
+    "entries": [],
+    "otherRunTagged": {
+      "count": 1,
+      "entries": [
+        {
+          "id": 3959,
+          "ts": 1796829090615,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 80,
+          "entity_label": "e2e-agentic-dev-mxg9naej-c1-p@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        }
+      ]
+    }
+  },
+  "exitCode": 0
+}

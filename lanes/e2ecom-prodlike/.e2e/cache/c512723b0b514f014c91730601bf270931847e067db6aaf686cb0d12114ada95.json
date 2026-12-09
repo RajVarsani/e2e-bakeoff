@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:06:34.557Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Regards, e2e-e2ecom-1209t150607-xpbk-s4…\" into textbox \"Signature\"",
+        "target": {
+          "role": "textbox",
+          "name": "Signature"
+        },
+        "value": "{{param:/signature}}"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save settings\"",
+        "target": {
+          "role": "button",
+          "name": "Save settings"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/settings/s4-signature.e2e.ts::settings::S4%20signature%20on%20rendered%20letter",
+      "targetId": "web",
+      "instructionDigest": "fef853b714167d17731c4dffdc4119d2e6d6fe287fa2380c89a2527630c7c43c",
+      "paramsDigest": "177fd47be858a1859d82830382741d3c2f658015e1ce23a4882009e110eb0f50",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Typed the signature \"Regards, e2e-e2ecom-1209t150607-xpbk-s4-sig-a0ww\" into the Signature field and tapped Save settings. A \"Settings saved\" status appeared.",
+    "startPath": "/settings",
+    "endPath": "/settings",
+    "endAnchors": [
+      {
+        "role": "status",
+        "name": "Settings saved"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "textbox",
+        "name": "Signature"
+      }
+    ],
+    "endWaitMs": 11903,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

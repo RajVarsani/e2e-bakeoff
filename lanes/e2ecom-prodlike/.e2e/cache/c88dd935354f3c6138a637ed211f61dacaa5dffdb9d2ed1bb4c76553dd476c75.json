@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:10:24.660Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"e2e-e2ecom-1209t150919-s6f4-l4-merge-y4…\" into textbox \"Title\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title"
+        },
+        "value": "{{param:/title}}"
+      },
+      {
+        "name": "type",
+        "summary": "type \"Hello {{client.missing}}\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body"
+        },
+        "value": "Hello {{client.missing}}"
+      },
+      {
+        "name": "select",
+        "summary": "select \"W1 Portal A e2ecom-1209T150919-s6f4 (e2…\" in combobox \"Recipient\"",
+        "target": {
+          "role": "combobox",
+          "name": "Recipient"
+        },
+        "value": "{{param:/recipient}}"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Create letter\"",
+        "target": {
+          "role": "button",
+          "name": "Create letter"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/letters/l4-merge-field-failure.e2e.ts::letters::L4%20merge%20field%20failure",
+      "targetId": "web",
+      "instructionDigest": "ac8a8ea6a6efe39596e8c0b4f8578f93dcc2c314bfce6c456a144913b7e90d55",
+      "paramsDigest": "1d918e975b2762adf2e1213d8086f7bfa52301e9edcd9d38912a68bd5a31475b",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "The letter list, filtered by the title, now shows a row for \"e2e-e2ecom-1209t150919-s6f4-l4-merge-y4rp\". It has type Letter, recipient W1 Portal A e2ecom-1209T150919-s6f4, and status draft. The New letter form is reset. I did not check the saved body text.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "cell",
+        "name": "Letter"
+      },
+      {
+        "text": "draft"
+      },
+      {
+        "role": "button",
+        "name": "Publish"
+      },
+      {
+        "role": "button",
+        "name": "Edit"
+      },
+      {
+        "role": "button",
+        "name": "Delete"
+      },
+      {
+        "role": "cell",
+        "name": "draft"
+      },
+      {
+        "role": "cell",
+        "name": "Publish Edit Delete"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "cell",
+        "name": "No letters match."
+      },
+      {
+        "role": "row",
+        "name": "No letters match."
+      }
+    ],
+    "endWaitMs": 10093,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

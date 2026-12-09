@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:10:13.766Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"e2e-e2ecom-1209t150919-s6f4-s2-letter-c…\" into textbox \"Title\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title"
+        },
+        "value": "{{param:/title}}"
+      },
+      {
+        "name": "select",
+        "summary": "select \"W2 Portal A e2ecom-1209T150919-s6f4 (e2…\" in combobox \"Recipient\"",
+        "target": {
+          "role": "combobox",
+          "name": "Recipient"
+        },
+        "value": "{{param:/recipient}}"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Create letter\"",
+        "target": {
+          "role": "button",
+          "name": "Create letter"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/settings/s2-letter-from-template.e2e.ts::settings::S2%20letter%20from%20template",
+      "targetId": "web",
+      "instructionDigest": "6af380c6c113bde98aba6b63e38e9b3aee77dd47c2c49bc9be767224d550db27",
+      "paramsDigest": "c790a92b424014605673986c6b306cfa70d10293fa7d795c3d79ba24105296b5",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "The letter was created. The Letters table, filtered by the search, shows one row: title \"e2e-e2ecom-1209t150919-s6f4-s2-letter-c383\", type Letter, recipient \"W2 Portal A e2ecom-1209T150919-s6f4\", status draft. The New letter form has reset (Title empty, template \"None\"). I did not re-run any action…",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "option",
+        "name": "None",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "textbox",
+        "name": "Body"
+      },
+      {
+        "role": "cell",
+        "name": "Letter"
+      },
+      {
+        "text": "draft"
+      },
+      {
+        "role": "button",
+        "name": "Publish"
+      },
+      {
+        "role": "button",
+        "name": "Edit"
+      },
+      {
+        "role": "button",
+        "name": "Delete"
+      },
+      {
+        "role": "combobox",
+        "name": "Start from template"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "option",
+        "name": "None"
+      },
+      {
+        "role": "cell",
+        "name": "No letters match."
+      },
+      {
+        "role": "combobox",
+        "name": "Start from template",
+        "value": "75"
+      },
+      {
+        "role": "row",
+        "name": "No letters match."
+      }
+    ],
+    "endWaitMs": 10093,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

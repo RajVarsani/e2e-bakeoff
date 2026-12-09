@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:10:14.703Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "select",
+        "summary": "select \"Annual report\" in combobox \"Type\"",
+        "target": {
+          "role": "combobox",
+          "name": "Type"
+        },
+        "value": "Annual report"
+      },
+      {
+        "name": "type",
+        "summary": "type \"e2e-e2ecom-1209t150919-s6f4-l6-report-t…\" into textbox \"Title\"",
+        "target": {
+          "role": "textbox",
+          "name": "Title"
+        },
+        "value": "{{param:/title}}"
+      },
+      {
+        "name": "type",
+        "summary": "type \"Report body e2e-e2ecom-1209t150919-s6f4…\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body"
+        },
+        "value": "{{param:/body}}"
+      },
+      {
+        "name": "select",
+        "summary": "select \"W3 Portal A e2ecom-1209T150919-s6f4 (e2…\" in combobox \"Recipient\"",
+        "target": {
+          "role": "combobox",
+          "name": "Recipient"
+        },
+        "value": "{{param:/recipient}}"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Create letter\"",
+        "target": {
+          "role": "button",
+          "name": "Create letter"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/letters/l6-annual-report.e2e.ts::letters::L6%20annual%20report%20%28long%20pole%29",
+      "targetId": "web",
+      "instructionDigest": "35a2ba010edbb8294f112291fa864c2b2fb914ddbd229d95c3ce47597d9241d6",
+      "paramsDigest": "dd3d9d2ed4a3b12069333d45a7b42435f690c58b62c979db28e66374e6e3bf2f",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "The letter was created. The list, filtered by the title, shows one row: \"e2e-e2ecom-1209t150919-s6f4-l6-report-tw38\", type Annual report, recipient W3 Portal A e2ecom-1209T150919-s6f4, status draft. The form has reset to empty.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "cell",
+        "name": "Annual report"
+      },
+      {
+        "text": "draft"
+      },
+      {
+        "role": "button",
+        "name": "Generate"
+      },
+      {
+        "role": "button",
+        "name": "Edit"
+      },
+      {
+        "role": "button",
+        "name": "Delete"
+      },
+      {
+        "role": "cell",
+        "name": "draft"
+      },
+      {
+        "role": "cell",
+        "name": "Generate Edit Delete"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "cell",
+        "name": "No letters match."
+      },
+      {
+        "role": "row",
+        "name": "No letters match."
+      }
+    ],
+    "endWaitMs": 10094,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

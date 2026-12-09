@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:07:06.950Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Disconnect CRM\"",
+        "target": {
+          "role": "button",
+          "name": "Disconnect CRM"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/crm/c3-disconnect.e2e.ts::crm::C3%20disconnect",
+      "targetId": "web",
+      "instructionDigest": "737052466d45a8d1141897d6371ecea12febd1bd55ffbdf0c516ad08a8850175",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Clicked \"Disconnect CRM\". The \"CRM connected\" status and the clients list are gone, and a \"Connect CRM\" button is now shown.",
+    "startPath": "http://portal.localhost:5802/",
+    "endPath": "http://portal.localhost:5802/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Connect CRM"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "status",
+        "name": "CRM connected"
+      },
+      {
+        "role": "button",
+        "name": "Disconnect CRM"
+      },
+      {
+        "role": "heading",
+        "name": "Clients"
+      },
+      {
+        "role": "listitem",
+        "name": "Jordan Lee (jordan.lee@clients.example.test)"
+      },
+      {
+        "role": "listitem",
+        "name": "Sam Patel (sam.patel@clients.example.test)"
+      },
+      {
+        "role": "listitem",
+        "name": "Riley Chen (riley.chen@clients.example.test)"
+      },
+      {
+        "role": "list",
+        "name": "CRM clients"
+      }
+    ],
+    "endWaitMs": 11391,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

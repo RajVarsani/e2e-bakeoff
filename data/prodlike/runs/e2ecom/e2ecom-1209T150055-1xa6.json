@@ -1,0 +1,336 @@
+{
+  "tool": "e2ecom",
+  "runId": "e2ecom-1209T150055-1xa6",
+  "mode": "local",
+  "purpose": "authoring",
+  "workers": 4,
+  "shards": 1,
+  "shardIndex": null,
+  "group": null,
+  "noise": true,
+  "startedAt": 1796828455768,
+  "endedAt": 1796828521848,
+  "wallMs": 66080,
+  "criticalPathMs": 34093,
+  "tests": [
+    {
+      "id": "A1",
+      "start": 1796828457395,
+      "end": 1796828475313,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 4,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 17918
+    },
+    {
+      "id": "A2",
+      "start": 1796828457394,
+      "end": 1796828476001,
+      "status": "failed",
+      "attempts": 1,
+      "worker": 1,
+      "error": "ASSERTION_FAILED: expect.toBeVisible failed",
+      "group": "auth",
+      "shard": null,
+      "durationMs": 18607
+    },
+    {
+      "id": "A3",
+      "start": 1796828457393,
+      "end": 1796828472299,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 2,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 14906
+    },
+    {
+      "id": "A4",
+      "start": 1796828457393,
+      "end": 1796828464125,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 3,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 6732
+    },
+    {
+      "id": "A5",
+      "start": 1796828498058,
+      "end": 1796828500527,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 2,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 2469
+    },
+    {
+      "id": "C1",
+      "start": 1796828464129,
+      "end": 1796828469144,
+      "status": "failed",
+      "attempts": 1,
+      "worker": 3,
+      "error": "AUTH_CREDENTIAL_UNAVAILABLE: agent.act blocked: Tapped \"Connect CRM\". The app redirected to a separate \"CRM sign in\" page (/login?next=/authorize...) that asks for Email and Password. This step declares no credentials for the CRM. A type_secret attempt for \"password\" was denied as undeclared. I could not sign in to the CRM, so the OAuth connection is not completed.",
+      "group": "crm",
+      "shard": null,
+      "durationMs": 5015
+    },
+    {
+      "id": "C2",
+      "start": 1796828469935,
+      "end": 1796828483183,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 5,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 13248
+    },
+    {
+      "id": "C3",
+      "start": 1796828472330,
+      "end": 1796828475090,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 2,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 2760
+    },
+    {
+      "id": "L1",
+      "start": 1796828500049,
+      "end": 1796828519740,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 4,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 19691
+    },
+    {
+      "id": "L2",
+      "start": 1796828475094,
+      "end": 1796828487850,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 2,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 12756
+    },
+    {
+      "id": "L3",
+      "start": 1796828475325,
+      "end": 1796828490882,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 4,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 15557
+    },
+    {
+      "id": "L4",
+      "start": 1796828476362,
+      "end": 1796828487134,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 6,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 10772
+    },
+    {
+      "id": "L5",
+      "start": 1796828483194,
+      "end": 1796828487271,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 5,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 4077
+    },
+    {
+      "id": "L6",
+      "start": 1796828487139,
+      "end": 1796828521232,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 6,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 34093
+    },
+    {
+      "id": "S1",
+      "start": 1796828487274,
+      "end": 1796828491761,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 5,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 4487
+    },
+    {
+      "id": "S2",
+      "start": 1796828487854,
+      "end": 1796828498052,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 2,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 10198
+    },
+    {
+      "id": "S3",
+      "start": 1796828490888,
+      "end": 1796828500039,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 4,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 9151
+    },
+    {
+      "id": "S4",
+      "start": 1796828491768,
+      "end": 1796828509606,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 5,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 17838
+    }
+  ],
+  "llm": {
+    "calls": 74,
+    "inputTokens": 1162077,
+    "outputTokens": 9999,
+    "cacheRead": 924189,
+    "cacheWrite": 237680,
+    "usd": 1.319166,
+    "toolEstimatedUsd": 0
+  },
+  "cleanup": {
+    "ranSafetyNet": false
+  },
+  "leftovers": {
+    "runId": "e2ecom-1209T150055-1xa6",
+    "tag": "e2e-e2ecom-1209t150055-1xa6",
+    "counts": {
+      "letters": 0,
+      "templates": 0,
+      "users": 0,
+      "crm_connections": 0,
+      "sessions": 0
+    },
+    "total": 0
+  },
+  "foreignMutations": {
+    "runId": "e2ecom-1209T150055-1xa6",
+    "count": 0,
+    "entries": [],
+    "otherRunTagged": {
+      "count": 7,
+      "entries": [
+        {
+          "id": 1363,
+          "ts": 1796828500906,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 99,
+          "entity_label": "e2e-playwright-authoring-gen-letters-w0-admin@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 1364,
+          "ts": 1796828500909,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 100,
+          "entity_label": "e2e-playwright-authoring-gen-letters-w0-pa@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 1365,
+          "ts": 1796828500911,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 101,
+          "entity_label": "e2e-playwright-authoring-gen-letters-w0-pb@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 1380,
+          "ts": 1796828503884,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "letter.delete",
+          "entity_type": "letter",
+          "entity_id": 370,
+          "entity_label": "e2e-agentic-dev-mxg99oml-L1-draft",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 1381,
+          "ts": 1796828503914,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.delete",
+          "entity_type": "user",
+          "entity_id": 72,
+          "entity_label": "e2e-agentic-dev-mxg99oml-w1-admin@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 1382,
+          "ts": 1796828503931,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.delete",
+          "entity_type": "user",
+          "entity_id": 73,
+          "entity_label": "e2e-agentic-dev-mxg99oml-w1-pa@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 1383,
+          "ts": 1796828503931,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.delete",
+          "entity_type": "user",
+          "entity_id": 74,
+          "entity_label": "e2e-agentic-dev-mxg99oml-w1-pb@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        }
+      ]
+    }
+  },
+  "exitCode": 2
+}

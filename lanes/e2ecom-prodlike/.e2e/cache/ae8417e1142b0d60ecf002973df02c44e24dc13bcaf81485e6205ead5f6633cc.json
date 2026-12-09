@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:12:30.123Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "select",
+        "summary": "select \"{{param:/template}}\" in combobox \"Start from template\"",
+        "target": {
+          "role": "combobox",
+          "name": "Start from template"
+        },
+        "value": "{{param:/template}}"
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/settings/s2-letter-from-template.e2e.ts::settings::S2%20letter%20from%20template",
+      "targetId": "web",
+      "instructionDigest": "fccf8187528fb9946b2b7dea746ae255128d065b39610650329ccece6ab73168",
+      "paramsDigest": "e83d4bfd90c9d46fc90535db4f9b9739b805f05acc9b76928a6e2b6cd60b6bac",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "In the New letter form, \"Start from template\" shows e2e-e2ecom-1209t151151-xqnu-s2-tpl-48cz as selected, and the Body field was filled with \"Template body e2e-e2ecom-1209t151151-xqnu-s2-b-48cz\". The Title field is still empty, and the step did not ask for a title.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "option",
+        "name": "None"
+      },
+      {
+        "role": "combobox",
+        "name": "Start from template",
+        "value": "100"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "option",
+        "name": "None",
+        "states": [
+          "selected"
+        ]
+      },
+      {
+        "role": "textbox",
+        "name": "Body"
+      },
+      {
+        "role": "combobox",
+        "name": "Start from template"
+      }
+    ],
+    "endWaitMs": 10095,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

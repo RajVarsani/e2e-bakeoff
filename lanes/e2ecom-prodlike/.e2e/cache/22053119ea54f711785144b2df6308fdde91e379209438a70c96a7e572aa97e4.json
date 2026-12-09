@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:06:34.560Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"e2e-e2ecom-1209t150607-xpbk-s4-signed-a…\"",
+        "target": {
+          "role": "link",
+          "name": "{{param:/title}}"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/settings/s4-signature.e2e.ts::settings::S4%20signature%20on%20rendered%20letter",
+      "targetId": "web",
+      "instructionDigest": "c3dfb8770e590eb274c790f1f5ded625d0d7628d4960d8725c56c2a1431226b6",
+      "paramsDigest": "3938217532ae508e28bf428c56c1e018b551cf46b9c1081517c16d2acf32844d",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Opened the letter from the portal inbox. The page /letters/527 shows the title, status ready, and content \"Signed body ... Regards, e2e-e2ecom-1209t150607-xpbk-s4-sig-a0ww\".",
+    "startPath": "http://portal.localhost:5802/",
+    "endPath": "http://portal.localhost:5802/letters/527",
+    "endAnchors": [
+      {
+        "role": "link",
+        "name": "Back to inbox"
+      },
+      {
+        "text": "Status: ready"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Inbox"
+      },
+      {
+        "role": "columnheader",
+        "name": "Letter"
+      },
+      {
+        "role": "columnheader",
+        "name": "Status"
+      },
+      {
+        "text": "ready"
+      },
+      {
+        "role": "heading",
+        "name": "CRM"
+      },
+      {
+        "role": "button",
+        "name": "Connect CRM"
+      },
+      {
+        "role": "row",
+        "name": "Letter Status"
+      },
+      {
+        "role": "cell",
+        "name": "ready"
+      }
+    ],
+    "endWaitMs": 11304,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

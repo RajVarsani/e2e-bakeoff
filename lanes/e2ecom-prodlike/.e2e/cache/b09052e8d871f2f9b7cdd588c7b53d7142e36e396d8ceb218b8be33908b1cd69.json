@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:06:37.962Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Publish\" in \"e2e-e2ecom-1209t150607-xpbk-l4-merge-qm…\"",
+        "target": {
+          "role": "button",
+          "name": "Publish",
+          "within": "{{param:/title}}"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/letters/l4-merge-field-failure.e2e.ts::letters::L4%20merge%20field%20failure",
+      "targetId": "web",
+      "instructionDigest": "7e9aea98cf55e34c94ed36d2e6029caf4ab3cfe1a7a84dd7783cf933cdae235d",
+      "paramsDigest": "3938217532ae508e28bf428c56c1e018b551cf46b9c1081517c16d2acf32844d",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Tapped Publish on the letter row; its status changed from draft to \"rendering\" (Edit/Delete only). It may later become failed due to the unknown merge field.",
+    "startPath": "/",
+    "endPath": "/",
+    "goneAnchors": [
+      {
+        "text": "draft"
+      },
+      {
+        "role": "button",
+        "name": "Publish"
+      },
+      {
+        "role": "cell",
+        "name": "Noise Pension reminder 3bf3af"
+      },
+      {
+        "role": "cell",
+        "name": "Noise Portal testfirm 1"
+      },
+      {
+        "text": "ready"
+      },
+      {
+        "role": "cell",
+        "name": "Noise Tax year end b20cce"
+      },
+      {
+        "role": "cell",
+        "name": "Annual report"
+      },
+      {
+        "role": "cell",
+        "name": "Noise Investment update 35cdca"
+      }
+    ],
+    "endWaitMs": 12075,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

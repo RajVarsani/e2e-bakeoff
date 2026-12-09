@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-09T15:09:52.307Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"{{param:/name}}\" into textbox \"Name\"",
+        "target": {
+          "role": "textbox",
+          "name": "Name"
+        },
+        "value": "{{param:/name}}"
+      },
+      {
+        "name": "type",
+        "summary": "type \"Dear client e2e-e2ecom-1209t150919-s6f4…\" into textbox \"Body\"",
+        "target": {
+          "role": "textbox",
+          "name": "Body"
+        },
+        "value": "{{param:/line1}}\nSecond line of the template"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Save template\"",
+        "target": {
+          "role": "button",
+          "name": "Save template"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "tests/settings/s1-create-template.e2e.ts::settings::S1%20create%20template",
+      "targetId": "web",
+      "instructionDigest": "6deae722765692ef130b57b8a11650df352d2bf38814b65efd5f4e22fb53d9a8",
+      "paramsDigest": "8d2a582bbb3e2adf74af4aa8a8db6b235384e872fd4790aa5d3b9b24be7644da",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "anthropic.messages",
+      "model": "claude-sonnet-5-5"
+    },
+    "summary": "Filled Name and a two-line Body (line1, newline, line2) and tapped Save template. The new row \"e2e-e2ecom-1209t150919-s6f4-s1-tpl-14ll\" now appears at the top of the table and the form cleared. The table's Body cell shows only line 1; I did not open Edit to confirm line 2 was stored.",
+    "startPath": "/templates",
+    "endPath": "/templates",
+    "endAnchors": [
+      {
+        "role": "cell",
+        "name": "{{param:/name}}"
+      },
+      {
+        "role": "cell",
+        "name": "{{param:/line1}}"
+      },
+      {
+        "role": "row",
+        "name": "{{param:/name}} {{param:/line1}} Edit Delete"
+      }
+    ],
+    "endWaitMs": 14724,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "2be6e7ae152c15ee187eb37e929aecb53c5058fccb9f21cb2bf30063d35c85de",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "9fd9c997648f46657870178430aa8c7185a8ff7ce9433e712f242cdf94e6f32c",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
