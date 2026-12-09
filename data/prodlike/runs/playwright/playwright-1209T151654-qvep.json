@@ -1,0 +1,115 @@
+{
+  "tool": "playwright",
+  "runId": "playwright-1209T151654-qvep",
+  "mode": "ci",
+  "purpose": "ci",
+  "workers": 4,
+  "shards": 4,
+  "shardIndex": 2,
+  "group": null,
+  "noise": true,
+  "startedAt": 1796829414937,
+  "endedAt": 1796829447218,
+  "wallMs": 32281,
+  "criticalPathMs": 29041,
+  "tests": [
+    {
+      "id": "C3",
+      "start": 1796829417065,
+      "end": 1796829418408,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "crm",
+      "shard": 2,
+      "durationMs": 1343
+    },
+    {
+      "id": "C1",
+      "start": 1796829417181,
+      "end": 1796829419502,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "crm",
+      "shard": 2,
+      "durationMs": 2321
+    },
+    {
+      "id": "C2",
+      "start": 1796829417124,
+      "end": 1796829419483,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "group": "crm",
+      "shard": 2,
+      "durationMs": 2359
+    },
+    {
+      "id": "A1",
+      "start": 1796829420472,
+      "end": 1796829421079,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "auth",
+      "shard": 2,
+      "durationMs": 607
+    },
+    {
+      "id": "L6",
+      "start": 1796829417053,
+      "end": 1796829446094,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "letters",
+      "shard": 2,
+      "durationMs": 29041
+    }
+  ],
+  "llm": {
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "usd": 0
+  },
+  "cleanup": {
+    "ranSafetyNet": false
+  },
+  "leftovers": {
+    "runId": "playwright-1209T151654-qvep",
+    "tag": "e2e-playwright-1209t151654-qvep",
+    "counts": {
+      "letters": 0,
+      "templates": 0,
+      "users": 0,
+      "crm_connections": 0,
+      "sessions": 0
+    },
+    "total": 0
+  },
+  "foreignMutations": {
+    "runId": "playwright-1209T151654-qvep",
+    "count": 0,
+    "entries": [],
+    "otherRunTagged": {
+      "count": 0,
+      "entries": []
+    }
+  },
+  "exitCode": 0,
+  "ci": {
+    "runUrl": "https://github.com/RajVarsani/e2e-bakeoff/actions/runs/48332345844",
+    "jobMinutes": 1.65,
+    "attempt": 3,
+    "jobName": "shards 4 / 2",
+    "jobId": 148410118650,
+    "jobStartedAt": "2026-12-09T15:15:53Z",
+    "jobCompletedAt": "2026-12-09T15:17:32Z",
+    "ghRunId": 48332345844
+  }
+}

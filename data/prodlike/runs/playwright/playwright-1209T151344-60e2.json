@@ -1,0 +1,405 @@
+{
+  "tool": "playwright",
+  "runId": "playwright-1209T151344-60e2",
+  "mode": "local",
+  "purpose": "timing",
+  "workers": 8,
+  "shards": 1,
+  "shardIndex": null,
+  "group": null,
+  "noise": true,
+  "startedAt": 1796829224129,
+  "endedAt": 1796829259673,
+  "wallMs": 35544,
+  "criticalPathMs": 31848,
+  "tests": [
+    {
+      "id": "L1",
+      "start": 1796829225761,
+      "end": 1796829226669,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 908
+    },
+    {
+      "id": "C2",
+      "start": 1796829225753,
+      "end": 1796829227317,
+      "status": "passed",
+      "worker": 7,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 1564
+    },
+    {
+      "id": "L5",
+      "start": 1796829225744,
+      "end": 1796829227661,
+      "status": "passed",
+      "worker": 4,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 1917
+    },
+    {
+      "id": "C1",
+      "start": 1796829225757,
+      "end": 1796829226375,
+      "status": "passed",
+      "worker": 6,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 618
+    },
+    {
+      "id": "C3",
+      "start": 1796829228527,
+      "end": 1796829228765,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 238
+    },
+    {
+      "id": "A1",
+      "start": 1796829228802,
+      "end": 1796829229086,
+      "status": "passed",
+      "worker": 7,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 284
+    },
+    {
+      "id": "A5",
+      "start": 1796829229209,
+      "end": 1796829229405,
+      "status": "passed",
+      "worker": 7,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 196
+    },
+    {
+      "id": "A3",
+      "start": 1796829229068,
+      "end": 1796829229575,
+      "status": "passed",
+      "worker": 6,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 507
+    },
+    {
+      "id": "A2",
+      "start": 1796829229332,
+      "end": 1796829229820,
+      "status": "passed",
+      "worker": 4,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 488
+    },
+    {
+      "id": "S1",
+      "start": 1796829229654,
+      "end": 1796829229959,
+      "status": "passed",
+      "worker": 7,
+      "attempts": 1,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 305
+    },
+    {
+      "id": "S2",
+      "start": 1796829229952,
+      "end": 1796829230298,
+      "status": "passed",
+      "worker": 6,
+      "attempts": 1,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 346
+    },
+    {
+      "id": "S3",
+      "start": 1796829230190,
+      "end": 1796829230616,
+      "status": "passed",
+      "worker": 4,
+      "attempts": 1,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 426
+    },
+    {
+      "id": "L4",
+      "start": 1796829225746,
+      "end": 1796829232597,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 6851
+    },
+    {
+      "id": "L2",
+      "start": 1796829225758,
+      "end": 1796829233516,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 7758
+    },
+    {
+      "id": "A4",
+      "start": 1796829229592,
+      "end": 1796829235299,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 5707
+    },
+    {
+      "id": "L3",
+      "start": 1796829225750,
+      "end": 1796829235980,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 10230
+    },
+    {
+      "id": "S4",
+      "start": 1796829230093,
+      "end": 1796829238048,
+      "status": "passed",
+      "worker": 7,
+      "attempts": 1,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 7955
+    },
+    {
+      "id": "L6",
+      "start": 1796829225747,
+      "end": 1796829257595,
+      "status": "passed",
+      "worker": 5,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 31848
+    }
+  ],
+  "llm": {
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "usd": 0
+  },
+  "cleanup": {
+    "ranSafetyNet": false
+  },
+  "leftovers": {
+    "runId": "playwright-1209T151344-60e2",
+    "tag": "e2e-playwright-1209t151344-60e2",
+    "counts": {
+      "letters": 0,
+      "templates": 0,
+      "users": 0,
+      "crm_connections": 0,
+      "sessions": 0
+    },
+    "total": 0
+  },
+  "foreignMutations": {
+    "runId": "playwright-1209T151344-60e2",
+    "count": 0,
+    "entries": [],
+    "otherRunTagged": {
+      "count": 13,
+      "entries": [
+        {
+          "id": 5110,
+          "ts": 1796829247858,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 86,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-w1-admin@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 5111,
+          "ts": 1796829247858,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 87,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-w1-pa@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 5112,
+          "ts": 1796829247858,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 88,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-w1-pb@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 5113,
+          "ts": 1796829247858,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 89,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-w2-admin@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 5114,
+          "ts": 1796829247866,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 90,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-w2-pa@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 5115,
+          "ts": 1796829247866,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 91,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-w2-pb@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 5116,
+          "ts": 1796829247866,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 92,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-w3-admin@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 5117,
+          "ts": 1796829247867,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 93,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-w3-pa@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 5118,
+          "ts": 1796829247867,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 94,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-w3-pb@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 5119,
+          "ts": 1796829247867,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 95,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-w4-admin@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 5120,
+          "ts": 1796829247867,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 96,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-w4-pa@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 5121,
+          "ts": 1796829247867,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 97,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-w4-pb@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        },
+        {
+          "id": 5124,
+          "ts": 1796829249048,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 98,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-s4-editor@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        }
+      ]
+    }
+  },
+  "exitCode": 0
+}

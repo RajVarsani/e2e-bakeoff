@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232" font-family="system-ui,sans-serif" font-size="11">
+<rect width="1200" height="232" fill="#fff"/>
+<text x="90" y="22" font-size="14" font-weight="600">playwright playwright-1209T153430-3kbv  wall 33.4s  workers 4  critical path 28.6s</text>
+<rect x="90" y="32" width="10" height="10" fill="#3b82f6"/><text x="104" y="41">letters</text>
+<rect x="180" y="32" width="10" height="10" fill="#f59e0b"/><text x="194" y="41">crm</text>
+<rect x="270" y="32" width="10" height="10" fill="#10b981"/><text x="284" y="41">auth</text>
+<rect x="360" y="32" width="10" height="10" fill="#a855f7"/><text x="374" y="41">settings</text>
+<line x1="90" y1="56" x2="90" y2="192" stroke="#e5e7eb"/><text x="90" y="208" text-anchor="middle" fill="#555">0s</text>
+<line x1="253.10040401017508" y1="56" x2="253.10040401017508" y2="192" stroke="#e5e7eb"/><text x="253.10040401017508" y="208" text-anchor="middle" fill="#555">5s</text>
+<line x1="416.20080802035017" y1="56" x2="416.20080802035017" y2="192" stroke="#e5e7eb"/><text x="416.20080802035017" y="208" text-anchor="middle" fill="#555">10s</text>
+<line x1="579.3012120305252" y1="56" x2="579.3012120305252" y2="192" stroke="#e5e7eb"/><text x="579.3012120305252" y="208" text-anchor="middle" fill="#555">15s</text>
+<line x1="742.4016160407003" y1="56" x2="742.4016160407003" y2="192" stroke="#e5e7eb"/><text x="742.4016160407003" y="208" text-anchor="middle" fill="#555">20s</text>
+<line x1="905.5020200508753" y1="56" x2="905.5020200508753" y2="192" stroke="#e5e7eb"/><text x="905.5020200508753" y="208" text-anchor="middle" fill="#555">25s</text>
+<line x1="1068.6024240610504" y1="56" x2="1068.6024240610504" y2="192" stroke="#e5e7eb"/><text x="1068.6024240610504" y="208" text-anchor="middle" fill="#555">30s</text>
+<text x="82" y="77" text-anchor="end" fill="#333">worker 0</text>
+<text x="82" y="111" text-anchor="end" fill="#333">worker 1</text>
+<text x="82" y="145" text-anchor="end" fill="#333">worker 2</text>
+<text x="82" y="179" text-anchor="end" fill="#333">worker 3</text>
+<g><title>L1 passed 1.5s attempts 1</title><rect x="122.94628161005537" y="60" width="49.223701930270835" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="126.94628161005537" y="77" fill="#fff">L1</text></g>
+<g><title>L5 passed 1.2s attempts 1</title><rect x="202.5392787670208" y="60" width="40.644620679335645" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="206.5392787670208" y="77" fill="#fff">L5</text></g>
+<g><title>L4 passed 6.1s attempts 1</title><rect x="122.78318120604519" y="162" width="200.1241957204848" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="126.78318120604519" y="179" fill="#fff">L4</text></g>
+<g><title>C1 passed 0.5s attempts 1</title><rect x="346.06763429597487" y="162" width="15.722878946580863" height="26" rx="3" fill="#f59e0b" fill-opacity="0.85" />
+<text x="364.79051324255573" y="179" fill="#222">C1</text></g>
+<g><title>L2 passed 6.9s attempts 1</title><rect x="122.9789016908574" y="94" width="225.99191979649856" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="126.9789016908574" y="111" fill="#fff">L2</text></g>
+<g><title>C2 passed 0.5s attempts 1</title><rect x="368.18404907975463" y="162" width="14.74427652251984" height="26" rx="3" fill="#f59e0b" fill-opacity="0.85" />
+<text x="385.92832560227447" y="179" fill="#222">C2</text></g>
+<g><title>C3 passed 0.3s attempts 1</title><rect x="380.1556187341015" y="94" width="9.492443513392175" height="26" rx="3" fill="#f59e0b" fill-opacity="0.85" />
+<text x="392.64806224749367" y="111" fill="#222">C3</text></g>
+<g><title>A1 passed 0.3s attempts 1</title><rect x="392.68172976208285" y="162" width="10.275325452641084" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="405.95705521472394" y="179" fill="#222">A1</text></g>
+<g><title>A2 passed 0.5s attempts 1</title><rect x="404.0335178811911" y="94" width="16.668861289839924" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="423.702379171031" y="111" fill="#222">A2</text></g>
+<g><title>A3 passed 0.5s attempts 1</title><rect x="408.9591500822984" y="162" width="16.96244201705821" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="428.9215920993566" y="179" fill="#222">A3</text></g>
+<g><title>A5 passed 0.2s attempts 1</title><rect x="426.2151728265749" y="162" width="6.5240161604070295" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="435.7391889869819" y="179" fill="#222">A5</text></g>
+<g><title>S1 passed 0.3s attempts 1</title><rect x="440.4375280562622" y="162" width="9.622923836600307" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" />
+<text x="453.0604518928625" y="179" fill="#222">S1</text></g>
+<g><title>S2 passed 0.3s attempts 1</title><rect x="454.04010175071073" y="162" width="11.319168038306202" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" />
+<text x="468.35926978901693" y="179" fill="#222">S2</text></g>
+<g><title>S3 passed 0.4s attempts 1</title><rect x="465.5876103546312" y="162" width="14.61379619931165" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" />
+<text x="483.20140655394283" y="179" fill="#222">S3</text></g>
+<g><title>A4 passed 2.7s attempts 1</title><rect x="425.7584916953464" y="94" width="87.55229687266194" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="429.7584916953464" y="111" fill="#fff">A4</text></g>
+<g><title>L3 passed 12.2s attempts 1</title><rect x="123.01152177165943" y="128" width="399.07406853209636" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="127.01152177165943" y="145" fill="#fff">L3</text></g>
+<g><title>S4 passed 7.0s attempts 1</title><rect x="480.4297471195571" y="162" width="227.55768367499627" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" />
+<text x="484.4297471195571" y="179" fill="#fff">S4</text></g>
+<g><title>L6 passed 28.6s attempts 1</title><rect x="243.47748017357475" y="60" width="933.4562322310339" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="247.47748017357475" y="77" fill="#fff">L6</text></g>
+</svg>

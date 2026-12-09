@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232" font-family="system-ui,sans-serif" font-size="11">
+<rect width="1200" height="232" fill="#fff"/>
+<text x="90" y="22" font-size="14" font-weight="600">playwright playwright-1209T150826-y4i0  wall 47.8s  workers 4  critical path 17.1s</text>
+<rect x="90" y="32" width="10" height="10" fill="#3b82f6"/><text x="104" y="41">letters</text>
+<rect x="180" y="32" width="10" height="10" fill="#f59e0b"/><text x="194" y="41">crm</text>
+<rect x="270" y="32" width="10" height="10" fill="#10b981"/><text x="284" y="41">auth</text>
+<rect x="360" y="32" width="10" height="10" fill="#a855f7"/><text x="374" y="41">settings</text>
+<line x1="90" y1="56" x2="90" y2="192" stroke="#e5e7eb"/><text x="90" y="208" text-anchor="middle" fill="#555">0s</text>
+<line x1="204.04059426658296" y1="56" x2="204.04059426658296" y2="192" stroke="#e5e7eb"/><text x="204.04059426658296" y="208" text-anchor="middle" fill="#555">5s</text>
+<line x1="318.0811885331659" y1="56" x2="318.0811885331659" y2="192" stroke="#e5e7eb"/><text x="318.0811885331659" y="208" text-anchor="middle" fill="#555">10s</text>
+<line x1="432.1217827997489" y1="56" x2="432.1217827997489" y2="192" stroke="#e5e7eb"/><text x="432.1217827997489" y="208" text-anchor="middle" fill="#555">15s</text>
+<line x1="546.1623770663318" y1="56" x2="546.1623770663318" y2="192" stroke="#e5e7eb"/><text x="546.1623770663318" y="208" text-anchor="middle" fill="#555">20s</text>
+<line x1="660.2029713329148" y1="56" x2="660.2029713329148" y2="192" stroke="#e5e7eb"/><text x="660.2029713329148" y="208" text-anchor="middle" fill="#555">25s</text>
+<line x1="774.2435655994979" y1="56" x2="774.2435655994979" y2="192" stroke="#e5e7eb"/><text x="774.2435655994979" y="208" text-anchor="middle" fill="#555">30s</text>
+<line x1="888.2841598660808" y1="56" x2="888.2841598660808" y2="192" stroke="#e5e7eb"/><text x="888.2841598660808" y="208" text-anchor="middle" fill="#555">35s</text>
+<line x1="1002.3247541326638" y1="56" x2="1002.3247541326638" y2="192" stroke="#e5e7eb"/><text x="1002.3247541326638" y="208" text-anchor="middle" fill="#555">40s</text>
+<line x1="1116.3653483992466" y1="56" x2="1116.3653483992466" y2="192" stroke="#e5e7eb"/><text x="1116.3653483992466" y="208" text-anchor="middle" fill="#555">45s</text>
+<text x="82" y="77" text-anchor="end" fill="#333">worker 0</text>
+<text x="82" y="111" text-anchor="end" fill="#333">worker 1</text>
+<text x="82" y="145" text-anchor="end" fill="#333">worker 2</text>
+<text x="82" y="179" text-anchor="end" fill="#333">worker 3</text>
+<g><title>L3 passed 13.0s attempts 1</title><rect x="115.95563925507429" y="128" width="295.5247959824231" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="119.95563925507429" y="145" fill="#fff">L3</text></g>
+<g><title>L5 passed 1.5s attempts 1</title><rect x="427.46892655367236" y="128" width="34.37183511194809" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="431.46892655367236" y="145" fill="#fff">L5</text></g>
+<g><title>L1 failed 16.4s attempts 1 TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('form', { name: 'New letter' }).getByRole('button', { name: 'Create letter' })</title><rect x="115.88721489851433" y="60" width="374.89704959196484" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="119.88721489851433" y="77" fill="#fff">L1</text></g>
+<g><title>L4 failed 17.1s attempts 1 TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('form', { name: 'New letter' }).getByRole('button', { name: 'Create letter' })</title><rect x="115.91002301736765" y="162" width="389.745134965474" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="119.91002301736765" y="179" fill="#fff">L4</text></g>
+<g><title>L2 failed 16.4s attempts 1 TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('form', { name: 'New letter' }).getByRole('button', { name: 'Create letter' })</title><rect x="115.9784473739276" y="94" width="373.8934923624189" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="119.9784473739276" y="111" fill="#fff">L2</text></g>
+<g><title>C3 passed 1.1s attempts 1</title><rect x="536.6741996233521" y="94" width="26.046871730487624" height="26" rx="3" fill="#f59e0b" fill-opacity="0.85" />
+<text x="565.7210713538398" y="111" fill="#222">C3</text></g>
+<g><title>C1 passed 1.8s attempts 1</title><rect x="524.4490479179744" y="60" width="41.44235195647627" height="26" rx="3" fill="#f59e0b" fill-opacity="0.85" />
+<text x="528.4490479179744" y="77" fill="#fff">C1</text></g>
+<g><title>C2 passed 1.6s attempts 1</title><rect x="530.9493617911696" y="162" width="36.150868382506815" height="26" rx="3" fill="#f59e0b" fill-opacity="0.85" />
+<text x="534.9493617911696" y="179" fill="#fff">C2</text></g>
+<g><title>A1 passed 1.0s attempts 1</title><rect x="581.400920694706" y="94" width="22.306340238543612" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="606.7072609332496" y="111" fill="#222">A1</text></g>
+<g><title>A2 passed 1.6s attempts 1</title><rect x="587.5134965473949" y="60" width="37.42812303829248" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="591.5134965473949" y="77" fill="#fff">A2</text></g>
+<g><title>A3 passed 1.4s attempts 1</title><rect x="593.215526260724" y="162" width="32.045406988909804" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="597.215526260724" y="179" fill="#fff">A3</text></g>
+<g><title>A5 passed 0.2s attempts 1</title><rect x="633.4034316802679" y="60" width="4.424775057543457" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="640.8282067378113" y="77" fill="#222">A5</text></g>
+<g><title>A4 passed 6.7s attempts 1</title><rect x="612.1234567901234" y="94" width="152.4038501778614" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="616.1234567901234" y="111" fill="#fff">A4</text></g>
+<g><title>L6 failed 15.5s attempts 1 TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('form', { name: 'New letter' }).getByRole('button', { name: 'Create letter' })</title><rect x="461.97761037874034" y="128" width="354.23289391086007" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="465.97761037874034" y="145" fill="#fff">L6</text></g>
+<g><title>S1 failed 16.6s attempts 1 TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('link', { name: 'Templates' })</title><rect x="644.3057124921531" y="162" width="379.57271395689486" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="648.3057124921531" y="179" fill="#fff">S1</text></g>
+<g><title>S2 failed 16.4s attempts 1 TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('form', { name: 'New letter' }).getByRole('button', { name: 'Create letter' })</title><rect x="649.916509730069" y="60" width="375.05670642393807" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="653.916509730069" y="77" fill="#fff">S2</text></g>
+<g><title>S3 failed 15.5s attempts 1 TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('link', { name: 'Templates' })</title><rect x="774.9050010462439" y="94" width="353.1837204436075" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="778.9050010462439" y="111" fill="#fff">S3</text></g>
+<g><title>S4 failed 15.5s attempts 1 TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('form', { name: 'New letter' }).getByRole('button', { name: 'Create letter' })</title><rect x="821.1370579619168" y="128" width="353.11529608704745" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="825.1370579619168" y="145" fill="#fff">S4</text></g>
+</svg>

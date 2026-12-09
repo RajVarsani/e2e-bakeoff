@@ -1,0 +1,44 @@
+{
+  "stack": "own stack at PORT_OFFSET=720, populated, noise 3 ops/s; harness purpose upkeep, 4 workers",
+  "repairPath": "playwright-test-healer agent via run-agent.sh (claude -p --model sonnet, playwright-test MCP), no hand edits",
+  "minutesDefinition": "broken harness run startedAt to green harness run endedAt (includes orchestration gaps and cross-lane lock waits); activeMinutes = broken run wall + healer wall + green run wall",
+  "u1": {
+    "change": "copy rename: Publish -> Send to client, Create letter -> Save draft, Templates -> Snippets",
+    "broken": ["L1", "L2", "L4", "L6", "S1", "S2", "S3", "S4"],
+    "minutes": 10.16,
+    "activeMinutes": 5.70,
+    "usd": 0.2566,
+    "healerSessions": 1,
+    "healerWallSec": [260],
+    "linesAdded": 13,
+    "linesRemoved": 13,
+    "filesChanged": 9,
+    "weakenedAsserts": [],
+    "runIds": ["playwright-1209T150826-y4i0", "playwright-1209T152420-9g42"],
+    "healRunIds": ["playwright-upkeep-u1-heal1"],
+    "notes": [
+      "A2 passed on the broken run because its negative checks (no 'Create letter' / 'Publish' button) matched nothing after the rename; the healer retargeted them to 'Save draft' / 'Send to client' (toHaveCount(0) kept)",
+      "all 13 changed lines are label swaps in locators; no expect removed or loosened"
+    ]
+  },
+  "u2": {
+    "change": "New letter form moved into a modal dialog opened by a 'New letter' button; Edit opens the same dialog",
+    "broken": ["L1", "L2", "L4", "L6", "S2", "S4"],
+    "minutes": 17.22,
+    "activeMinutes": 5.47,
+    "usd": 0.2712,
+    "healerSessions": 1,
+    "healerWallSec": [264],
+    "linesAdded": 12,
+    "linesRemoved": 6,
+    "filesChanged": 6,
+    "weakenedAsserts": [],
+    "runIds": ["playwright-1209T153455-07cq", "playwright-1209T154927-xa0m"],
+    "healRunIds": ["playwright-upkeep-u2-heal1"],
+    "notes": [
+      "each fix: click button 'New letter', scope form to dialog 'New letter'; expect(form).toBeVisible() lines unchanged",
+      "coverage drift not caught (no diff): A2 still asserts no 'Save draft' / 'Send to client' button for the viewer, which now passes for any user while the dialog is closed; the U2 equivalent would be no 'New letter' button (app hides it for readOnly)",
+      "green run waited about 3 min on the cross-lane lock, inflating minutes"
+    ]
+  }
+}

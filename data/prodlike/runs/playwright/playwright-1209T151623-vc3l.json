@@ -1,0 +1,83 @@
+{
+  "tool": "playwright",
+  "runId": "playwright-1209T151623-vc3l",
+  "mode": "local",
+  "purpose": "group",
+  "workers": 4,
+  "shards": 1,
+  "shardIndex": null,
+  "group": "crm",
+  "noise": true,
+  "startedAt": 1796829383571,
+  "endedAt": 1796829386398,
+  "wallMs": 2827,
+  "criticalPathMs": 1734,
+  "tests": [
+    {
+      "id": "C3",
+      "start": 1796829384162,
+      "end": 1796829385292,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 1130
+    },
+    {
+      "id": "C1",
+      "start": 1796829384162,
+      "end": 1796829385896,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 1734
+    },
+    {
+      "id": "C2",
+      "start": 1796829384162,
+      "end": 1796829385742,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 1580
+    }
+  ],
+  "llm": {
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "usd": 0
+  },
+  "cleanup": {
+    "ranSafetyNet": false
+  },
+  "leftovers": {
+    "runId": "playwright-1209T151623-vc3l",
+    "tag": "e2e-playwright-1209t151623-vc3l",
+    "counts": {
+      "letters": 0,
+      "templates": 0,
+      "users": 0,
+      "crm_connections": 0,
+      "sessions": 0
+    },
+    "total": 0
+  },
+  "foreignMutations": {
+    "runId": "playwright-1209T151623-vc3l",
+    "count": 0,
+    "entries": [],
+    "otherRunTagged": {
+      "count": 0,
+      "entries": []
+    }
+  },
+  "exitCode": 0
+}

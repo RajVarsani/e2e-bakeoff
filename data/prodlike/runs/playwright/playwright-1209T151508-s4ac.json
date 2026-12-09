@@ -1,0 +1,129 @@
+{
+  "tool": "playwright",
+  "runId": "playwright-1209T151508-s4ac",
+  "mode": "local",
+  "purpose": "group",
+  "workers": 4,
+  "shards": 1,
+  "shardIndex": null,
+  "group": "letters",
+  "noise": true,
+  "startedAt": 1796829346292,
+  "endedAt": 1796829383503,
+  "wallMs": 37211,
+  "criticalPathMs": 32558,
+  "tests": [
+    {
+      "id": "L1",
+      "start": 1796829347633,
+      "end": 1796829349481,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 1848
+    },
+    {
+      "id": "L5",
+      "start": 1796829349826,
+      "end": 1796829350855,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 1029
+    },
+    {
+      "id": "L4",
+      "start": 1796829347845,
+      "end": 1796829352997,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 5152
+    },
+    {
+      "id": "L2",
+      "start": 1796829347847,
+      "end": 1796829354316,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 6469
+    },
+    {
+      "id": "L3",
+      "start": 1796829347845,
+      "end": 1796829357807,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 9962
+    },
+    {
+      "id": "L6",
+      "start": 1796829350862,
+      "end": 1796829383420,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 32558
+    }
+  ],
+  "llm": {
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "usd": 0
+  },
+  "cleanup": {
+    "ranSafetyNet": false
+  },
+  "leftovers": {
+    "runId": "playwright-1209T151508-s4ac",
+    "tag": "e2e-playwright-1209t151508-s4ac",
+    "counts": {
+      "letters": 0,
+      "templates": 0,
+      "users": 0,
+      "crm_connections": 0,
+      "sessions": 0
+    },
+    "total": 0
+  },
+  "foreignMutations": {
+    "runId": "playwright-1209T151508-s4ac",
+    "count": 0,
+    "entries": [],
+    "otherRunTagged": {
+      "count": 1,
+      "entries": [
+        {
+          "id": 5549,
+          "ts": 1796829348157,
+          "actor_id": 3,
+          "actor_email": "e2e-owner@example.test",
+          "action": "user.create",
+          "entity_type": "user",
+          "entity_id": 145,
+          "entity_label": "e2e-agentic-dev-mxg9qovj-c3-p@e2e.example.test",
+          "firm_id": 3,
+          "firm_name": "E2E Test Firm"
+        }
+      ]
+    }
+  },
+  "exitCode": 0
+}

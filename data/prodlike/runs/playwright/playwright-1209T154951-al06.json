@@ -1,0 +1,248 @@
+{
+  "tool": "playwright",
+  "runId": "playwright-1209T154951-al06",
+  "mode": "local",
+  "purpose": "reliability",
+  "workers": 4,
+  "shards": 1,
+  "shardIndex": null,
+  "group": null,
+  "noise": true,
+  "startedAt": 1796831391795,
+  "endedAt": 1796831429983,
+  "wallMs": 38188,
+  "criticalPathMs": 35667,
+  "tests": [
+    {
+      "id": "L1",
+      "start": 1796831392436,
+      "end": 1796831392811,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 375
+    },
+    {
+      "id": "L5",
+      "start": 1796831392974,
+      "end": 1796831393985,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 1011
+    },
+    {
+      "id": "L2",
+      "start": 1796831392435,
+      "end": 1796831397968,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 5533
+    },
+    {
+      "id": "C1",
+      "start": 1796831398302,
+      "end": 1796831398663,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 361
+    },
+    {
+      "id": "C2",
+      "start": 1796831398762,
+      "end": 1796831399125,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 363
+    },
+    {
+      "id": "C3",
+      "start": 1796831399131,
+      "end": 1796831399339,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 208
+    },
+    {
+      "id": "A1",
+      "start": 1796831399507,
+      "end": 1796831399768,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 261
+    },
+    {
+      "id": "L4",
+      "start": 1796831392433,
+      "end": 1796831399875,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 7442
+    },
+    {
+      "id": "A2",
+      "start": 1796831399872,
+      "end": 1796831400293,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 421
+    },
+    {
+      "id": "A3",
+      "start": 1796831400237,
+      "end": 1796831400718,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 481
+    },
+    {
+      "id": "A5",
+      "start": 1796831400836,
+      "end": 1796831401038,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 202
+    },
+    {
+      "id": "S1",
+      "start": 1796831401245,
+      "end": 1796831401526,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 281
+    },
+    {
+      "id": "S2",
+      "start": 1796831401632,
+      "end": 1796831401967,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 335
+    },
+    {
+      "id": "S3",
+      "start": 1796831401973,
+      "end": 1796831402403,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 430
+    },
+    {
+      "id": "A4",
+      "start": 1796831400303,
+      "end": 1796831404472,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 4169
+    },
+    {
+      "id": "L3",
+      "start": 1796831392433,
+      "end": 1796831405115,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 12682
+    },
+    {
+      "id": "S4",
+      "start": 1796831402410,
+      "end": 1796831409378,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 6968
+    },
+    {
+      "id": "L6",
+      "start": 1796831393992,
+      "end": 1796831429659,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 35667
+    }
+  ],
+  "llm": {
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "usd": 0
+  },
+  "cleanup": {
+    "ranSafetyNet": false
+  },
+  "leftovers": {
+    "runId": "playwright-1209T154951-al06",
+    "tag": "e2e-playwright-1209t154951-al06",
+    "counts": {
+      "letters": 0,
+      "templates": 0,
+      "users": 0,
+      "crm_connections": 0,
+      "sessions": 0
+    },
+    "total": 0
+  },
+  "foreignMutations": {
+    "runId": "playwright-1209T154951-al06",
+    "count": 0,
+    "entries": [],
+    "otherRunTagged": {
+      "count": 0,
+      "entries": []
+    }
+  },
+  "exitCode": 0
+}

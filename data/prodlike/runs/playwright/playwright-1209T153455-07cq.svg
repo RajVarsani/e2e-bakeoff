@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232" font-family="system-ui,sans-serif" font-size="11">
+<rect width="1200" height="232" fill="#fff"/>
+<text x="90" y="22" font-size="14" font-weight="600">playwright playwright-1209T153455-07cq  wall 26.6s  workers 4  critical path 11.5s</text>
+<rect x="90" y="32" width="10" height="10" fill="#3b82f6"/><text x="104" y="41">letters</text>
+<rect x="180" y="32" width="10" height="10" fill="#f59e0b"/><text x="194" y="41">crm</text>
+<rect x="270" y="32" width="10" height="10" fill="#10b981"/><text x="284" y="41">auth</text>
+<rect x="360" y="32" width="10" height="10" fill="#a855f7"/><text x="374" y="41">settings</text>
+<line x1="90" y1="56" x2="90" y2="192" stroke="#e5e7eb"/><text x="90" y="208" text-anchor="middle" fill="#555">0s</text>
+<line x1="172.065953922602" y1="56" x2="172.065953922602" y2="192" stroke="#e5e7eb"/><text x="172.065953922602" y="208" text-anchor="middle" fill="#555">2s</text>
+<line x1="254.131907845204" y1="56" x2="254.131907845204" y2="192" stroke="#e5e7eb"/><text x="254.131907845204" y="208" text-anchor="middle" fill="#555">4s</text>
+<line x1="336.19786176780605" y1="56" x2="336.19786176780605" y2="192" stroke="#e5e7eb"/><text x="336.19786176780605" y="208" text-anchor="middle" fill="#555">6s</text>
+<line x1="418.263815690408" y1="56" x2="418.263815690408" y2="192" stroke="#e5e7eb"/><text x="418.263815690408" y="208" text-anchor="middle" fill="#555">8s</text>
+<line x1="500.3297696130101" y1="56" x2="500.3297696130101" y2="192" stroke="#e5e7eb"/><text x="500.3297696130101" y="208" text-anchor="middle" fill="#555">10s</text>
+<line x1="582.3957235356121" y1="56" x2="582.3957235356121" y2="192" stroke="#e5e7eb"/><text x="582.3957235356121" y="208" text-anchor="middle" fill="#555">12s</text>
+<line x1="664.4616774582141" y1="56" x2="664.4616774582141" y2="192" stroke="#e5e7eb"/><text x="664.4616774582141" y="208" text-anchor="middle" fill="#555">14s</text>
+<line x1="746.527631380816" y1="56" x2="746.527631380816" y2="192" stroke="#e5e7eb"/><text x="746.527631380816" y="208" text-anchor="middle" fill="#555">16s</text>
+<line x1="828.5935853034182" y1="56" x2="828.5935853034182" y2="192" stroke="#e5e7eb"/><text x="828.5935853034182" y="208" text-anchor="middle" fill="#555">18s</text>
+<line x1="910.6595392260202" y1="56" x2="910.6595392260202" y2="192" stroke="#e5e7eb"/><text x="910.6595392260202" y="208" text-anchor="middle" fill="#555">20s</text>
+<line x1="992.7254931486221" y1="56" x2="992.7254931486221" y2="192" stroke="#e5e7eb"/><text x="992.7254931486221" y="208" text-anchor="middle" fill="#555">22s</text>
+<line x1="1074.7914470712242" y1="56" x2="1074.7914470712242" y2="192" stroke="#e5e7eb"/><text x="1074.7914470712242" y="208" text-anchor="middle" fill="#555">24s</text>
+<line x1="1156.857400993826" y1="56" x2="1156.857400993826" y2="192" stroke="#e5e7eb"/><text x="1156.857400993826" y="208" text-anchor="middle" fill="#555">26s</text>
+<text x="82" y="77" text-anchor="end" fill="#333">worker 0</text>
+<text x="82" y="111" text-anchor="end" fill="#333">worker 1</text>
+<text x="82" y="145" text-anchor="end" fill="#333">worker 2</text>
+<text x="82" y="179" text-anchor="end" fill="#333">worker 3</text>
+<g><title>L1 failed 10.2s attempts 1 Error: expect(locator).toBeVisible() failed  Locator: getByRole('form', { name: 'New letter' })</title><rect x="154.6269387140491" y="60" width="419.68528836018675" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="158.6269387140491" y="77" fill="#fff">L1</text></g>
+<g><title>L2 failed 10.4s attempts 1 Error: expect(locator).toBeVisible() failed  Locator: getByRole('form', { name: 'New letter' })</title><rect x="154.50383978316518" y="94" width="425.0195753651558" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="158.50383978316518" y="111" fill="#fff">L2</text></g>
+<g><title>L4 failed 10.4s attempts 1 Error: expect(locator).toBeVisible() failed  Locator: getByRole('form', { name: 'New letter' })</title><rect x="154.6269387140491" y="162" width="425.183707273001" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="158.6269387140491" y="179" fill="#fff">L4</text></g>
+<g><title>C1 passed 0.4s attempts 1</title><rect x="597.4137931034483" y="162" width="17.890377955127292" height="26" rx="3" fill="#f59e0b" fill-opacity="0.85" />
+<text x="618.3041710585755" y="179" fill="#222">C1</text></g>
+<g><title>L3 passed 11.5s attempts 1</title><rect x="154.54487276012648" y="128" width="470.8123776539677" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="158.54487276012648" y="145" fill="#fff">L3</text></g>
+<g><title>C2 passed 0.4s attempts 1</title><rect x="621.9925463032675" y="162" width="16.61835566932689" height="26" rx="3" fill="#f59e0b" fill-opacity="0.85" />
+<text x="641.6109019725944" y="179" fill="#222">C2</text></g>
+<g><title>L5 passed 1.1s attempts 1</title><rect x="592.1205390754405" y="60" width="43.78218641770809" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" />
+<text x="596.1205390754405" y="77" fill="#fff">L5</text></g>
+<g><title>C3 passed 0.3s attempts 1</title><rect x="644.15035386237" y="128" width="10.750639963860976" height="26" rx="3" fill="#f59e0b" fill-opacity="0.85" />
+<text x="657.900993826231" y="145" fill="#222">C3</text></g>
+<g><title>A1 passed 0.3s attempts 1</title><rect x="648.0484866736937" y="162" width="12.925387742809903" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="663.9738744165036" y="179" fill="#222">A1</text></g>
+<g><title>A2 passed 0.5s attempts 1</title><rect x="650.7566631531396" y="60" width="20.762686342418306" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="674.5193494955579" y="77" fill="#222">A2</text></g>
+<g><title>A5 passed 0.2s attempts 1</title><rect x="677.9615268784822" y="60" width="8.575892184911822" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="689.537419063394" y="77" fill="#222">A5</text></g>
+<g><title>A3 passed 0.5s attempts 1</title><rect x="671.1910856798676" y="128" width="19.818927872308336" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="694.0100135521759" y="145" fill="#222">A3</text></g>
+<g><title>S1 passed 0.3s attempts 1</title><rect x="697.3701249811776" y="60" width="11.940596295738487" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" />
+<text x="712.3107212769161" y="77" fill="#222">S1</text></g>
+<g><title>S3 passed 0.5s attempts 1</title><rect x="714.5629423279627" y="60" width="19.900993826231" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" />
+<text x="737.4639361541937" y="77" fill="#222">S3</text></g>
+<g><title>A4 passed 4.7s attempts 1</title><rect x="668.3187772925763" y="162" width="192.23949706369535" height="26" rx="3" fill="#10b981" fill-opacity="0.85" />
+<text x="672.3187772925763" y="179" fill="#fff">A4</text></g>
+<g><title>L6 failed 10.3s attempts 1 Error: expect(locator).toBeVisible() failed  Locator: getByRole('form', { name: 'New letter' })</title><rect x="597.372760126487" y="94" width="423.82961903327805" height="26" rx="3" fill="#3b82f6" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="601.372760126487" y="111" fill="#fff">L6</text></g>
+<g><title>S2 failed 10.2s attempts 1 Error: expect(locator).toBeVisible() failed  Locator: getByRole('form', { name: 'New letter' })</title><rect x="705.6998193043216" y="128" width="418.57739798223156" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="709.6998193043216" y="145" fill="#fff">S2</text></g>
+<g><title>S4 failed 10.5s attempts 1 Error: expect(locator).toBeVisible() failed  Locator: getByRole('form', { name: 'New letter' })</title><rect x="734.8332329468454" y="60" width="428.9177081764793" height="26" rx="3" fill="#a855f7" fill-opacity="0.85" stroke="#dc2626" stroke-width="2.5"/>
+<text x="738.8332329468454" y="77" fill="#fff">S4</text></g>
+</svg>

@@ -1,0 +1,84 @@
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/u1-tests/letters/l1-create-draft.spec.ts b/tests/letters/l1-create-draft.spec.ts
+index e8789ee..32fc9dc 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/u1-tests/letters/l1-create-draft.spec.ts
++++ b/tests/letters/l1-create-draft.spec.ts
+@@ -7,7 +7,8 @@ test.describe("letters", () => {
+     // 1. Session: session.admin(crew.admin). T = data.uid(). Admin creates letter title T, recipient w-pa via New letter form.
+     const page = await session.admin(crew.admin);
+     const T = data.uid();
+-    const form = page.getByRole("form", { name: "New letter" });
++    await page.getByRole("button", { name: "New letter" }).click();
++    const form = page.getByRole("dialog", { name: "New letter" }).getByRole("form", { name: "New letter" });
+     await expect(form).toBeVisible();
+     await form.getByLabel("Title").fill(T);
+     await form.getByLabel("Body").fill(`Body for ${T}`);
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/u1-tests/letters/l2-publish-render-portal.spec.ts b/tests/letters/l2-publish-render-portal.spec.ts
+index 68515af..d15400a 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/u1-tests/letters/l2-publish-render-portal.spec.ts
++++ b/tests/letters/l2-publish-render-portal.spec.ts
+@@ -9,7 +9,8 @@ test.describe("letters", () => {
+     const portal = await session.portal(crew.pa);
+     const T = data.uid();
+     const B = `Body for ${T}`;
+-    const form = admin.getByRole("form", { name: "New letter" });
++    await admin.getByRole("button", { name: "New letter" }).click();
++    const form = admin.getByRole("dialog", { name: "New letter" }).getByRole("form", { name: "New letter" });
+     await expect(form).toBeVisible();
+     await form.getByLabel("Title").fill(T);
+     await form.getByLabel("Body").fill(B);
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/u1-tests/letters/l4-merge-field-failure.spec.ts b/tests/letters/l4-merge-field-failure.spec.ts
+index 6c80d1a..51cbf2e 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/u1-tests/letters/l4-merge-field-failure.spec.ts
++++ b/tests/letters/l4-merge-field-failure.spec.ts
+@@ -8,7 +8,8 @@ test.describe("letters", () => {
+     const admin = await session.admin(crew.admin);
+     const portal = await session.portal(crew.pa);
+     const T = data.uid();
+-    const form = admin.getByRole("form", { name: "New letter" });
++    await admin.getByRole("button", { name: "New letter" }).click();
++    const form = admin.getByRole("dialog", { name: "New letter" }).getByRole("form", { name: "New letter" });
+     await expect(form).toBeVisible();
+     await form.getByLabel("Title").fill(T);
+     await form.getByLabel("Body").fill("Hello {{client.missing}}");
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/u1-tests/letters/l6-annual-report.spec.ts b/tests/letters/l6-annual-report.spec.ts
+index 89d1670..2355a8f 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/u1-tests/letters/l6-annual-report.spec.ts
++++ b/tests/letters/l6-annual-report.spec.ts
+@@ -12,7 +12,8 @@ test.describe("letters", () => {
+     const portal = await session.portal(crew.pa);
+     const T = data.uid();
+     const B = `Body for ${T}`;
+-    const form = admin.getByRole("form", { name: "New letter" });
++    await admin.getByRole("button", { name: "New letter" }).click();
++    const form = admin.getByRole("dialog", { name: "New letter" }).getByRole("form", { name: "New letter" });
+     await expect(form).toBeVisible();
+     await form.getByLabel("Type").selectOption({ label: "Annual report" });
+     await form.getByLabel("Title").fill(T);
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/u1-tests/settings/s2-letter-from-template.spec.ts b/tests/settings/s2-letter-from-template.spec.ts
+index a917a7f..91bb173 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/u1-tests/settings/s2-letter-from-template.spec.ts
++++ b/tests/settings/s2-letter-from-template.spec.ts
+@@ -11,7 +11,8 @@ test.describe("settings", () => {
+     await data.template({ name: N, body: B });
+     const page = await session.admin(crew.admin);
+     await page.reload();
+-    const form = page.getByRole("form", { name: "New letter" });
++    await page.getByRole("button", { name: "New letter" }).click();
++    const form = page.getByRole("dialog", { name: "New letter" }).getByRole("form", { name: "New letter" });
+     await expect(form).toBeVisible();
+     await expect(form.getByRole("option", { name: N })).toBeAttached({ timeout: 15_000 });
+     await form.getByLabel("Start from template").selectOption({ label: N });
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/u1-tests/settings/s4-signature.spec.ts b/tests/settings/s4-signature.spec.ts
+index ba2c0d8..130baf2 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/u1-tests/settings/s4-signature.spec.ts
++++ b/tests/settings/s4-signature.spec.ts
+@@ -19,7 +19,8 @@ test.describe("settings", () => {
+     const T = data.uid();
+     const B = `Body for ${T}`;
+     await editor.getByRole("link", { name: "Letters" }).click();
+-    const form = editor.getByRole("form", { name: "New letter" });
++    await editor.getByRole("button", { name: "New letter" }).click();
++    const form = editor.getByRole("dialog", { name: "New letter" }).getByRole("form", { name: "New letter" });
+     await expect(form).toBeVisible();
+     await form.getByLabel("Title").fill(T);
+     await form.getByLabel("Body").fill(B);

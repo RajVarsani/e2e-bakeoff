@@ -1,0 +1,104 @@
+{
+  "tool": "playwright",
+  "runId": "playwright-1209T151321-k1lc",
+  "mode": "ci",
+  "purpose": "ci",
+  "workers": 4,
+  "shards": 4,
+  "shardIndex": 3,
+  "group": null,
+  "noise": true,
+  "startedAt": 1796829201884,
+  "endedAt": 1796829210095,
+  "wallMs": 8211,
+  "criticalPathMs": 5494,
+  "tests": [
+    {
+      "id": "A5",
+      "start": 1796829203943,
+      "end": 1796829204783,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "auth",
+      "shard": 3,
+      "durationMs": 840
+    },
+    {
+      "id": "A3",
+      "start": 1796829204088,
+      "end": 1796829205685,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "auth",
+      "shard": 3,
+      "durationMs": 1597
+    },
+    {
+      "id": "A2",
+      "start": 1796829203931,
+      "end": 1796829205689,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "auth",
+      "shard": 3,
+      "durationMs": 1758
+    },
+    {
+      "id": "A4",
+      "start": 1796829203938,
+      "end": 1796829209432,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "group": "auth",
+      "shard": 3,
+      "durationMs": 5494
+    }
+  ],
+  "llm": {
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "usd": 0
+  },
+  "cleanup": {
+    "ranSafetyNet": false
+  },
+  "leftovers": {
+    "runId": "playwright-1209T151321-k1lc",
+    "tag": "e2e-playwright-1209t151321-k1lc",
+    "counts": {
+      "letters": 0,
+      "templates": 0,
+      "users": 0,
+      "crm_connections": 0,
+      "sessions": 0
+    },
+    "total": 0
+  },
+  "foreignMutations": {
+    "runId": "playwright-1209T151321-k1lc",
+    "count": 0,
+    "entries": [],
+    "otherRunTagged": {
+      "count": 0,
+      "entries": []
+    }
+  },
+  "exitCode": 0,
+  "ci": {
+    "runUrl": "https://github.com/RajVarsani/e2e-bakeoff/actions/runs/48332345844",
+    "jobMinutes": 1.33,
+    "attempt": 2,
+    "jobName": "shards 4 / 3",
+    "jobId": 148407479725,
+    "jobStartedAt": "2026-12-09T15:12:22Z",
+    "jobCompletedAt": "2026-12-09T15:13:42Z",
+    "ghRunId": 48332345844
+  }
+}

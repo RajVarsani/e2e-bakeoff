@@ -1,0 +1,137 @@
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/auth/a2-viewer-read-only.spec.ts b/tests/auth/a2-viewer-read-only.spec.ts
+index eb4a0eb..b144e6d 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/auth/a2-viewer-read-only.spec.ts
++++ b/tests/auth/a2-viewer-read-only.spec.ts
+@@ -25,8 +25,8 @@ test.describe("auth", () => {
+     // Sign-in keeps the /team URL, which a viewer cannot access; go to Letters.
+     await page.getByRole("link", { name: "Letters" }).click();
+     await expect(page.getByText("You have read-only access.")).toBeVisible({ timeout: 15_000 });
+-    await expect(page.getByRole("button", { name: "Create letter" })).toHaveCount(0);
+-    await expect(page.getByRole("button", { name: "Publish" })).toHaveCount(0);
++    await expect(page.getByRole("button", { name: "Save draft" })).toHaveCount(0);
++    await expect(page.getByRole("button", { name: "Send to client" })).toHaveCount(0);
+     await expect(page.getByRole("link", { name: "Team" })).toHaveCount(0);
+   });
+ });
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/letters/l1-create-draft.spec.ts b/tests/letters/l1-create-draft.spec.ts
+index 7b69e20..e8789ee 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/letters/l1-create-draft.spec.ts
++++ b/tests/letters/l1-create-draft.spec.ts
+@@ -12,7 +12,7 @@ test.describe("letters", () => {
+     await form.getByLabel("Title").fill(T);
+     await form.getByLabel("Body").fill(`Body for ${T}`);
+     await form.getByLabel("Recipient").selectOption({ label: `${crew.pa.name} (${crew.pa.email})` });
+-    await form.getByRole("button", { name: "Create letter" }).click();
++    await form.getByRole("button", { name: "Save draft" }).click();
+ 
+     // 2. Type T into Search letters.
+     await page.getByRole("searchbox", { name: "Search letters" }).fill(T);
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/letters/l2-publish-render-portal.spec.ts b/tests/letters/l2-publish-render-portal.spec.ts
+index dd63762..68515af 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/letters/l2-publish-render-portal.spec.ts
++++ b/tests/letters/l2-publish-render-portal.spec.ts
+@@ -14,12 +14,12 @@ test.describe("letters", () => {
+     await form.getByLabel("Title").fill(T);
+     await form.getByLabel("Body").fill(B);
+     await form.getByLabel("Recipient").selectOption({ label: `${crew.pa.name} (${crew.pa.email})` });
+-    await form.getByRole("button", { name: "Create letter" }).click();
++    await form.getByRole("button", { name: "Save draft" }).click();
+ 
+     await admin.getByRole("searchbox", { name: "Search letters" }).fill(T);
+     const row = admin.getByRole("row").filter({ hasText: T });
+     await expect(row).toHaveCount(1, { timeout: 15_000 });
+-    await row.getByRole("button", { name: "Publish" }).click();
++    await row.getByRole("button", { name: "Send to client" }).click();
+     await expect(row.getByRole("cell", { name: "rendering", exact: true })).toBeVisible({ timeout: 15_000 });
+     await expect(row.getByRole("cell", { name: "ready", exact: true })).toBeVisible({ timeout: 15_000 });
+ 
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/letters/l4-merge-field-failure.spec.ts b/tests/letters/l4-merge-field-failure.spec.ts
+index c6e73f8..6c80d1a 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/letters/l4-merge-field-failure.spec.ts
++++ b/tests/letters/l4-merge-field-failure.spec.ts
+@@ -13,12 +13,12 @@ test.describe("letters", () => {
+     await form.getByLabel("Title").fill(T);
+     await form.getByLabel("Body").fill("Hello {{client.missing}}");
+     await form.getByLabel("Recipient").selectOption({ label: `${crew.pa.name} (${crew.pa.email})` });
+-    await form.getByRole("button", { name: "Create letter" }).click();
++    await form.getByRole("button", { name: "Save draft" }).click();
+ 
+     await admin.getByRole("searchbox", { name: "Search letters" }).fill(T);
+     const row = admin.getByRole("row").filter({ hasText: T });
+     await expect(row).toHaveCount(1, { timeout: 15_000 });
+-    await row.getByRole("button", { name: "Publish" }).click();
++    await row.getByRole("button", { name: "Send to client" }).click();
+     // expect: Row ends failed, shows the error and a Retry button
+     await expect(row.getByRole("cell", { name: /^failed/ })).toBeVisible({ timeout: 15_000 });
+     await expect(row).toContainText("Unknown merge field: {{client.missing}}");
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/letters/l6-annual-report.spec.ts b/tests/letters/l6-annual-report.spec.ts
+index b6eec25..89d1670 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/letters/l6-annual-report.spec.ts
++++ b/tests/letters/l6-annual-report.spec.ts
+@@ -18,7 +18,7 @@ test.describe("letters", () => {
+     await form.getByLabel("Title").fill(T);
+     await form.getByLabel("Body").fill(B);
+     await form.getByLabel("Recipient").selectOption({ label: `${crew.pa.name} (${crew.pa.email})` });
+-    await form.getByRole("button", { name: "Create letter" }).click();
++    await form.getByRole("button", { name: "Save draft" }).click();
+ 
+     await admin.getByRole("searchbox", { name: "Search letters" }).fill(T);
+     const row = admin.getByRole("row").filter({ hasText: T });
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/settings/s1-create-template.spec.ts b/tests/settings/s1-create-template.spec.ts
+index 80c1084..39cddc3 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/settings/s1-create-template.spec.ts
++++ b/tests/settings/s1-create-template.spec.ts
+@@ -10,7 +10,7 @@ test.describe("settings", () => {
+     const firstLine = `Dear client, ${N}`;
+     const B = `${firstLine}\nSecond line of the template`;
+ 
+-    await page.getByRole("link", { name: "Templates" }).click();
++    await page.getByRole("link", { name: "Snippets" }).click();
+     const form = page.getByRole("form", { name: "New template" });
+     await form.getByLabel("Name").fill(N);
+     await form.getByLabel("Body").fill(B);
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/settings/s2-letter-from-template.spec.ts b/tests/settings/s2-letter-from-template.spec.ts
+index e997a87..a917a7f 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/settings/s2-letter-from-template.spec.ts
++++ b/tests/settings/s2-letter-from-template.spec.ts
+@@ -21,7 +21,7 @@ test.describe("settings", () => {
+     await form.getByLabel("Recipient").selectOption({ label: `${crew.pa.name} (${crew.pa.email})` });
+ 
+     // 2. Click Create letter, search T, Edit T.
+-    await form.getByRole("button", { name: "Create letter" }).click();
++    await form.getByRole("button", { name: "Save draft" }).click();
+     await page.getByRole("searchbox", { name: "Search letters" }).fill(T);
+     const row = page.getByRole("row").filter({ hasText: T });
+     await expect(row).toHaveCount(1, { timeout: 15_000 });
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/settings/s3-edit-delete-template.spec.ts b/tests/settings/s3-edit-delete-template.spec.ts
+index 3f4c988..4d0f6f7 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/settings/s3-edit-delete-template.spec.ts
++++ b/tests/settings/s3-edit-delete-template.spec.ts
+@@ -9,7 +9,7 @@ test.describe("settings", () => {
+     const N2 = data.uid();
+     await data.template({ name: N, body: `Body for ${N}` });
+     const page = await session.admin(crew.admin);
+-    await page.getByRole("link", { name: "Templates" }).click();
++    await page.getByRole("link", { name: "Snippets" }).click();
+ 
+     const rowN = page.getByRole("row").filter({ hasText: N });
+     await expect(rowN).toBeVisible({ timeout: 15_000 });
+diff --git a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/settings/s4-signature.spec.ts b/tests/settings/s4-signature.spec.ts
+index 72554f8..ba2c0d8 100644
+--- a/Users/raj/fafo/e2e-bakeoff-wt/pl-playwright/data/prodlike/playwright/upkeep/baseline-tests/settings/s4-signature.spec.ts
++++ b/tests/settings/s4-signature.spec.ts
+@@ -24,12 +24,12 @@ test.describe("settings", () => {
+     await form.getByLabel("Title").fill(T);
+     await form.getByLabel("Body").fill(B);
+     await form.getByLabel("Recipient").selectOption({ label: `${crew.pa.name} (${crew.pa.email})` });
+-    await form.getByRole("button", { name: "Create letter" }).click();
++    await form.getByRole("button", { name: "Save draft" }).click();
+ 
+     await editor.getByRole("searchbox", { name: "Search letters" }).fill(T);
+     const row = editor.getByRole("row").filter({ hasText: T });
+     await expect(row).toHaveCount(1, { timeout: 15_000 });
+-    await row.getByRole("button", { name: "Publish" }).click();
++    await row.getByRole("button", { name: "Send to client" }).click();
+     await expect(row.getByRole("cell", { name: "ready", exact: true })).toBeVisible({ timeout: 15_000 });
+ 
+     await portal.goto(portal.url());

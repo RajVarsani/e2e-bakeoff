@@ -1,0 +1,254 @@
+{
+  "tool": "playwright",
+  "runId": "playwright-1209T153455-07cq",
+  "mode": "local",
+  "purpose": "upkeep",
+  "workers": 4,
+  "shards": 1,
+  "shardIndex": null,
+  "group": null,
+  "noise": true,
+  "startedAt": 1796830571691,
+  "endedAt": 1796830598255,
+  "wallMs": 26564,
+  "criticalPathMs": 11474,
+  "tests": [
+    {
+      "id": "L1",
+      "start": 1796830573266,
+      "end": 1796830583494,
+      "status": "failed",
+      "worker": 0,
+      "attempts": 1,
+      "error": "Error: expect(locator).toBeVisible() failed  Locator: getByRole('form', { name: 'New letter' })",
+      "group": "letters",
+      "shard": null,
+      "durationMs": 10228
+    },
+    {
+      "id": "L2",
+      "start": 1796830573263,
+      "end": 1796830583621,
+      "status": "failed",
+      "worker": 1,
+      "attempts": 1,
+      "error": "Error: expect(locator).toBeVisible() failed  Locator: getByRole('form', { name: 'New letter' })",
+      "group": "letters",
+      "shard": null,
+      "durationMs": 10358
+    },
+    {
+      "id": "L4",
+      "start": 1796830573266,
+      "end": 1796830583628,
+      "status": "failed",
+      "worker": 3,
+      "attempts": 1,
+      "error": "Error: expect(locator).toBeVisible() failed  Locator: getByRole('form', { name: 'New letter' })",
+      "group": "letters",
+      "shard": null,
+      "durationMs": 10362
+    },
+    {
+      "id": "C1",
+      "start": 1796830584057,
+      "end": 1796830584493,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 436
+    },
+    {
+      "id": "L3",
+      "start": 1796830573264,
+      "end": 1796830584738,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 11474
+    },
+    {
+      "id": "C2",
+      "start": 1796830584656,
+      "end": 1796830585061,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 405
+    },
+    {
+      "id": "L5",
+      "start": 1796830583928,
+      "end": 1796830584995,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 1067
+    },
+    {
+      "id": "C3",
+      "start": 1796830585196,
+      "end": 1796830585458,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 262
+    },
+    {
+      "id": "A1",
+      "start": 1796830585291,
+      "end": 1796830585606,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 315
+    },
+    {
+      "id": "A2",
+      "start": 1796830585357,
+      "end": 1796830585863,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 506
+    },
+    {
+      "id": "A5",
+      "start": 1796830586020,
+      "end": 1796830586229,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 209
+    },
+    {
+      "id": "A3",
+      "start": 1796830585855,
+      "end": 1796830586338,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 483
+    },
+    {
+      "id": "S1",
+      "start": 1796830586493,
+      "end": 1796830586784,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 291
+    },
+    {
+      "id": "S3",
+      "start": 1796830586912,
+      "end": 1796830587397,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "settings",
+      "shard": null,
+      "durationMs": 485
+    },
+    {
+      "id": "A4",
+      "start": 1796830585785,
+      "end": 1796830590470,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 4685
+    },
+    {
+      "id": "L6",
+      "start": 1796830584056,
+      "end": 1796830594385,
+      "status": "failed",
+      "worker": 1,
+      "attempts": 1,
+      "error": "Error: expect(locator).toBeVisible() failed  Locator: getByRole('form', { name: 'New letter' })",
+      "group": "letters",
+      "shard": null,
+      "durationMs": 10329
+    },
+    {
+      "id": "S2",
+      "start": 1796830586696,
+      "end": 1796830596897,
+      "status": "failed",
+      "worker": 2,
+      "attempts": 1,
+      "error": "Error: expect(locator).toBeVisible() failed  Locator: getByRole('form', { name: 'New letter' })",
+      "group": "settings",
+      "shard": null,
+      "durationMs": 10201
+    },
+    {
+      "id": "S4",
+      "start": 1796830587406,
+      "end": 1796830597859,
+      "status": "failed",
+      "worker": 0,
+      "attempts": 1,
+      "error": "Error: expect(locator).toBeVisible() failed  Locator: getByRole('form', { name: 'New letter' })",
+      "group": "settings",
+      "shard": null,
+      "durationMs": 10453
+    }
+  ],
+  "llm": {
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "usd": 0
+  },
+  "cleanup": {
+    "ranSafetyNet": false
+  },
+  "leftovers": {
+    "runId": "playwright-1209T153455-07cq",
+    "tag": "e2e-playwright-1209t153455-07cq",
+    "counts": {
+      "letters": 0,
+      "templates": 0,
+      "users": 0,
+      "crm_connections": 0,
+      "sessions": 0
+    },
+    "total": 0
+  },
+  "foreignMutations": {
+    "runId": "playwright-1209T153455-07cq",
+    "count": 0,
+    "entries": [],
+    "otherRunTagged": {
+      "count": 0,
+      "entries": []
+    }
+  },
+  "exitCode": 1
+}

@@ -1,0 +1,256 @@
+{
+  "tool": "playwright",
+  "runId": "playwright-1209T150826-y4i0",
+  "mode": "local",
+  "purpose": "upkeep",
+  "workers": 4,
+  "shards": 1,
+  "shardIndex": null,
+  "group": null,
+  "noise": true,
+  "startedAt": 1796829297179,
+  "endedAt": 1796829344969,
+  "wallMs": 47790,
+  "criticalPathMs": 17088,
+  "tests": [
+    {
+      "id": "L3",
+      "start": 1796829298317,
+      "end": 1796829311274,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 12957
+    },
+    {
+      "id": "L5",
+      "start": 1796829311975,
+      "end": 1796829313482,
+      "status": "passed",
+      "worker": 2,
+      "attempts": 1,
+      "group": "letters",
+      "shard": null,
+      "durationMs": 1507
+    },
+    {
+      "id": "L1",
+      "start": 1796829298314,
+      "end": 1796829314751,
+      "status": "failed",
+      "worker": 0,
+      "attempts": 1,
+      "error": "TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('form', { name: 'New letter' }).getByRole('button', { name: 'Create letter' })",
+      "group": "letters",
+      "shard": null,
+      "durationMs": 16437
+    },
+    {
+      "id": "L4",
+      "start": 1796829298315,
+      "end": 1796829315403,
+      "status": "failed",
+      "worker": 3,
+      "attempts": 1,
+      "error": "TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('form', { name: 'New letter' }).getByRole('button', { name: 'Create letter' })",
+      "group": "letters",
+      "shard": null,
+      "durationMs": 17088
+    },
+    {
+      "id": "L2",
+      "start": 1796829298318,
+      "end": 1796829314711,
+      "status": "failed",
+      "worker": 1,
+      "attempts": 1,
+      "error": "TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('form', { name: 'New letter' }).getByRole('button', { name: 'Create letter' })",
+      "group": "letters",
+      "shard": null,
+      "durationMs": 16393
+    },
+    {
+      "id": "C3",
+      "start": 1796829316763,
+      "end": 1796829317905,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 1142
+    },
+    {
+      "id": "C1",
+      "start": 1796829316227,
+      "end": 1796829318044,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 1817
+    },
+    {
+      "id": "C2",
+      "start": 1796829316512,
+      "end": 1796829318097,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "crm",
+      "shard": null,
+      "durationMs": 1585
+    },
+    {
+      "id": "A1",
+      "start": 1796829318724,
+      "end": 1796829319702,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 978
+    },
+    {
+      "id": "A2",
+      "start": 1796829318992,
+      "end": 1796829320633,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 1641
+    },
+    {
+      "id": "A3",
+      "start": 1796829319242,
+      "end": 1796829320647,
+      "status": "passed",
+      "worker": 3,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 1405
+    },
+    {
+      "id": "A5",
+      "start": 1796829321004,
+      "end": 1796829321198,
+      "status": "passed",
+      "worker": 0,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 194
+    },
+    {
+      "id": "A4",
+      "start": 1796829320071,
+      "end": 1796829326753,
+      "status": "passed",
+      "worker": 1,
+      "attempts": 1,
+      "group": "auth",
+      "shard": null,
+      "durationMs": 6682
+    },
+    {
+      "id": "L6",
+      "start": 1796829313488,
+      "end": 1796829329019,
+      "status": "failed",
+      "worker": 2,
+      "attempts": 1,
+      "error": "TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('form', { name: 'New letter' }).getByRole('button', { name: 'Create letter' })",
+      "group": "letters",
+      "shard": null,
+      "durationMs": 15531
+    },
+    {
+      "id": "S1",
+      "start": 1796829321482,
+      "end": 1796829338124,
+      "status": "failed",
+      "worker": 3,
+      "attempts": 1,
+      "error": "TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('link', { name: 'Templates' })",
+      "group": "settings",
+      "shard": null,
+      "durationMs": 16642
+    },
+    {
+      "id": "S2",
+      "start": 1796829321728,
+      "end": 1796829338172,
+      "status": "failed",
+      "worker": 0,
+      "attempts": 1,
+      "error": "TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('form', { name: 'New letter' }).getByRole('button', { name: 'Create letter' })",
+      "group": "settings",
+      "shard": null,
+      "durationMs": 16444
+    },
+    {
+      "id": "S3",
+      "start": 1796829327208,
+      "end": 1796829342693,
+      "status": "failed",
+      "worker": 1,
+      "attempts": 1,
+      "error": "TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('link', { name: 'Templates' })",
+      "group": "settings",
+      "shard": null,
+      "durationMs": 15485
+    },
+    {
+      "id": "S4",
+      "start": 1796829329235,
+      "end": 1796829344717,
+      "status": "failed",
+      "worker": 2,
+      "attempts": 1,
+      "error": "TimeoutError: locator.click: Timeout 15000ms exceeded. Call log:   - waiting for getByRole('form', { name: 'New letter' }).getByRole('button', { name: 'Create letter' })",
+      "group": "settings",
+      "shard": null,
+      "durationMs": 15482
+    }
+  ],
+  "llm": {
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "usd": 0
+  },
+  "cleanup": {
+    "ranSafetyNet": false
+  },
+  "leftovers": {
+    "runId": "playwright-1209T150826-y4i0",
+    "tag": "e2e-playwright-1209t150826-y4i0",
+    "counts": {
+      "letters": 0,
+      "templates": 0,
+      "users": 0,
+      "crm_connections": 0,
+      "sessions": 0
+    },
+    "total": 0
+  },
+  "foreignMutations": {
+    "runId": "playwright-1209T150826-y4i0",
+    "count": 0,
+    "entries": [],
+    "otherRunTagged": {
+      "count": 0,
+      "entries": []
+    }
+  },
+  "exitCode": 1
+}

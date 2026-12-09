@@ -1,0 +1,411 @@
+{
+  "tool": "playwright",
+  "runner": "ubuntu-latest",
+  "workflowRun": "https://github.com/RajVarsani/e2e-bakeoff/actions/runs/48332345844",
+  "workflowCommit": "fcd4f1a",
+  "workersPerJob": 4,
+  "notes": [
+    "Attempts 1-3 are reruns of one run id (same commit). Each job boots its own stack+populate+noise, so job minutes include boot, npm ci, chromium install.",
+    "jobMinutes = job completed_at - started_at (raw). Billing: GitHub rounds each job up to whole minutes; sumJobMinutesBilledRoundedUp applies that per job.",
+    "End-to-end wall = first job start to last job end within a config (parallel jobs).",
+    "Original push 35eabbe failed at workflow validation (runner context not allowed in job env); fixed in fcd4f1a, workflow-only.",
+    "Outlier jobs: attempt 2 shards-4/1 (3.15 min) and attempt 3 shards-2/2 (3.18 min) have suite wall similar to peers (10.9 s, 12.4 s), so the extra ~2 min is outside the suite (runner start or boot/install), not test time."
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "configs": {
+        "1": {
+          "jobs": 1,
+          "shardJobMinutes": [
+            1.25
+          ],
+          "shardSuiteWallMs": [
+            39540
+          ],
+          "sumJobMinutesRaw": 1.25,
+          "sumJobMinutesBilledRoundedUp": 2,
+          "endToEndWallMinutes": 1.25,
+          "maxSuiteWallMs": 39540,
+          "tests": 18,
+          "passed": 18,
+          "flaky": 0,
+          "failed": 0,
+          "skipped": 0,
+          "exitCodes": [
+            0
+          ],
+          "noise": [
+            true
+          ],
+          "foreignMutations": [
+            0
+          ],
+          "runIds": [
+            "playwright-1209T150812-rxsu"
+          ]
+        },
+        "2": {
+          "jobs": 2,
+          "shardJobMinutes": [
+            1.38,
+            0.97
+          ],
+          "shardSuiteWallMs": [
+            34854,
+            10204
+          ],
+          "sumJobMinutesRaw": 2.35,
+          "sumJobMinutesBilledRoundedUp": 3,
+          "endToEndWallMinutes": 1.4,
+          "maxSuiteWallMs": 34854,
+          "tests": 18,
+          "passed": 18,
+          "flaky": 0,
+          "failed": 0,
+          "skipped": 0,
+          "exitCodes": [
+            0,
+            0
+          ],
+          "noise": [
+            true,
+            true
+          ],
+          "foreignMutations": [
+            0,
+            0
+          ],
+          "runIds": [
+            "playwright-1209T150825-1lj0",
+            "playwright-1209T150823-osbu"
+          ]
+        },
+        "4": {
+          "jobs": 4,
+          "shardJobMinutes": [
+            1.05,
+            1.18,
+            0.9,
+            0.83
+          ],
+          "shardSuiteWallMs": [
+            15222,
+            33714,
+            5644,
+            8982
+          ],
+          "sumJobMinutesRaw": 3.96,
+          "sumJobMinutesBilledRoundedUp": 6,
+          "endToEndWallMinutes": 1.18,
+          "maxSuiteWallMs": 33714,
+          "tests": 18,
+          "passed": 18,
+          "flaky": 0,
+          "failed": 0,
+          "skipped": 0,
+          "exitCodes": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "noise": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "foreignMutations": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "runIds": [
+            "playwright-1209T150824-7s0h",
+            "playwright-1209T150813-8772",
+            "playwright-1209T150824-xa0v",
+            "playwright-1209T150818-uk5o"
+          ]
+        }
+      }
+    },
+    {
+      "attempt": 2,
+      "configs": {
+        "1": {
+          "jobs": 1,
+          "shardJobMinutes": [
+            1.57
+          ],
+          "shardSuiteWallMs": [
+            35312
+          ],
+          "sumJobMinutesRaw": 1.57,
+          "sumJobMinutesBilledRoundedUp": 2,
+          "endToEndWallMinutes": 1.57,
+          "maxSuiteWallMs": 35312,
+          "tests": 18,
+          "passed": 18,
+          "flaky": 0,
+          "failed": 0,
+          "skipped": 0,
+          "exitCodes": [
+            0
+          ],
+          "noise": [
+            true
+          ],
+          "foreignMutations": [
+            0
+          ],
+          "runIds": [
+            "playwright-1209T151317-c7xl"
+          ]
+        },
+        "2": {
+          "jobs": 2,
+          "shardJobMinutes": [
+            1.7,
+            0.78
+          ],
+          "shardSuiteWallMs": [
+            34875,
+            10503
+          ],
+          "sumJobMinutesRaw": 2.48,
+          "sumJobMinutesBilledRoundedUp": 3,
+          "endToEndWallMinutes": 1.7,
+          "maxSuiteWallMs": 34875,
+          "tests": 18,
+          "passed": 18,
+          "flaky": 0,
+          "failed": 0,
+          "skipped": 0,
+          "exitCodes": [
+            0,
+            0
+          ],
+          "noise": [
+            true,
+            true
+          ],
+          "foreignMutations": [
+            0,
+            0
+          ],
+          "runIds": [
+            "playwright-1209T151323-d8we",
+            "playwright-1209T151255-dtfk"
+          ]
+        },
+        "4": {
+          "jobs": 4,
+          "shardJobMinutes": [
+            3.15,
+            1.33,
+            1.33,
+            1.35
+          ],
+          "shardSuiteWallMs": [
+            10939,
+            35653,
+            8211,
+            10844
+          ],
+          "sumJobMinutesRaw": 7.16,
+          "sumJobMinutesBilledRoundedUp": 10,
+          "endToEndWallMinutes": 3.17,
+          "maxSuiteWallMs": 35653,
+          "tests": 18,
+          "passed": 18,
+          "flaky": 0,
+          "failed": 0,
+          "skipped": 0,
+          "exitCodes": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "noise": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "foreignMutations": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "runIds": [
+            "playwright-1209T151516-ymjy",
+            "playwright-1209T151302-29nv",
+            "playwright-1209T151321-k1lc",
+            "playwright-1209T151322-n0y2"
+          ]
+        }
+      }
+    },
+    {
+      "attempt": 3,
+      "configs": {
+        "1": {
+          "jobs": 1,
+          "shardJobMinutes": [
+            1.53
+          ],
+          "shardSuiteWallMs": [
+            36981
+          ],
+          "sumJobMinutesRaw": 1.53,
+          "sumJobMinutesBilledRoundedUp": 2,
+          "endToEndWallMinutes": 1.53,
+          "maxSuiteWallMs": 36981,
+          "tests": 18,
+          "passed": 18,
+          "flaky": 0,
+          "failed": 0,
+          "skipped": 0,
+          "exitCodes": [
+            0
+          ],
+          "noise": [
+            true
+          ],
+          "foreignMutations": [
+            0
+          ],
+          "runIds": [
+            "playwright-1209T151644-zjfx"
+          ]
+        },
+        "2": {
+          "jobs": 2,
+          "shardJobMinutes": [
+            1.42,
+            3.18
+          ],
+          "shardSuiteWallMs": [
+            39838,
+            12419
+          ],
+          "sumJobMinutesRaw": 4.6,
+          "sumJobMinutesBilledRoundedUp": 6,
+          "endToEndWallMinutes": 3.18,
+          "maxSuiteWallMs": 39838,
+          "tests": 18,
+          "passed": 18,
+          "flaky": 0,
+          "failed": 0,
+          "skipped": 0,
+          "exitCodes": [
+            0,
+            0
+          ],
+          "noise": [
+            true,
+            true
+          ],
+          "foreignMutations": [
+            0,
+            0
+          ],
+          "runIds": [
+            "playwright-1209T151632-478y",
+            "playwright-1209T151848-7y7y"
+          ]
+        },
+        "4": {
+          "jobs": 4,
+          "shardJobMinutes": [
+            0.97,
+            1.65,
+            0.65,
+            0.93
+          ],
+          "shardSuiteWallMs": [
+            11853,
+            32281,
+            5482,
+            9922
+          ],
+          "sumJobMinutesRaw": 4.2,
+          "sumJobMinutesBilledRoundedUp": 5,
+          "endToEndWallMinutes": 1.65,
+          "maxSuiteWallMs": 32281,
+          "tests": 18,
+          "passed": 18,
+          "flaky": 0,
+          "failed": 0,
+          "skipped": 0,
+          "exitCodes": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "noise": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "foreignMutations": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "runIds": [
+            "playwright-1209T151635-4e3x",
+            "playwright-1209T151654-qvep",
+            "playwright-1209T151623-dcsv",
+            "playwright-1209T151634-esjq"
+          ]
+        }
+      }
+    }
+  ],
+  "means": {
+    "1": {
+      "sumJobMinutesRaw": 1.45,
+      "sumJobMinutesBilledRoundedUp": 2,
+      "endToEndWallMinutes": 1.45,
+      "maxSuiteWallMs": 37278,
+      "meanShardJobMinutes": 1.45,
+      "passedPerAttempt": [
+        "18/18",
+        "18/18",
+        "18/18"
+      ]
+    },
+    "2": {
+      "sumJobMinutesRaw": 3.14,
+      "sumJobMinutesBilledRoundedUp": 4,
+      "endToEndWallMinutes": 2.09,
+      "maxSuiteWallMs": 36522,
+      "meanShardJobMinutes": 1.57,
+      "passedPerAttempt": [
+        "18/18",
+        "18/18",
+        "18/18"
+      ]
+    },
+    "4": {
+      "sumJobMinutesRaw": 5.11,
+      "sumJobMinutesBilledRoundedUp": 7,
+      "endToEndWallMinutes": 2,
+      "maxSuiteWallMs": 33883,
+      "meanShardJobMinutes": 1.28,
+      "passedPerAttempt": [
+        "18/18",
+        "18/18",
+        "18/18"
+      ]
+    }
+  }
+}
