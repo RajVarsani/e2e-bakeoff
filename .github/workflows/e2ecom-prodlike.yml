@@ -1,0 +1,108 @@
+name: e2ecom-prodlike
+
+on:
+  push:
+    branches: [prodlike-e2ecom, prodlike-e2ecom-ci]
+    paths:
+      - '.github/workflows/e2ecom-prodlike.yml'
+      - 'lanes/e2ecom-prodlike/**'
+      - 'prodlike/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PRODLIKE_LOCK: /tmp/prodlike-bench.lock
+  AI_SDK_LOG_WARNINGS: "false"
+
+jobs:
+  single:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+      - name: Boot prod-like stack and noise
+        run: bash prodlike/ci-boot.sh
+      - name: Install e2e lane
+        working-directory: lanes/e2ecom-prodlike
+        run: npm ci
+      - name: Cache chromium
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('lanes/e2ecom-prodlike/package-lock.json') }}
+      - name: Install chromium
+        working-directory: lanes/e2ecom-prodlike
+        run: npx e2e-web install chromium --with-deps
+      - name: Run suite through harness
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NOISE: "1"
+        run: bun prodlike/harness/run.ts --tool e2ecom --workers 4 --mode ci --purpose ci -- bash lanes/e2ecom-prodlike/run.sh
+      - name: Upload artifacts
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2ecom-single
+          path: |
+            data/prodlike/runs/e2ecom/*.json
+            data/prodlike/runs/e2ecom/*.svg
+            lanes/e2ecom-prodlike/.e2e/report.json
+            lanes/e2ecom-prodlike/.e2e/junit.xml
+            lanes/e2ecom-prodlike/.e2e/results
+            prodlike-stack.log
+            prodlike-noise.log
+          if-no-files-found: warn
+          retention-days: 14
+
+  sharded:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+      - name: Boot prod-like stack and noise
+        run: bash prodlike/ci-boot.sh
+      - name: Install e2e lane
+        working-directory: lanes/e2ecom-prodlike
+        run: npm ci
+      - name: Cache chromium
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('lanes/e2ecom-prodlike/package-lock.json') }}
+      - name: Install chromium
+        working-directory: lanes/e2ecom-prodlike
+        run: npx e2e-web install chromium --with-deps
+      - name: Run shard through harness
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NOISE: "1"
+        run: bun prodlike/harness/run.ts --tool e2ecom --workers 4 --mode ci --purpose ci --shards 3 --shard-index ${{ matrix.shard }} -- bash lanes/e2ecom-prodlike/run.sh --shard ${{ matrix.shard }}/3 --pass-with-no-tests
+      - name: Upload artifacts
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2ecom-shard-${{ matrix.shard }}
+          path: |
+            data/prodlike/runs/e2ecom/*.json
+            data/prodlike/runs/e2ecom/*.svg
+            lanes/e2ecom-prodlike/.e2e/report.json
+            lanes/e2ecom-prodlike/.e2e/junit.xml
+            lanes/e2ecom-prodlike/.e2e/results
+            prodlike-stack.log
+            prodlike-noise.log
+          if-no-files-found: warn
+          retention-days: 14
