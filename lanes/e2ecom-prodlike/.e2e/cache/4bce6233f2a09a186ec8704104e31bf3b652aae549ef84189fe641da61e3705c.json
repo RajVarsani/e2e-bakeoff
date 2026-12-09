@@ -1,11 +1,11 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:12:12.254Z",
+  "createdAt": "2026-12-09T15:26:42.620Z",
   "payload": {
     "actions": [
       {
         "name": "tap",
-        "summary": "tap button \"Edit\" in \"e2e-e2ecom-1209t151151-xqnu-s3-before-0…\"",
+        "summary": "tap button \"Edit\" in \"e2e-e2ecom-1209t151600-jjkk-s3-before-3…\"",
         "target": {
           "role": "button",
           "name": "Edit",
@@ -14,7 +14,7 @@
       },
       {
         "name": "type",
-        "summary": "type \"e2e-e2ecom-1209t151151-xqnu-s3-after-0c…\" into textbox \"Name\"",
+        "summary": "type \"e2e-e2ecom-1209t151600-jjkk-s3-after-34…\" into textbox \"Name\"",
         "target": {
           "role": "textbox",
           "name": "Name"
@@ -46,25 +46,13 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "The templates table now lists e2e-e2ecom-1209t151151-xqnu-s3-after-0cso (body \"e2ecom S3 template body\"). No \"s3-before\" row remains, so the rename was saved.",
+    "summary": "The Templates table now shows the row \"e2e-e2ecom-1209t151600-jjkk-s3-after-34zk\" with body \"e2ecom S3 template body\". No \"s3-before-34zk\" row remains, so the rename was saved.",
     "startPath": "/templates",
     "endPath": "/templates",
     "endAnchors": [
       {
         "role": "cell",
-        "name": "e2e-e2ecom-1209t151151-xqnu-s1-tpl-bi2u"
-      },
-      {
-        "role": "cell",
-        "name": "Dear client e2e-e2ecom-1209t151151-xqnu-s1-l1-bi2u"
-      },
-      {
-        "role": "cell",
         "name": "{{param:/to}}"
-      },
-      {
-        "role": "row",
-        "name": "e2e-e2ecom-1209t151151-xqnu-s1-tpl-bi2u Dear client e2e-e2ecom-1209t151151-xqnu-s1-l1-bi2u Edit Delete"
       },
       {
         "role": "row",
@@ -81,7 +69,7 @@
         "name": "{{param:/from}} e2ecom S3 template body Edit Delete"
       }
     ],
-    "endWaitMs": 10095,
+    "endWaitMs": 10099,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

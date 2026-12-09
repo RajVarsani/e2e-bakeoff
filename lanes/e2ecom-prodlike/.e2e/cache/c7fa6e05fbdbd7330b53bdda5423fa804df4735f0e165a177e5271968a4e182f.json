@@ -1,6 +1,6 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:06:41.774Z",
+  "createdAt": "2026-12-09T15:25:21.411Z",
   "payload": {
     "actions": [
       {
@@ -64,9 +64,9 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Signed in to the CRM and tapped Deny. The app redirected to /crm/callback with error=access_denied and shows the status \"CRM connection failed\".",
-    "startPath": "http://portal.localhost:5802/",
-    "endPath": "http://portal.localhost:5802/crm/callback?state=7b379155-0d7c-4454-a740-c1526a1624a4&error=access_denied",
+    "summary": "Signed in to the CRM and tapped Deny. The app redirected to /crm/callback?error=access_denied and shows the status \"CRM connection failed\".",
+    "startPath": "http://portal.localhost:5832/",
+    "endPath": "http://portal.localhost:5832/crm/callback?state=131040e6-6771-4784-8b81-9952ee0be6de&error=access_denied",
     "endAnchors": [
       {
         "role": "status",
@@ -107,7 +107,7 @@
         "name": "No letters yet."
       }
     ],
-    "endWaitMs": 11210,
+    "endWaitMs": 11275,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

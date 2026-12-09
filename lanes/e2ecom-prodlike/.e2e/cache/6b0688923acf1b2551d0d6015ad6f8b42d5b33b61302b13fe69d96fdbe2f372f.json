@@ -1,6 +1,6 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:07:06.950Z",
+  "createdAt": "2026-12-09T15:25:17.685Z",
   "payload": {
     "actions": [
       {
@@ -28,9 +28,9 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Clicked \"Disconnect CRM\". The \"CRM connected\" status and the clients list are gone, and a \"Connect CRM\" button is now shown.",
-    "startPath": "http://portal.localhost:5802/",
-    "endPath": "http://portal.localhost:5802/",
+    "summary": "Tapped \"Disconnect CRM\". The \"CRM connected\" status and the clients list are gone, and a \"Connect CRM\" button now shows.",
+    "startPath": "http://portal.localhost:5832/",
+    "endPath": "http://portal.localhost:5832/",
     "endAnchors": [
       {
         "role": "button",
@@ -67,7 +67,7 @@
         "name": "CRM clients"
       }
     ],
-    "endWaitMs": 11391,
+    "endWaitMs": 11287,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:10:14.703Z",
+  "createdAt": "2026-12-09T15:26:27.963Z",
   "payload": {
     "actions": [
       {
@@ -14,7 +14,7 @@
       },
       {
         "name": "type",
-        "summary": "type \"e2e-e2ecom-1209t150919-s6f4-l6-report-t…\" into textbox \"Title\"",
+        "summary": "type \"e2e-e2ecom-1209t151600-jjkk-l6-report-c…\" into textbox \"Title\"",
         "target": {
           "role": "textbox",
           "name": "Title"
@@ -23,7 +23,7 @@
       },
       {
         "name": "type",
-        "summary": "type \"Report body e2e-e2ecom-1209t150919-s6f4…\" into textbox \"Body\"",
+        "summary": "type \"Report body e2e-e2ecom-1209t151600-jjkk…\" into textbox \"Body\"",
         "target": {
           "role": "textbox",
           "name": "Body"
@@ -32,7 +32,7 @@
       },
       {
         "name": "select",
-        "summary": "select \"W3 Portal A e2ecom-1209T150919-s6f4 (e2…\" in combobox \"Recipient\"",
+        "summary": "select \"W1 Portal A e2ecom-1209T151600-jjkk (e2…\" in combobox \"Recipient\"",
         "target": {
           "role": "combobox",
           "name": "Recipient"
@@ -41,10 +41,10 @@
       },
       {
         "name": "tap",
-        "summary": "tap button \"Create letter\"",
+        "summary": "tap button \"Save draft\"",
         "target": {
           "role": "button",
-          "name": "Create letter"
+          "name": "Save draft"
         }
       }
     ],
@@ -64,7 +64,7 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "The letter was created. The list, filtered by the title, shows one row: \"e2e-e2ecom-1209t150919-s6f4-l6-report-tw38\", type Annual report, recipient W3 Portal A e2ecom-1209T150919-s6f4, status draft. The form has reset to empty.",
+    "summary": "Pressed Save draft with the form already filled (Annual report, title, body, W1 Portal A). The letters table now shows a draft row \"e2e-e2ecom-1209t151600-jjkk-l6-report-ci4u\", type Annual report, for W1 Portal A.",
     "startPath": "/",
     "endPath": "/",
     "endAnchors": [
@@ -106,7 +106,7 @@
         "name": "No letters match."
       }
     ],
-    "endWaitMs": 10094,
+    "endWaitMs": 12302,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

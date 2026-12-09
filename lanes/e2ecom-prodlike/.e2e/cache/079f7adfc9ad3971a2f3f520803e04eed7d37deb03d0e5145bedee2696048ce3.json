@@ -1,14 +1,14 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:07:01.030Z",
+  "createdAt": "2026-12-09T15:26:42.619Z",
   "payload": {
     "actions": [
       {
         "name": "tap",
-        "summary": "tap link \"Templates\"",
+        "summary": "tap link \"Snippets\"",
         "target": {
           "role": "link",
-          "name": "Templates"
+          "name": "Snippets"
         }
       }
     ],
@@ -28,13 +28,13 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Tapped the Templates link. The /templates page opened with the \"Templates\" heading, the New template form, and a table of templates including e2e-...-s3-before-zgo6, each with Edit and Delete buttons.",
+    "summary": "Opened the Templates page by tapping the \"Snippets\" nav link. It loaded at /templates with a \"Snippets\" heading, a New template form and a table of templates, including e2e-...-s3-before-34zk.",
     "startPath": "/",
     "endPath": "/templates",
     "endAnchors": [
       {
         "role": "heading",
-        "name": "Templates"
+        "name": "Snippets"
       },
       {
         "role": "heading",
@@ -57,12 +57,12 @@
         "name": "Body"
       },
       {
-        "role": "button",
-        "name": "Edit"
+        "role": "cell",
+        "name": "e2ecom S3 template body"
       },
       {
         "role": "button",
-        "name": "Delete"
+        "name": "Edit"
       }
     ],
     "goneAnchors": [
@@ -90,22 +90,22 @@
       },
       {
         "role": "option",
-        "name": "Quarterly performance summary"
+        "name": "Noise ISA allowance template f6a4c8"
       },
       {
         "role": "option",
-        "name": "Market volatility update"
+        "name": "Noise Risk profile template 9868e7"
       },
       {
         "role": "option",
-        "name": "Estate planning check-in"
+        "name": "Noise Annual review template a4baf9"
       },
       {
-        "role": "textbox",
-        "name": "Title"
+        "role": "option",
+        "name": "Noise Cashflow forecast template 6f3130"
       }
     ],
-    "endWaitMs": 11522,
+    "endWaitMs": 11553,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

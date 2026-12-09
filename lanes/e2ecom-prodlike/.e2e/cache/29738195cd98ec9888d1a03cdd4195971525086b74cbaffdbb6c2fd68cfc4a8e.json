@@ -1,6 +1,6 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:06:54.127Z",
+  "createdAt": "2026-12-09T15:25:21.061Z",
   "payload": {
     "actions": [
       {
@@ -64,9 +64,9 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Signed in to the CRM as crm.user@example.test and tapped Allow. The portal now shows \"CRM connected\" with a Disconnect CRM button and a list of three clients.",
-    "startPath": "http://portal.localhost:5802/",
-    "endPath": "http://portal.localhost:5802/",
+    "summary": "Signed in to the CRM and tapped Allow. The portal is back at / and shows \"CRM connected\", a Disconnect CRM button, and 3 clients listed (Jordan Lee, Sam Patel, Riley Chen).",
+    "startPath": "http://portal.localhost:5832/",
+    "endPath": "http://portal.localhost:5832/",
     "endAnchors": [
       {
         "role": "status",
@@ -103,7 +103,7 @@
         "name": "Connect CRM"
       }
     ],
-    "endWaitMs": 11715,
+    "endWaitMs": 11685,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

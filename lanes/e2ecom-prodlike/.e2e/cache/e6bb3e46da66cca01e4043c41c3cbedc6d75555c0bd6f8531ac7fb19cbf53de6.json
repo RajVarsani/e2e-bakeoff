@@ -1,11 +1,11 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:12:30.124Z",
+  "createdAt": "2026-12-09T15:40:20.953Z",
   "payload": {
     "actions": [
       {
         "name": "tap",
-        "summary": "tap button \"Edit\" in \"e2e-e2ecom-1209t151151-xqnu-s2-letter-4…\"",
+        "summary": "tap button \"Edit\" in \"e2e-e2ecom-1209t153853-12ig-s2-letter-p…\"",
         "target": {
           "role": "button",
           "name": "Edit",
@@ -29,7 +29,7 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "The Edit form is open for letter e2e-e2ecom-1209t151151-xqnu-s2-letter-48cz. Recipient is W3 Portal A e2ecom-1209T151151-xqnu, and the body is the template body. \"Save changes\" and \"Cancel\" are shown. I made no further changes.",
+    "summary": "The \"Edit letter\" form is open for the letter e2e-e2ecom-1209t153853-12ig-s2-letter-pbiw. Its Title matches, and its Recipient is W4 Portal A e2ecom-1209T153853-12ig. I did not save or change anything.",
     "startPath": "/",
     "endPath": "/",
     "endAnchors": [
@@ -56,7 +56,7 @@
       {
         "role": "combobox",
         "name": "Recipient",
-        "value": "109"
+        "value": "67"
       }
     ],
     "goneAnchors": [
@@ -81,7 +81,7 @@
       },
       {
         "role": "button",
-        "name": "Create letter"
+        "name": "Save draft"
       },
       {
         "role": "form",
@@ -92,7 +92,7 @@
         "name": "Recipient"
       }
     ],
-    "endWaitMs": 10097,
+    "endWaitMs": 10105,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

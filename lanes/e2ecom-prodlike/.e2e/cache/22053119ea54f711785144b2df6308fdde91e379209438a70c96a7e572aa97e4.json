@@ -1,11 +1,11 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:06:34.560Z",
+  "createdAt": "2026-12-09T15:26:51.278Z",
   "payload": {
     "actions": [
       {
         "name": "tap",
-        "summary": "tap link \"e2e-e2ecom-1209t150607-xpbk-s4-signed-a…\"",
+        "summary": "tap link \"e2e-e2ecom-1209t151600-jjkk-s4-signed-i…\"",
         "target": {
           "role": "link",
           "name": "{{param:/title}}"
@@ -28,9 +28,9 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Opened the letter from the portal inbox. The page /letters/527 shows the title, status ready, and content \"Signed body ... Regards, e2e-e2ecom-1209t150607-xpbk-s4-sig-a0ww\".",
-    "startPath": "http://portal.localhost:5802/",
-    "endPath": "http://portal.localhost:5802/letters/527",
+    "summary": "Opened the letter in the portal (/letters/427). It shows status ready and content \"Signed body ... Regards, e2e-e2ecom-1209t151600-jjkk-s4-sig-iy8r\".",
+    "startPath": "http://portal.localhost:5832/",
+    "endPath": "http://portal.localhost:5832/letters/427",
     "endAnchors": [
       {
         "role": "link",
@@ -73,7 +73,7 @@
         "name": "ready"
       }
     ],
-    "endWaitMs": 11304,
+    "endWaitMs": 11555,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

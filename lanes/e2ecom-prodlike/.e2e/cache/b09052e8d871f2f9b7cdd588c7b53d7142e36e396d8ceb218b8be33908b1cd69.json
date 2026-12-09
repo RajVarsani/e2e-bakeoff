@@ -1,14 +1,14 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:06:37.962Z",
+  "createdAt": "2026-12-09T15:26:08.053Z",
   "payload": {
     "actions": [
       {
         "name": "tap",
-        "summary": "tap button \"Publish\" in \"e2e-e2ecom-1209t150607-xpbk-l4-merge-qm…\"",
+        "summary": "tap button \"Send to client\" in \"e2e-e2ecom-1209t151600-jjkk-l4-merge-8i…\"",
         "target": {
           "role": "button",
-          "name": "Publish",
+          "name": "Send to client",
           "within": "{{param:/title}}"
         }
       }
@@ -29,42 +29,47 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Tapped Publish on the letter row; its status changed from draft to \"rendering\" (Edit/Delete only). It may later become failed due to the unknown merge field.",
+    "summary": "Tapped \"Send to client\" (the publish action) on the letter row. The row status changed from draft to \"rendering\". The row still showed \"rendering\" in the two later observations, so the final status (for example a failure from the merge field) has not been seen yet.",
     "startPath": "/",
     "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "failed"
+      },
+      {
+        "text": "Unknown merge field: {{client.missing}}"
+      },
+      {
+        "role": "button",
+        "name": "Retry"
+      },
+      {
+        "role": "cell",
+        "name": "failed Unknown merge field: {{client.missing}}"
+      },
+      {
+        "role": "cell",
+        "name": "Retry Edit Delete"
+      }
+    ],
     "goneAnchors": [
       {
         "text": "draft"
       },
       {
         "role": "button",
-        "name": "Publish"
+        "name": "Send to client"
       },
       {
         "role": "cell",
-        "name": "Noise Pension reminder 3bf3af"
+        "name": "draft"
       },
       {
         "role": "cell",
-        "name": "Noise Portal testfirm 1"
-      },
-      {
-        "text": "ready"
-      },
-      {
-        "role": "cell",
-        "name": "Noise Tax year end b20cce"
-      },
-      {
-        "role": "cell",
-        "name": "Annual report"
-      },
-      {
-        "role": "cell",
-        "name": "Noise Investment update 35cdca"
+        "name": "Send to client Edit Delete"
       }
     ],
-    "endWaitMs": 12075,
+    "endWaitMs": 13802,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

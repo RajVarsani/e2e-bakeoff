@@ -13,8 +13,8 @@ describe('letters', { tags: ['letters'] }, () => {
       params: { title: unique(title), body: unique(body), recipient: unique(recipient(crew.pa)) },
     });
     const row = await findLetter(screen, title);
-    // Publish stays a locator tap so the short-lived `rendering` state is observed right after the click.
-    await row.getByRole('button', 'Publish').tap();
+    // Send to client stays a locator tap so the short-lived `rendering` state is observed right after the click.
+    await row.getByRole('button', 'Send to client').tap();
     await row.getByText('rendering').waitFor();
     await row.getByText('ready').waitFor({ timeout: 15_000 });
 

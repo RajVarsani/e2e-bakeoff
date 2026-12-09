@@ -1,6 +1,6 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:06:41.776Z",
+  "createdAt": "2026-12-09T15:25:21.412Z",
   "payload": {
     "actions": [
       {
@@ -28,9 +28,9 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Tapped the Portal link on the callback page; the portal inbox (path /) now shows the Inbox heading and a CRM section with a \"Connect CRM\" button.",
-    "startPath": "http://portal.localhost:5802/crm/callback?state=7b379155-0d7c-4454-a740-c1526a1624a4&error=access_denied",
-    "endPath": "http://portal.localhost:5802/",
+    "summary": "Tapped the Portal link on the callback page. The portal inbox now shows at path / with the Inbox heading and a CRM section with a \"Connect CRM\" button.",
+    "startPath": "http://portal.localhost:5832/crm/callback?state=131040e6-6771-4784-8b81-9952ee0be6de&error=access_denied",
+    "endPath": "http://portal.localhost:5832/",
     "endAnchors": [
       {
         "role": "heading",
@@ -71,7 +71,7 @@
         "name": "CRM connection failed"
       }
     ],
-    "endWaitMs": 11231,
+    "endWaitMs": 11349,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

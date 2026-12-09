@@ -1,6 +1,6 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:12:30.123Z",
+  "createdAt": "2026-12-09T15:40:20.951Z",
   "payload": {
     "actions": [
       {
@@ -29,7 +29,7 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "In the New letter form, \"Start from template\" shows e2e-e2ecom-1209t151151-xqnu-s2-tpl-48cz as selected, and the Body field was filled with \"Template body e2e-e2ecom-1209t151151-xqnu-s2-b-48cz\". The Title field is still empty, and the step did not ask for a title.",
+    "summary": "The \"Start from template\" combobox now shows e2e-e2ecom-1209t153853-12ig-s2-tpl-pbiw selected (value 107). The Body textbox was filled with \"Template body e2e-e2ecom-1209t153853-12ig-s2-b-pbiw\". The Title is still empty.",
     "startPath": "/",
     "endPath": "/",
     "endAnchors": [
@@ -40,7 +40,7 @@
       {
         "role": "combobox",
         "name": "Start from template",
-        "value": "100"
+        "value": "107"
       }
     ],
     "goneAnchors": [
@@ -60,7 +60,7 @@
         "name": "Start from template"
       }
     ],
-    "endWaitMs": 10095,
+    "endWaitMs": 10093,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

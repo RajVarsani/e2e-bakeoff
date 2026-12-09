@@ -1,14 +1,14 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:07:10.475Z",
+  "createdAt": "2026-12-09T15:38:28.855Z",
   "payload": {
     "actions": [
       {
         "name": "tap",
-        "summary": "tap link \"Templates\"",
+        "summary": "tap link \"Snippets\"",
         "target": {
           "role": "link",
-          "name": "Templates"
+          "name": "Snippets"
         }
       }
     ],
@@ -28,13 +28,13 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Clicked Templates link; /templates page is open with the \"Templates\" heading, New template form and the existing templates table.",
+    "summary": "The Templates page is open at /templates. The app calls it \"Snippets\". It shows the New template form and the templates table.",
     "startPath": "/",
     "endPath": "/templates",
     "endAnchors": [
       {
         "role": "heading",
-        "name": "Templates"
+        "name": "Snippets"
       },
       {
         "role": "heading",
@@ -57,12 +57,12 @@
         "name": "Body"
       },
       {
-        "role": "button",
-        "name": "Edit"
+        "role": "cell",
+        "name": "Noise Investment update template 7a656e"
       },
       {
-        "role": "button",
-        "name": "Delete"
+        "role": "cell",
+        "name": "Dear {{recipient.name}},"
       }
     ],
     "goneAnchors": [
@@ -90,22 +90,22 @@
       },
       {
         "role": "option",
-        "name": "Quarterly performance summary"
+        "name": "Noise Investment update template 7a656e"
       },
       {
         "role": "option",
-        "name": "Market volatility update"
+        "name": "Noise Investment update template 06aa5c"
       },
       {
         "role": "option",
-        "name": "Estate planning check-in"
+        "name": "Noise Risk profile template fca700"
       },
       {
-        "role": "textbox",
-        "name": "Title"
+        "role": "option",
+        "name": "Noise ISA allowance template e0abb6"
       }
     ],
-    "endWaitMs": 11384,
+    "endWaitMs": 10100,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

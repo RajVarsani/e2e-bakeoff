@@ -1,11 +1,11 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:06:35.398Z",
+  "createdAt": "2026-12-09T15:38:04.587Z",
   "payload": {
     "actions": [
       {
         "name": "tap",
-        "summary": "tap link \"e2e-e2ecom-1209t150607-xpbk-l2-publish-…\"",
+        "summary": "tap link \"e2e-e2ecom-1209t152725-kzkd-l2-publish-…\"",
         "target": {
           "role": "link",
           "name": "{{param:/title}}"
@@ -28,9 +28,9 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Opened the letter from the portal inbox. The detail page /letters/528 shows the heading with the title, \"Status: ready\", and the body content.",
-    "startPath": "http://portal.localhost:5802/",
-    "endPath": "http://portal.localhost:5802/letters/528",
+    "summary": "Opened the letter from the portal inbox. The detail page (/letters/684) shows the title heading, \"Status: ready\", and the body content.",
+    "startPath": "http://portal.localhost:5832/",
+    "endPath": "http://portal.localhost:5832/letters/684",
     "endAnchors": [
       {
         "role": "link",
@@ -73,7 +73,7 @@
         "name": "ready"
       }
     ],
-    "endWaitMs": 11698,
+    "endWaitMs": 11832,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

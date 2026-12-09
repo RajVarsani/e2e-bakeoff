@@ -17,8 +17,8 @@ describe('auth', { tags: ['auth'] }, () => {
     await signIn(screen, viewer);
     await screen.getByRole('heading', 'Letters Admin').waitFor();
     await expect(screen.getByText('You have read-only access.')).toBeVisible();
-    await expect(screen.getByRole('button', 'Create letter')).toHaveCount(0);
-    await expect(screen.getByRole('button', 'Publish')).toHaveCount(0);
+    await expect(screen.getByRole('button', 'Save draft')).toHaveCount(0);
+    await expect(screen.getByRole('button', 'Send to client')).toHaveCount(0);
     await expect(screen.getByRole('link', 'Team')).toHaveCount(0);
   });
 });

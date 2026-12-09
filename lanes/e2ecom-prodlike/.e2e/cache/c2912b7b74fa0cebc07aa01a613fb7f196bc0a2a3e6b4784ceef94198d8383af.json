@@ -1,14 +1,14 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:06:34.559Z",
+  "createdAt": "2026-12-09T15:26:51.277Z",
   "payload": {
     "actions": [
       {
         "name": "tap",
-        "summary": "tap button \"Publish\" in \"e2e-e2ecom-1209t150607-xpbk-s4-signed-a…\"",
+        "summary": "tap button \"Send to client\" in \"e2e-e2ecom-1209t151600-jjkk-s4-signed-i…\"",
         "target": {
           "role": "button",
-          "name": "Publish",
+          "name": "Send to client",
           "within": "{{param:/title}}"
         }
       }
@@ -29,42 +29,40 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Tapped Publish on the letter's row. Its status changed from draft to \"rendering\", and the Publish button is gone. The row now shows only Edit and Delete.",
+    "summary": "Tapped \"Send to client\" (the publish action) on the letter row; its status changed from draft to \"rendering\" and the Send button disappeared. Rendering had not finished yet.",
     "startPath": "/",
     "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "rendering"
+      },
+      {
+        "role": "cell",
+        "name": "rendering"
+      },
+      {
+        "role": "cell",
+        "name": "Edit Delete"
+      }
+    ],
     "goneAnchors": [
       {
         "text": "draft"
       },
       {
         "role": "button",
-        "name": "Publish"
+        "name": "Send to client"
       },
       {
         "role": "cell",
-        "name": "Noise Tax year end b20cce"
+        "name": "draft"
       },
       {
         "role": "cell",
-        "name": "Noise Portal testfirm 1"
-      },
-      {
-        "text": "ready"
-      },
-      {
-        "role": "cell",
-        "name": "Annual report"
-      },
-      {
-        "role": "cell",
-        "name": "Noise Investment update 35cdca"
-      },
-      {
-        "role": "cell",
-        "name": "Noise Portal testfirm 2"
+        "name": "Send to client Edit Delete"
       }
     ],
-    "endWaitMs": 11492,
+    "endWaitMs": 12894,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

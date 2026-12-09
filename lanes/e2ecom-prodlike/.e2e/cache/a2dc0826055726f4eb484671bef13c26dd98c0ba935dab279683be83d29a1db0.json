@@ -1,11 +1,11 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:10:12.254Z",
+  "createdAt": "2026-12-09T15:26:08.955Z",
   "payload": {
     "actions": [
       {
         "name": "type",
-        "summary": "type \"e2e-e2ecom-1209t150919-s6f4-l2-publish-…\" into textbox \"Title\"",
+        "summary": "type \"e2e-e2ecom-1209t151600-jjkk-l2-publish-…\" into textbox \"Title\"",
         "target": {
           "role": "textbox",
           "name": "Title"
@@ -14,7 +14,7 @@
       },
       {
         "name": "type",
-        "summary": "type \"Body e2e-e2ecom-1209t150919-s6f4-l2-b-r…\" into textbox \"Body\"",
+        "summary": "type \"Body e2e-e2ecom-1209t151600-jjkk-l2-b-a…\" into textbox \"Body\"",
         "target": {
           "role": "textbox",
           "name": "Body"
@@ -23,7 +23,7 @@
       },
       {
         "name": "select",
-        "summary": "select \"W4 Portal A e2ecom-1209T150919-s6f4 (e2…\" in combobox \"Recipient\"",
+        "summary": "select \"W2 Portal A e2ecom-1209T151600-jjkk (e2…\" in combobox \"Recipient\"",
         "target": {
           "role": "combobox",
           "name": "Recipient"
@@ -32,10 +32,10 @@
       },
       {
         "name": "tap",
-        "summary": "tap button \"Create letter\"",
+        "summary": "tap button \"Save draft\"",
         "target": {
           "role": "button",
-          "name": "Create letter"
+          "name": "Save draft"
         }
       }
     ],
@@ -55,7 +55,7 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "The letters table, filtered by the title, shows one row: \"e2e-e2ecom-1209t150919-s6f4-l2-publish-rtdm\", type Letter, recipient W4 Portal A e2ecom-1209T150919-s6f4, status draft. The New letter form is cleared, so the create committed. I did not check the body text on screen.",
+    "summary": "Pressed Save draft. The new letter now shows in the list as a draft, type Letter, recipient W2 Portal A e2ecom-1209T151600-jjkk, with Send to client, Edit and Delete buttons.",
     "startPath": "/",
     "endPath": "/",
     "endAnchors": [
@@ -68,7 +68,7 @@
       },
       {
         "role": "button",
-        "name": "Publish"
+        "name": "Send to client"
       },
       {
         "role": "button",
@@ -84,7 +84,7 @@
       },
       {
         "role": "cell",
-        "name": "Publish Edit Delete"
+        "name": "Send to client Edit Delete"
       }
     ],
     "goneAnchors": [
@@ -97,7 +97,7 @@
         "name": "No letters match."
       }
     ],
-    "endWaitMs": 10093,
+    "endWaitMs": 11647,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",

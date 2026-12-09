@@ -1,11 +1,11 @@
 {
   "schemaVersion": "trace-1",
-  "createdAt": "2026-12-09T15:10:31.308Z",
+  "createdAt": "2026-12-09T15:25:35.273Z",
   "payload": {
     "actions": [
       {
         "name": "type",
-        "summary": "type \"e2e-e2ecom-1209t150919-s6f4-l1-draft-vb…\" into textbox \"Title\"",
+        "summary": "type \"e2e-e2ecom-1209t151600-jjkk-l1-draft-e3…\" into textbox \"Title\"",
         "target": {
           "role": "textbox",
           "name": "Title"
@@ -23,7 +23,7 @@
       },
       {
         "name": "select",
-        "summary": "select \"W4 Portal A e2ecom-1209T150919-s6f4 (e2…\" in combobox \"Recipient\"",
+        "summary": "select \"W1 Portal A e2ecom-1209T151600-jjkk (e2…\" in combobox \"Recipient\"",
         "target": {
           "role": "combobox",
           "name": "Recipient"
@@ -32,10 +32,10 @@
       },
       {
         "name": "tap",
-        "summary": "tap button \"Create letter\"",
+        "summary": "tap button \"Save draft\"",
         "target": {
           "role": "button",
-          "name": "Create letter"
+          "name": "Save draft"
         }
       }
     ],
@@ -55,7 +55,7 @@
       "provider": "anthropic.messages",
       "model": "claude-sonnet-5-5"
     },
-    "summary": "Letter creation took effect. The Letters table, filtered by the title, now shows one row: \"e2e-e2ecom-1209t150919-s6f4-l1-draft-vbbk\", type Letter, recipient W4 Portal A e2ecom-1209T150919-s6f4, status draft. Earlier the same search showed \"No letters match.\" The form fields were reset after the cr…",
+    "summary": "Saved draft letter \"e2e-e2ecom-1209t151600-jjkk-l1-draft-e3mg\" for W1 Portal A; it now appears in the list with status draft.",
     "startPath": "/",
     "endPath": "/",
     "endAnchors": [
@@ -68,7 +68,7 @@
       },
       {
         "role": "button",
-        "name": "Publish"
+        "name": "Send to client"
       },
       {
         "role": "button",
@@ -84,7 +84,7 @@
       },
       {
         "role": "cell",
-        "name": "Publish Edit Delete"
+        "name": "Send to client Edit Delete"
       }
     ],
     "goneAnchors": [
@@ -97,7 +97,7 @@
         "name": "No letters match."
       }
     ],
-    "endWaitMs": 10093,
+    "endWaitMs": 11370,
     "keyedBy": {
       "cacheSchema": "trace-1",
       "policyVersion": "conservative/6",
