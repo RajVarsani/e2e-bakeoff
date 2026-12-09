@@ -23,7 +23,7 @@ export default function App() {
   if (loading) return <main><p>Loading...</p></main>;
   if (!user) return <Login app="admin" onLogin={setUser} />;
 
-  const links = [["Letters", "/"], ["Templates", "/templates"], ...(user.role === "owner" ? [["Team", "/team"]] : []), ["Settings", "/settings"]];
+  const links = [["Letters", "/"], ["Snippets", "/templates"], ...(user.role === "owner" ? [["Team", "/team"]] : []), ["Settings", "/settings"]];
   const page = path.replace(/\/+$/, "") || "/";
   return (
     <>

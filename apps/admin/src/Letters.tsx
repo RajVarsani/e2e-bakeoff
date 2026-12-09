@@ -107,7 +107,7 @@ export default function Letters({ user }: { user: User }) {
               </select>
             </label>
             <div className="row">
-              <button type="submit">{editing ? "Save changes" : "Create letter"}</button>
+              <button type="submit">{editing ? "Save changes" : "Save draft"}</button>
               {editing && <button type="button" className="secondary" onClick={resetForm}>Cancel</button>}
             </div>
           </form>
@@ -133,7 +133,7 @@ export default function Letters({ user }: { user: User }) {
                 {!readOnly && (
                   <div className="row">
                     {l.status === "failed" ? <button onClick={() => publish(l)}>Retry</button>
-                      : !l.published && <button onClick={() => publish(l)}>{l.kind === "report" ? "Generate" : "Publish"}</button>}
+                      : !l.published && <button onClick={() => publish(l)}>{l.kind === "report" ? "Generate" : "Send to client"}</button>}
                     <button className="secondary" onClick={() => startEdit(l)}>Edit</button>
                     <button className="secondary" onClick={() => setDeleting(l)}>Delete</button>
                   </div>

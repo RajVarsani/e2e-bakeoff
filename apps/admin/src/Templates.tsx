@@ -37,7 +37,7 @@ export default function Templates({ user }: { user: User }) {
   const heading = editing ? "Edit template" : "New template";
   return (
     <main>
-      <h2>Templates</h2>
+      <h2>Snippets</h2>
       {readOnly ? <p>You have read-only access.</p> : (
         <>
           <h3>{heading}</h3>
