@@ -1,0 +1,295 @@
+[agentic] run agentic-dev-mxg99oml model claude-sonnet-5-5 workers 1 tests L1,A5 retries 0
+[w1] act: type %title% into the Title field of the New letter form
+[w1] act: type %body% into the Body field of the New letter form
+[w1] act: select the recipient option starting with "W1 Portal A agentic-dev-mxg99oml" in the Recipient dropdown
+[w1] act: click the Create letter button
+[w1] act: type %q% into the Search letters field
+[w1] row listed: ok after 26114ms, 1 polls
+[w1] L1 PASSED 38.5s calls=6 $0.273
+[w1] act: type %email% into the Email field
+[w1] act: type %password% into the Password field
+[w1] act: click the Sign in button
+[w1] alert: ok after 3721ms, 1 polls
+[w1] A5 PASSED 10.0s calls=4 $0.027
+[agentic] cleanup {"runId":"agentic-dev-mxg99oml","tag":"e2e-agentic-dev-mxg99oml","letters":1,"templates":0,"users":3,"errors":[]}
+[agentic] SUMMARY 2/2 (flaky 0) wall 49s calls 10 in 72509 out 5476 cached 0 429s 0 $0.300
+[agentic] run agentic-dev-mxg9blpp model claude-sonnet-5-5 workers 3 tests L6,S4,L2,L3,C1,A2,L4,S2,C2,S3,L5,A3,C3,L1,S1,A4,A1,A5 retries 0
+[w3] L2 PASSED 53.3s calls=13 $0.161
+[w3] L3 attempt 1 FAILED: act failed: type %q% into the Search letters field: Failed to perform act: No action found
+  [w3] act: type %q% into the Search letters field
+[w3] L3 FAILED 8.3s calls=1 $0.006
+[w3] C1 attempt 1 FAILED: act failed: click the Connect CRM button: Failed to perform act: No action found
+  [w3] act: click the Connect CRM button
+[w3] C1 FAILED 3.4s calls=1 $0.006
+[w1] L6 PASSED 72.5s calls=18 $0.226
+[w1] L4 attempt 1 FAILED: act failed: type %q% into the Search letters field: Failed to perform act: No action found
+  [w1] act: type %q% into the Search letters field
+[w1] L4 FAILED 1.8s calls=1 $0.006
+[w2] S4 PASSED 76.2s calls=22 $0.235
+[w2] C2 attempt 1 FAILED: act failed: click the Connect CRM button: Failed to perform act: No action found
+  [w2] act: click the Connect CRM button
+[w2] C2 FAILED 2.3s calls=1 $0.006
+[w3] A2 attempt 1 FAILED: assertion failed: read-only text
+  [w3] viewer listed: ok after 3991ms, 1 polls
+  [w3] act: click the Sign out button
+  [w3] act: type %email% into the Email field
+  [w3] act: type %password% into the Password field
+  [w3] act: click the Sign in button
+  [w3] viewer home: ok after 3275ms, 1 polls
+[w3] A2 FAILED 26.6s calls=11 $0.215
+[w2] S3 PASSED 25.0s calls=9 $0.083
+[w1] S2 PASSED 29.2s calls=9 $0.150
+[w3] L5 PASSED 17.7s calls=6 $0.113
+[w3] L1 attempt 1 FAILED: act failed: type %q% into the Search letters field: Failed to perform act: No action found
+  [w3] act: type %q% into the Search letters field
+[w3] L1 FAILED 1.6s calls=1 $0.006
+[w2] A3 PASSED 15.3s calls=6 $0.097
+[w3] S1 PASSED 14.7s calls=4 $0.044
+[w1] C3 attempt 1 FAILED: timeout waiting for connected; last={"shown":false}
+  
+[w1] C3 FAILED 24.2s calls=6 $0.027
+[w2] A4 PASSED 16.0s calls=3 $0.020
+[w1] A5 PASSED 11.3s calls=4 $0.027
+[w3] A1 PASSED 17.0s calls=7 $0.052
+[agentic] cleanup {"runId":"agentic-dev-mxg9blpp","tag":"e2e-agentic-dev-mxg9blpp","letters":6,"templates":2,"users":15,"errors":[]}
+[agentic] SUMMARY 11/18 (flaky 0) wall 144s calls 123 in 434503 out 11909 cached 0 429s 0 $1.482
+[agentic] run agentic-dev-mxg9fioz model claude-sonnet-5-5 workers 2 tests A2,C3 retries 0
+[w1] act: type %name% into the Name field of the Add user form
+[w1] act: type %email% into the Email field of the Add user form
+[w2] connected: ok after 3085ms, 1 polls
+[w2] act: click the Disconnect CRM button
+[w1] act: select "Viewer" in the Role dropdown
+[w1] act: type %password% into the Password field of the Add user form
+[w1] act: click the Add user button
+[w2] disconnected: ok after 4210ms, 1 polls
+[w2] C3 PASSED 9.9s calls=3 $0.019
+[w1] viewer listed: ok after 3970ms, 1 polls
+[w1] act: click the Sign out button
+[w1] act: type %email% into the Email field
+[w1] act: type %password% into the Password field
+[w1] act: click the Sign in button
+[w1] viewer home: ok after 4147ms, 1 polls
+[w1] A2 attempt 1 FAILED: assertion failed: notice {"header":true,"userName":"A2 Viewer e2e-agentic-dev-mxg9fioz","notice":null,"createLetterButton":false,"publishButton":false,"nav":["Letters","Templates","Settings"]}
+  [w1] viewer listed: ok after 3970ms, 1 polls
+  [w1] act: click the Sign out button
+  [w1] act: type %email% into the Email field
+  [w1] act: type %password% into the Password field
+  [w1] act: click the Sign in button
+  [w1] viewer home: ok after 4147ms, 1 polls
+[w1] A2 FAILED 27.3s calls=11 $0.135
+[agentic] cleanup {"runId":"agentic-dev-mxg9fioz","tag":"e2e-agentic-dev-mxg9fioz","letters":0,"templates":0,"users":8,"errors":[]}
+[agentic] SUMMARY 1/2 (flaky 0) wall 32s calls 14 in 46386 out 996 cached 0 429s 0 $0.154
+[agentic] run agentic-dev-mxg9gjut model claude-sonnet-5-5 workers 4 tests L6,S4,L2,L3,C1,A2,L4,S2,C2,S3,L5,A3,C3,L1,S1,A4,A1,A5 retries 0
+[w1] L3 PASSED 39.2s calls=11 $0.184
+[w2] L2 PASSED 45.0s calls=14 $0.211
+[w1] C1 attempt 1 FAILED: act failed: click the Connect CRM button: Failed to perform act: No action found
+  [w1] act: click the Connect CRM button
+  [w1] act: no matching element yet, retrying
+  [w1] act: no matching element yet, retrying
+  [w1] act: no matching element yet, retrying
+[w1] C1 FAILED 10.5s calls=4 $0.023
+[w3] S4 PASSED 57.7s calls=19 $0.243
+[w1] L4 attempt 1 FAILED: act failed: type %q% into the Search letters field: Failed to perform act: No action found
+  [w1] act: type %q% into the Search letters field
+  [w1] act: no matching element yet, retrying
+  [w1] act: no matching element yet, retrying
+  [w1] act: no matching element yet, retrying
+[w1] L4 FAILED 10.5s calls=4 $0.025
+[w3] S2 attempt 1 FAILED: act failed: type %q% into the Search letters field: Failed to perform act: No action found
+  [w3] act: type %q% into the Search letters field
+  [w3] act: no matching element yet, retrying
+  [w3] act: no matching element yet, retrying
+  [w3] act: no matching element yet, retrying
+  [w3] act: no matching element yet, retrying
+[w3] S2 FAILED 12.9s calls=5 $0.031
+[w1] C2 attempt 1 FAILED: act failed: click the Connect CRM button: Failed to perform act: No action found
+  [w1] act: click the Connect CRM button
+  [w1] act: no matching element yet, retrying
+  [w1] act: no matching element yet, retrying
+  [w1] act: no matching element yet, retrying
+  [w1] act: no matching element yet, retrying
+[w1] C2 FAILED 12.2s calls=5 $0.029
+[w2] A2 PASSED 28.8s calls=12 $0.220
+[w4] L6 attempt 1 FAILED: timeout waiting for inbox lists e2e-agentic-dev-mxg9gjut-L6-report ready; last={"loaded":false,"letters":[]}
+  [w4] act: type %body% into the Body field of the New letter form
+  [w4] act: select the recipient option starting with "W4 Portal A agentic-dev-mxg9gjut" in the Recipient dropdown
+  [w4] act: click the Create letter button
+  [w4] draft row: ok after 3923ms, 1 polls
+  [w4] act: click the Generate button in the row for "e2e-agentic-dev-mxg9gjut-L6-report"
+  [w4] report ready: ok after 40889ms, 5 polls
+[w4] L6 FAILED 77.6s calls=17 $0.256
+[w2] A3 PASSED 15.2s calls=6 $0.080
+[w1] L5 PASSED 19.2s calls=6 $0.110
+[w3] S3 PASSED 22.7s calls=8 $0.075
+[w4] C3 attempt 1 FAILED: timeout waiting for connected; last={"shown":false}
+  
+[w4] C3 FAILED 20.6s calls=5 $0.023
+[w2] L1 attempt 1 FAILED: act failed: type %q% into the Search letters field: Failed to perform act: No action found
+  [w2] act: type %q% into the Search letters field
+  [w2] act: no matching element yet, retrying
+  [w2] act: no matching element yet, retrying
+  [w2] act: no matching element yet, retrying
+[w2] L1 FAILED 10.5s calls=4 $0.025
+[w1] S1 PASSED 11.9s calls=4 $0.041
+[w2] A5 PASSED 13.5s calls=4 $0.027
+[w4] A1 PASSED 17.3s calls=7 $0.058
+[w3] A4 attempt 1 FAILED: timeout waiting for inbox loaded; last={"loaded":false,"letters":[]}
+  
+[w3] A4 FAILED 27.0s calls=6 $0.032
+[agentic] cleanup {"runId":"agentic-dev-mxg9gjut","tag":"e2e-agentic-dev-mxg9gjut","letters":5,"templates":2,"users":18,"errors":[]}
+[agentic] SUMMARY 10/18 (flaky 0) wall 123s calls 141 in 504336 out 11993 cached 0 429s 0 $1.693
+[agentic] run agentic-dev-mxg9kiue model claude-sonnet-5-5 workers 4 tests L6,S4,L2,L3,C1,A2,L4,S2,C2,S3,L5,A3,C3,L1,S1,A4,A1,A5 retries 0
+[w1] L2 PASSED 39.9s calls=13 $0.167
+[w1] session setup retry 1: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w1] session setup retry 2: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w4] L3 PASSED 40.6s calls=10 $0.167
+[w2] session setup retry 1: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 2: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 3: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 4: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] S4 attempt 1 FAILED: could not open a signed-in portal session
+  [w2] act: click the Publish button in the row for "e2e-agentic-dev-mxg9kiue-S4-signed"
+  [w2] rendered: ok after 13658ms, 3 polls
+  [w2] session setup retry 1: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 2: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 3: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 4: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] S4 FAILED 48.5s calls=15 $0.200
+[w2] session setup retry 1: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 2: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 3: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 4: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] L4 attempt 1 FAILED: could not open a signed-in admin session
+  [w2] session setup retry 1: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 2: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 3: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 4: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] L4 FAILED 0.3s calls=0 $0.000
+[w2] session setup retry 1: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 2: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 3: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 4: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] S2 attempt 1 FAILED: could not open a signed-in admin session
+  [w2] session setup retry 1: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 2: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 3: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 4: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] S2 FAILED 0.5s calls=0 $0.000
+[w2] session setup retry 1: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 2: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 3: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 4: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] C2 attempt 1 FAILED: could not open a signed-in portal session
+  [w2] session setup retry 1: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 2: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 3: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 4: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] C2 FAILED 0.3s calls=0 $0.000
+[w1] C1 PASSED 27.9s calls=9 $0.058
+[w1] session setup retry 1: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w1] session setup retry 2: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w1] session setup retry 3: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w1] session setup retry 4: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w1] L5 attempt 1 FAILED: could not open a signed-in admin session
+  [w1] session setup retry 1: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w1] session setup retry 2: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w1] session setup retry 3: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w1] session setup retry 4: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w1] L5 FAILED 0.6s calls=0 $0.000
+[w2] S3 PASSED 20.1s calls=8 $0.079
+[w4] A2 PASSED 29.7s calls=12 $0.237
+[w4] session setup retry 1: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w4] session setup retry 2: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w4] session setup retry 3: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w4] session setup retry 4: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w4] L1 attempt 1 FAILED: could not open a signed-in admin session
+  [w4] session setup retry 1: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w4] session setup retry 2: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w4] session setup retry 3: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w4] session setup retry 4: where=http://admin.localhost:5801 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w4] L1 FAILED 0.6s calls=0 $0.000
+[w3] L6 PASSED 77.6s calls=18 $0.230
+[w2] C3 PASSED 8.4s calls=3 $0.019
+[w4] S1 PASSED 9.4s calls=4 $0.038
+[w3] session setup retry 1: where=http://portal.localhost:5802 {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w1] A3 PASSED 20.5s calls=7 $0.104
+[w4] A5 PASSED 9.1s calls=4 $0.027
+[w3] A4 PASSED 17.7s calls=3 $0.020
+[w2] A1 PASSED 22.6s calls=8 $0.060
+[agentic] cleanup {"runId":"agentic-dev-mxg9kiue","tag":"e2e-agentic-dev-mxg9kiue","letters":6,"templates":2,"users":18,"errors":[]}
+[agentic] SUMMARY 12/18 (flaky 0) wall 102s calls 114 in 411318 out 11497 cached 0 429s 0 $1.406
+[agentic] run agentic-dev-mxg9naej model claude-sonnet-5-5 workers 4 tests L2,L3,C1,A2,C2,L5,A3,L1 retries 0
+[w3] C1 PASSED 25.3s calls=9 $0.057
+[w1] A2 PASSED 29.1s calls=12 $0.218
+[w1] session setup retry 1: where=http://admin.localhost:5801 me=200 {"user":{"id":68,"email":"e2e-agentic-dev-mxg9naej-w1-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w1] session setup retry 2: where=http://admin.localhost:5801 me=200 {"user":{"id":68,"email":"e2e-agentic-dev-mxg9naej-w1-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w1] session setup retry 3: where=http://admin.localhost:5801 me=200 {"user":{"id":68,"email":"e2e-agentic-dev-mxg9naej-w1-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w1] session setup retry 4: where=http://admin.localhost:5801 me=200 {"user":{"id":68,"email":"e2e-agentic-dev-mxg9naej-w1-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w1] L5 attempt 1 FAILED: could not open a signed-in admin session
+  [w1] session setup retry 1: where=http://admin.localhost:5801 me=200 {"user":{"id":68,"email":"e2e-agentic-dev-mxg9naej-w1-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w1] session setup retry 2: where=http://admin.localhost:5801 me=200 {"user":{"id":68,"email":"e2e-agentic-dev-mxg9naej-w1-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w1] session setup retry 3: where=http://admin.localhost:5801 me=200 {"user":{"id":68,"email":"e2e-agentic-dev-mxg9naej-w1-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w1] session setup retry 4: where=http://admin.localhost:5801 me=200 {"user":{"id":68,"email":"e2e-agentic-dev-mxg9naej-w1-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w1] L5 FAILED 0.6s calls=0 $0.000
+[w2] session setup retry 1: where=http://portal.localhost:5802 me=200 {"user":{"id":72,"email":"e2e-agentic-dev-mxg9naej-w2-pa@e2e.example.test","name ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 2: where=http://portal.localhost:5802 me=200 {"user":{"id":72,"email":"e2e-agentic-dev-mxg9naej-w2-pa@e2e.example.test","name ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 3: where=http://portal.localhost:5802 me=200 {"user":{"id":72,"email":"e2e-agentic-dev-mxg9naej-w2-pa@e2e.example.test","name ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 4: where=http://portal.localhost:5802 me=200 {"user":{"id":72,"email":"e2e-agentic-dev-mxg9naej-w2-pa@e2e.example.test","name ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] L3 attempt 1 FAILED: could not open a signed-in portal session
+  [w2] act: click the Save changes button
+  [w2] re-rendered: ok after 13085ms, 3 polls
+  [w2] session setup retry 1: where=http://portal.localhost:5802 me=200 {"user":{"id":72,"email":"e2e-agentic-dev-mxg9naej-w2-pa@e2e.example.test","name ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 2: where=http://portal.localhost:5802 me=200 {"user":{"id":72,"email":"e2e-agentic-dev-mxg9naej-w2-pa@e2e.example.test","name ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 3: where=http://portal.localhost:5802 me=200 {"user":{"id":72,"email":"e2e-agentic-dev-mxg9naej-w2-pa@e2e.example.test","name ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 4: where=http://portal.localhost:5802 me=200 {"user":{"id":72,"email":"e2e-agentic-dev-mxg9naej-w2-pa@e2e.example.test","name ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] L3 FAILED 33.1s calls=8 $0.179
+[w2] session setup retry 1: where=http://admin.localhost:5801 me=200 {"user":{"id":71,"email":"e2e-agentic-dev-mxg9naej-w2-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 2: where=http://admin.localhost:5801 me=200 {"user":{"id":71,"email":"e2e-agentic-dev-mxg9naej-w2-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 3: where=http://admin.localhost:5801 me=200 {"user":{"id":71,"email":"e2e-agentic-dev-mxg9naej-w2-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] session setup retry 4: where=http://admin.localhost:5801 me=200 {"user":{"id":71,"email":"e2e-agentic-dev-mxg9naej-w2-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] L1 attempt 1 FAILED: could not open a signed-in admin session
+  [w2] session setup retry 1: where=http://admin.localhost:5801 me=200 {"user":{"id":71,"email":"e2e-agentic-dev-mxg9naej-w2-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 2: where=http://admin.localhost:5801 me=200 {"user":{"id":71,"email":"e2e-agentic-dev-mxg9naej-w2-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 3: where=http://admin.localhost:5801 me=200 {"user":{"id":71,"email":"e2e-agentic-dev-mxg9naej-w2-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+  [w2] session setup retry 4: where=http://admin.localhost:5801 me=200 {"user":{"id":71,"email":"e2e-agentic-dev-mxg9naej-w2-admin@e2e.example.test","n ls=[] {"fresh":true,"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w2] L1 FAILED 0.4s calls=0 $0.000
+[w4] L2 PASSED 45.3s calls=13 $0.174
+[w3] C2 PASSED 25.2s calls=10 $0.059
+[w1] A3 PASSED 22.6s calls=7 $0.130
+[agentic] cleanup {"runId":"agentic-dev-mxg9naej","tag":"e2e-agentic-dev-mxg9naej","letters":3,"templates":0,"users":16,"errors":[]}
+[agentic] SUMMARY 5/8 (flaky 0) wall 54s calls 59 in 245612 out 5282 cached 0 429s 0 $0.816
+[agentic] run agentic-dev-mxg9qovj model claude-sonnet-5-5 workers 4 tests L6,S4,L2,L3,C1,A2,L4,S2,C2,S3,L5,A3,C3,L1,S1,A4,A1,A5 retries 0
+[w4] L2 attempt 1 FAILED: assertion failed: rendering not observed before ready: draft,ready
+  [w4] act: click the Create letter button
+  [w4]   -> click Create letter button in the New letter form
+  [w4] draft row: ok after 6935ms, 1 polls
+  [w4] act: click the Publish button in the row for "e2e-agentic-dev-mxg9qovj-L2-publish"
+  [w4]   -> click Publish button in the Actions cell of the row for letter e2e-agentic-dev-mxg9qovj-L2-publish
+  [w4] rendered: ok after 8254ms, 2 polls
+[w4] L2 FAILED 31.0s calls=9 $0.167
+[w3] L3 PASSED 40.8s calls=10 $0.179
+[w4] C1 PASSED 26.5s calls=9 $0.057
+[w2] S4 PASSED 65.2s calls=20 $0.258
+[w3] A2 PASSED 33.4s calls=12 $0.235
+[w1] L6 PASSED 74.2s calls=18 $0.280
+[w2] S2 PASSED 25.2s calls=9 $0.130
+[w4] L4 PASSED 34.5s calls=10 $0.143
+[w1] S3 PASSED 24.9s calls=8 $0.074
+[w1] session setup retry 1: where=http://portal.localhost:5802 stored=true {"hasToken":false,"text":"Sign in\nEmail\nPassword\nSign in"}
+[w3] C2 PASSED 27.2s calls=11 $0.063
+[w1] C3 PASSED 13.0s calls=3 $0.019
+[w4] A3 PASSED 21.8s calls=7 $0.083
+[w2] L5 PASSED 26.4s calls=7 $0.118
+[w3] L1 PASSED 16.1s calls=6 $0.107
+[w1] S1 PASSED 13.2s calls=4 $0.038
+[w3] A5 PASSED 11.2s calls=4 $0.027
+[w4] A4 PASSED 15.8s calls=3 $0.021
+[w2] A1 PASSED 22.3s calls=7 $0.054
+[agentic] cleanup {"runId":"agentic-dev-mxg9qovj","tag":"e2e-agentic-dev-mxg9qovj","letters":8,"templates":2,"users":18,"errors":[]}
+[agentic] SUMMARY 17/18 (flaky 0) wall 140s calls 157 in 605103 out 15722 cached 0 429s 0 $2.051
+[agentic] run agentic-dev-mxg9ue90 model claude-sonnet-5-5 workers 3 tests L6,L2,L3 retries 0
+[w2] L2 PASSED 40.9s calls=12 $0.188
+[w3] L3 PASSED 41.5s calls=10 $0.178
+[w1] L6 PASSED 78.4s calls=17 $0.271
+[agentic] cleanup {"runId":"agentic-dev-mxg9ue90","tag":"e2e-agentic-dev-mxg9ue90","letters":3,"templates":0,"users":9,"errors":[]}
+[agentic] SUMMARY 3/3 (flaky 0) wall 81s calls 39 in 188021 out 4880 cached 0 429s 0 $0.637
