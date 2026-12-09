@@ -1,0 +1,124 @@
+{
+  "tool": "e2ecom",
+  "runId": "e2ecom-1209T152800-1gdc",
+  "mode": "ci",
+  "purpose": "ci",
+  "workers": 4,
+  "shards": 3,
+  "shardIndex": 2,
+  "group": null,
+  "noise": true,
+  "startedAt": 1796830080144,
+  "endedAt": 1796830093732,
+  "wallMs": 13588,
+  "criticalPathMs": 8692,
+  "tests": [
+    {
+      "id": "C2",
+      "start": 1796830082022,
+      "end": 1796830085426,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 4,
+      "group": "crm",
+      "shard": 2,
+      "durationMs": 3404
+    },
+    {
+      "id": "C3",
+      "start": 1796830082061,
+      "end": 1796830084368,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 1,
+      "group": "crm",
+      "shard": 2,
+      "durationMs": 2307
+    },
+    {
+      "id": "L1",
+      "start": 1796830082146,
+      "end": 1796830085232,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 2,
+      "group": "letters",
+      "shard": 2,
+      "durationMs": 3086
+    },
+    {
+      "id": "L2",
+      "start": 1796830082073,
+      "end": 1796830090521,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 3,
+      "group": "letters",
+      "shard": 2,
+      "durationMs": 8448
+    },
+    {
+      "id": "L3",
+      "start": 1796830084382,
+      "end": 1796830093074,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 1,
+      "group": "letters",
+      "shard": 2,
+      "durationMs": 8692
+    },
+    {
+      "id": "L4",
+      "start": 1796830085241,
+      "end": 1796830089836,
+      "status": "passed",
+      "attempts": 1,
+      "worker": 2,
+      "group": "letters",
+      "shard": 2,
+      "durationMs": 4595
+    }
+  ],
+  "llm": {
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "usd": 0,
+    "toolEstimatedUsd": 0
+  },
+  "cleanup": {
+    "ranSafetyNet": false
+  },
+  "leftovers": {
+    "runId": "e2ecom-1209T152800-1gdc",
+    "tag": "e2e-e2ecom-1209t152800-1gdc",
+    "counts": {
+      "letters": 0,
+      "templates": 0,
+      "users": 0,
+      "crm_connections": 0,
+      "sessions": 0
+    },
+    "total": 0
+  },
+  "foreignMutations": {
+    "runId": "e2ecom-1209T152800-1gdc",
+    "count": 0,
+    "entries": [],
+    "otherRunTagged": {
+      "count": 0,
+      "entries": []
+    }
+  },
+  "exitCode": 0,
+  "ci": {
+    "runUrl": "https://github.com/RajVarsani/e2e-bakeoff/actions/runs/48334347481",
+    "jobMinutes": 1.03,
+    "runAttempt": 3,
+    "jobName": "sharded (2)",
+    "jobMinutesNote": "actual job wall minutes (completed_at-started_at); harness value was rounded suite wall"
+  }
+}
